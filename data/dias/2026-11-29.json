@@ -464,311 +464,356 @@
   {
    "titulo": "'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha",
    "topicos": [
-    "Rosemeire Jorge, brasileira que vive na Espanha há 35 anos, recebeu em fevereiro uma carta exigindo que deixasse o apartamento de 50 m² onde mora desde 2015, próximo ao bar Maloka, em Madri; ela já procurou dezenas de anúncios e visitou ao menos 15 imóveis sem sucesso, enquanto o aluguel da região dobrou nos últimos anos.",
-    "A crise habitacional ganhou destaque após o despejo de Maricarmen Abascal, 87 anos, que foi forçada a sair do apartamento onde vivia há sete décadas por causa de um aumento de aluguel exigido pela proprietária.",
-    "O primeiro‑ministro Pedro Sánchez (PSOE) tentou aprovar dois decretos – um para endurecer limites de reajuste de aluguéis e outro para suspender, até 2030, despejos de pessoas vulneráveis – mas o Congresso vetou as medidas, conhecidas como “decretos Maricarmen”, levando à convocação de eleições antecipadas.",
-    "Segundo o agregador de pesquisas do El País, o PP tem 31,4 % das intenções de voto, o PSOE 29,1 %, o Vox 17,9 % e o SALF 1,8 %; assim, a direita soma 51,1 % contra 38,7 % da esquerda, abrindo caminho para uma possível coalizão PP‑Vox.",
-    "A esquerda propõe maior regulação estatal e ampliação de moradias públicas, enquanto a direita defende a redução de entraves à construção privada e a revogação de normas que, segundo seus líderes, distorcem o mercado.",
-    "Estudo do IDRA indica que 70 % dos estrangeiros fora da UE vivem de aluguel na Espanha, contra 14 % dos espanhóis; pesquisas apontam discriminação imobiliária baseada em sotaque, idioma e aparência, além de “inclusão predatória” que oferece moradias de pior qualidade aos imigrantes.",
-    "Brasileiros como Hévelle Neves, cuidadora de idosos que chegou há dois anos, relatam exigências como vários meses de caução, fiadores e taxas de intermediação, o que os obriga a dividir quartos ou aceitar moradias temporárias de baixa qualidade."
+    "Rosemeire Jorge, brasileira que vive em Madri há 35 anos, recebeu em fevereiro uma carta avisando o despejo do apartamento de 50 m² onde mora desde 2015, próximo ao bar Maloka, porque as proprietárias decidiram vender o imóvel.",
+    "Ela procurou dezenas de anunciantes e visitou ao menos 15 apartamentos sem sucesso; o aluguel na região dobrou nos últimos anos e os imóveis acessíveis são cubículos sem ventilação, gerando ansiedade e ameaças de perda do negócio.",
+    "O caso ganhou repercussão após o despejo de Maricarmen Abascal, 87 anos, que vivia no mesmo apartamento há sete décadas, provocando protestos que levaram o primeiro‑ministro Pedro Sánchez a propor dois decretos: limitar reajustes de aluguéis e suspender, até 2030, despejos de vulneráveis sem alternativa.",
+    "O Congresso vetou os decretos, e Sánchez convocou eleições antecipadas; pesquisas do El País apontam 31,4 % de intenção de voto ao PP, 29,1 % ao PSOE, 17,9 % ao Vox e 1,8 % ao SALF, totalizando 51,1 % para a direita contra 38,7 % da esquerda.",
+    "A esquerda pretende ampliar a regulação estatal e o parque público de moradias, enquanto a direita defende reduzir entraves à construção privada e revogar normas que, segundo eles, distorcem o mercado.",
+    "Segundo o IDRA, cerca de 70 % dos estrangeiros fora da UE vivem de aluguel na Espanha, contra 14 % dos espanhóis, e enfrentam “racismo imobiliário”, com exigências como caução alta, fiadores e imóveis de pior qualidade.",
+    "Rosemeire filiou‑se ao sindicato de inquilinas que apoiou Maricarmen; casos como o de Hévelle Neves, cuidadora que chegou há dois anos e já morou em quatro lugares, ilustram a dificuldade de brasileiros encontrarem moradia digna."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/29/ultimos-na-fila-da-moradia-os-brasileiros-afetados-pela-crise-habitacional-que-levou-as-eleicoes-antecipadas-na-espanha.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/ccac49b40e29.webp"
   },
   {
    "titulo": "Mega-Sena, concurso 3.092: confira os números sorteados",
    "topicos": [
-    "O sorteio do concurso 3.092 da Mega-Sena ocorreu na manhã deste domingo (29), em São Paulo, oferecendo um prêmio de R$ 82 milhões para quem acertar as seis dezenas.",
-    "As dezenas sorteadas nesta edição foram: 39, 03, 30, 44, 29 e 51, conforme divulgado pela Caixa Econômica Federal.",
-    "A instituição informou que o rateio detalhado com o resultado das apostas ainda não foi divulgado.",
-    "As apostas para a Mega-Sena podem ser feitas até as 20h (horário de Brasília) em lotéricas físicas, pelo site ou pelo aplicativo Loterias Caixa, sendo exigida idade mínima de 18 anos.",
-    "Os bolões digitais ficam disponíveis para compra até as 20h30, exclusivamente pelo portal Loterias Online e pelo aplicativo da instituição.",
-    "Para jogos simples com seis dezenas, ao custo de R$ 6, a chance de vitória é de 1 em 50.063.860; já para a aposta máxima de 20 dezenas, que custa R$ 232.560,00, a probabilidade é de 1 em 1.292."
+    "O sorteio do concurso 3.092 da Mega-Sena ocorreu na manhã deste domingo (29), em São Paulo, oferecendo um prêmio estimado em R$ 82 milhões para quem acertar as seis dezenas.",
+    "As dezenas sorteadas foram: 39, 03, 30, 44, 29 e 51, sendo que a Caixa ainda não divulgou o rateio oficial.",
+    "Os jogos individuais podem ser feitos até as 20h (horário de Brasília) em lotéricas físicas ou pelos canais digitais da Caixa, exigindo idade mínima de 18 anos.",
+    "Os bolões digitais ficam disponíveis para compra até as 20h30, exclusivamente pelo portal Loterias Online e pelo aplicativo oficial.",
+    "A aposta simples com seis dezenas custa R$ 6 e tem probabilidade de vitória de 1 em 50.063.860, enquanto o jogo máximo de 20 dezenas custa R$ 232.560,00, com chance de 1 em 1.292."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/04a3a88dc0d9.webp"
   },
   {
    "titulo": "PIB do Brasil e payroll dos EUA mexem com o mercado na semana; confira a agenda econômica",
    "topicos": [
-    "A primeira semana de dezembro de 2026 será marcada pela divulgação de dados de atividade econômica e do mercado de trabalho no Brasil e nos Estados Unidos, calibrando as expectativas para os juros.",
-    "No Brasil, o destaque é a divulgação do PIB do terceiro trimestre na quarta-feira (2), que ajudará a medir o ritmo de desaceleração econômica diante do patamar elevado da Selic.",
-    "A agenda doméstica também inclui os dados do Caged e o resultado fiscal do setor público na segunda-feira (30), além da produção industrial de outubro na quinta-feira (3).",
-    "Nos Estados Unidos, o foco principal da sexta-feira (4) é o payroll de novembro, além de relatórios de vagas e pedidos de seguro-desemprego que orientarão o Federal Reserve.",
-    "No cenário internacional, a agenda entre 29 de novembro e 4 de dezembro de 2026 prevê a prévia da inflação da zona do euro na terça-feira (1º) e PMIs globais."
+    "A primeira semana de dezembro de 2026 será marcada pela divulgação de indicadores econômicos e do mercado de trabalho no Brasil e nos Estados Unidos, ajudando a calibrar as expectativas para as taxas de juros dos dois países.",
+    "No Brasil, o principal destaque é o Produto Interno Bruto (PIB) do terceiro trimestre, que será divulgado na quarta-feira (2) para dimensionar o ritmo de desaceleração da economia diante do patamar elevado da taxa Selic.",
+    "A agenda doméstica também inclui os dados do Caged e o resultado fiscal do setor público na segunda-feira (30), a produção industrial de outubro na quinta-feira (3) e o Boletim Focus na segunda-feira (30).",
+    "Nos Estados Unidos, o foco principal é o payroll de novembro, o principal relatório de emprego do país, que sai na sexta-feira (4), além de dados como o relatório Jolts, o emprego privado ADP e os pedidos de seguro-desemprego.",
+    "Os indicadores dos Estados Unidos e do Brasil subsidiam as decisões para a política monetária do Federal Reserve e do Banco Central brasileiro, que realizam suas últimas reuniões do ano em dezembro.",
+    "O cenário internacional da semana entre 29 de novembro e 4 de dezembro de 2026 também prevê a prévia da inflação ao consumidor da zona do euro na terça-feira (1º) e os índices de gerentes de compras globais."
    ],
    "fonte": "Money Times",
    "link": "https://www.moneytimes.com.br/pib-do-brasil-e-payroll-dos-eua-mexem-com-o-mercado-na-semana-confira-a-agenda-economica-jcav/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/37946919b70c.webp"
   },
   {
    "titulo": "Lula corre 3 km e diz ser “predestinado” a fazer país crescer",
    "topicos": [
-    "O presidente Luiz Inácio Lula da Silva participou no domingo, 29 de novembro de 2026, da Corrida e Caminhada do MEC, realizada em Brasília para celebrar os 96 anos do Ministério da Educação.",
-    "Lula percorreu 3 km em aproximadamente 35 minutos ao lado da primeira-dama Janja Lula da Silva e de ministros, recebendo um troféu com a inscrição \"tetra\" por seu quarto mandato presidencial.",
-    "O presidente prometeu universalizar o programa Pé-de-Meia e criar uma modalidade universitária para evitar que estudantes de baixa renda abandonem os estudos por falta de recursos financeiros.",
-    "Lula declarou a meta de elevar os investimentos no Brasil para mais de 20% do Produto Interno Bruto, superando o patamar atual de 16,7%.",
-    "O chefe do Executivo afirmou que deseja transformar seu quarto mandato no \"mandato da vida\" e tornar o país um exportador de conhecimento, inteligência, economia verde e tecnologia."
+    "O presidente Luiz Inácio Lula da Silva participou no domingo, 29 de novembro de 2026, da Corrida e Caminhada do MEC em Brasília, celebrando os 96 anos do Ministério da Educação.",
+    "Lula percorreu um trajeto de 3 km em aproximadamente 35 minutos ao lado da primeira-dama Janja e de ministros, recebendo no pódio uma medalha e um troféu com a inscrição \"tetra\".",
+    "O presidente declarou o compromisso de universalizar o programa Pé-de-Meia e de criar uma modalidade universitária voltada a estudantes de baixa renda para evitar a evasão escolar.",
+    "Lula afirmou que pretende transformar seu quarto mandato no mais importante de sua trajetória e declarou estar predestinado a fazer o país crescer.",
+    "O governo estabeleceu a meta de elevar os investimentos na economia nacional para mais de 20% do PIB, superando os atuais 16,7%.",
+    "O chefe do Executivo defendeu a transformação do Brasil em um exportador de conhecimento, inteligência, tecnologia, economia verde e da indústria digital."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-governo/lula-corre-3-km-e-diz-ser-predestinado-a-fazer-pais-crescer/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/f10cae5df8e0.webp"
   },
   {
    "titulo": "Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto mandato: 'Será o mandato da minha vida'",
    "topicos": [
-    "O presidente Luiz Inácio Lula da Silva participou da Corrida e Caminhada do MEC, realizada na Esplanada dos Ministérios, em Brasília (DF). O evento reuniu ministros, servidores, atletas amadores, paratletas e a comunidade.",
-    "Lula completou a caminhada de 3 km em 35 minutos, com largada às 7h55 e chegada às 8h30. O evento também integrou modalidades de corrida de 5 km e 10 km.",
-    "A primeira-dama Janja da Silva acompanhou o presidente durante o trajeto. Autoridades como ministros de Estado, o presidente da Caixa e deputados também marcaram presença na atividade esportiva.",
-    "Em discurso após a prova, Lula reafirmou que o governo continuará investindo na educação e declarou que seu quarto mandato será o mais importante de sua vida pública.",
-    "O presidente apontou que o Brasil investe atualmente 16,7% do PIB no desenvolvimento e destacou a necessidade de superar 20% para impulsionar a economia. Em 2010, segundo ele, o patamar alcançou 21%."
+    "O presidente Luiz Inácio Lula da Silva participou da Corrida e Caminhada do MEC, realizada na Esplanada dos Ministérios, em Brasília (DF). O evento reuniu autoridades, servidores, atletas e a comunidade em categorias masculina, feminina e paratletas.",
+    "Lula integrou a caminhada de 3 km, enquanto o evento também abrangeu provas de corrida de 5 km e 10 km. O presidente completou o percurso em 35 minutos, tendo largado às 7h55 e cruzado a linha de chegada às 8h30.",
+    "A primeira-dama Janja da Silva e ministros de Estado, como Leonardo Barchini e Alexandre Padilha, acompanharam o chefe do Executivo. Presidentes de bancos públicos e deputados federais também marcaram presença na atividade esportiva.",
+    "Em discurso após o evento, Lula prometeu manter os investimentos na educação e classificou sua futura gestão como o \"mandato da minha vida\". O presidente apontou que o país investe atualmente 16,7% do PIB em desenvolvimento.",
+    "O governante defendeu a meta de elevar os investimentos para patamares acima de 20% do PIB, recordando que o índice alcançou 21% em 2010. O objetivo é fortalecer setores como a indústria digital, economia verde e transformar o Brasil em um exportador de conhecimento."
    ],
    "fonte": "g1 Política",
    "link": "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/f9a36c8700e0.webp"
   },
   {
    "titulo": "Primeiro-ministro pede votação 'em massa' para conter o avanço da direita na Espanha",
    "topicos": [
-    "O primeiro-ministro da Espanha, Pedro Sánchez, convocou eleições legislativas antecipadas neste domingo (29) em Madri, pedindo voto em massa para conter o avanço da direita e da extrema-direita.",
-    "Para alcançar a maioria absoluta no Congresso espanhol e governar, um partido ou bloco precisa reunir pelo menos 176 dos 350 parlamentares da Casa.",
-    "A eleição foi antecipada devido à forte insatisfação popular com o custo de vida, a alta inflação e a imigração, marcada pela chegada de milhares de imigrantes a Ceuta quatro meses atrás.",
-    "Entre 2015 e 2025, o preço dos imóveis na Espanha disparou 43% conforme a Eurostat, impulsionado por aluguéis de temporada e escassez de novas construções, superando a média de 25% da União Europeia.",
-    "A campanha de Sánchez adotou estratégias digitais inspiradas na eleição brasileira de Lula, incluindo a criação de um canal de WhatsApp e animações com estética de anime.",
-    "A disputa centraliza-se entre quatro candidatos principais: Pedro Sánchez (PSOE), Alberto Núñez Feijóo (PP), Santiago Abascal (VOX) e Ada Colau (Frente Ampla), com o PP apontado como favorito nas pesquisas."
+    "O primeiro-ministro da Espanha, Pedro Sánchez, convocou os eleitores para votarem \"em massa\" neste domingo (29), em meio a eleições antecipadas marcadas para definir o Parlamento e o chefe de governo pelos próximos cinco anos.",
+    "Para obter maioria absoluta no Congresso espanhol e comandar o país, um partido ou bloco precisa reunir pelo menos 176 dos 350 parlamentares da Casa, o que frequentemente exige a formação de alianças.",
+    "A disputa eleitoral envolve quatro principais candidatos: Pedro Sánchez (PSOE), Alberto Núñez Feijóo (PP), Santiago Abascal (VOX) e Ada Colau (Frente Ampla), com o PP apontado como favorito nas pesquisas.",
+    "O custo de vida e a imigração dominam os debates, impulsionados pela chegada de milhares de imigrantes a Ceuta em 2026 e por forte alta nos preços de imóveis, que subiram 43% entre 2015 e 2025 na Espanha.",
+    "Campanhas na Espanha adotaram estratégias digitais inspiradas na eleição brasileira de Lula, incluindo o uso de canais de WhatsApp e vídeos em formato de anime para mobilizar eleitores."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/29/primeiro-ministro-pede-votacao-em-massa-para-conter-o-avanco-da-direita-na-espanha.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/e1d853a7b5e3.webp"
   },
   {
    "titulo": "Kim Kataguiri propõe plebiscito para aumento de salário no Congresso",
    "topicos": [
-    "O deputado federal Kim Kataguiri (Missão-SP) apresentou na sexta-feira (27.nov.2026) o Projeto de Lei 5.996 de 2026, que torna obrigatória a aprovação popular, via plebiscito, para reajustes salariais e de benefícios de parlamentares.",
-    "A consulta à população abrangerá discussões sobre subsídios mensais, auxílios e verbas indenizatórias, que atualmente são decididas exclusivamente no Congresso Nacional sem a participação direta dos cidadãos.",
-    "Para que o plebiscito seja convocado, a medida prevê a edição de um decreto legislativo baseado na iniciativa de no mínimo 1/3 dos membros da Câmara dos Deputados ou do Senado Federal.",
-    "De acordo com a justificativa da proposta, o objetivo é ampliar a transparência, reforçar a legitimidade democrática e garantir o envolvimento da sociedade na destinação de recursos públicos."
+    "O deputado federal Kim Kataguiri (Missão-SP) apresentou na sexta-feira (27.nov.2026) o Projeto de Lei 5.996 de 2026, que condiciona reajustes salariais de congressistas à aprovação popular.",
+    "A proposta estabelece que a consulta pública por meio de plebiscito será obrigatória para debater e decidir sobre subsídios mensais, auxílios e verbas indenizatórias dos parlamentares.",
+    "O texto do projeto determina que a convocação do plebiscito ocorra mediante decreto legislativo, mediante iniciativa de no mínimo 1/3 dos membros da Câmara dos Deputados ou do Senado Federal.",
+    "Segundo a justificativa apresentada pelo autor, a medida visa ampliar a transparência na gestão de recursos públicos e garantir maior legitimidade democrática às decisões de gastos."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-congresso/kim-kataguiri-propoe-plebiscito-para-aumento-de-salario-no-congresso/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/bdeeeb686e75.webp"
   },
   {
    "titulo": "Muçulmanos podem superar cristãos e liderar religiões até 2035",
    "topicos": [
-    "O Pew Research Center divulgou em 18 de novembro de 2026 um estudo projetando que os muçulmanos superarão os cristãos em número de fiéis até o ano de 2035.",
-    "O relatório analisa dados de 201 países para estimar a evolução demográfica das crenças mundiais no período de 2020 a 2070, prevendo um crescimento de 29% na população global.",
-    "Em 2020, o mundo registrava 2,27 bilhões de cristãos, representando 29% da população, e 2,02 bilhões de muçulmanos, o equivalente a 25,6%.",
-    "O ponto de virada ocorrerá em 2035, quando o islamismo atingirá 2,57 bilhões de seguidores contra 2,52 bilhões de cristãos.",
-    "Até 2070, a população muçulmana chegará a mais de 3,6 bilhões (35,8% do total), enquanto os cristãos ficarão abaixo de 3 bilhões (29,1%).",
-    "O avanço é impulsionado por fatores demográficos e taxas de natalidade, com fecundidade média de 3,1 filhos para muçulmanas e 2,5 para cristãs entre 2020 e 2025."
+    "Os muçulmanos podem ultrapassar os cristãos e se tornarem o maior grupo religioso do mundo até 2035, segundo relatório divulgado em 18 de novembro de 2026 pelo Pew Research Center. O estudo analisa dados de 201 países para estimar a evolução das crenças globais entre 2020 e 2070.",
+    "Em 2020, o planeta registrava 2,27 bilhões de cristãos, o equivalente a 29% da população global, e 2,02 bilhões de muçulmanos, que representavam 25,6%. Os sem religião somavam 24,2% e os hindus, 14,9%.",
+    "O ponto de virada está previsto para 2035, quando o islamismo atingirá 2,57 bilhões de seguidores contra 2,52 bilhões do cristianismo. Até 2070, os muçulmanos chegarão a mais de 3,6 bilhões de pessoas (35,8%) e os cristãos ficarão abaixo de 3 bilhões (29,1%).",
+    "A transformação decorre de fatores demográficos e taxas de natalidade, e não de conversões. Entre 2020 e 2025, a fecundidade média foi de 3,1 filhos para muçulmanas e 2,5 para cristãs, enquanto os demais grupos registraram 1,6 filho, abaixo da reposição de 2,1.",
+    "A idade mediana dos muçulmanos era de 24 anos em 2020, quase uma década a menos que a média de 33 anos dos não muçulmanos. Geograficamente, o avanço populacional do século 21 se concentrará na África, sobretudo ao sul do Saara, onde cristãos e muçulmanos são maioria.",
+    "A população sem vínculo religioso encolherá de 24,2% em 2020 para 17% em 2070. Os judeus crescerão 20% e os hindus 17% até 2070, enquanto os budistas devem registrar retração de 23% em números absolutos e perda de participação."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/muculmanos-podem-superar-cristaos-e-liderar-religioes-ate-2035/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/04c85637f8da.webp"
   },
   {
    "titulo": "Por que fazer refeições com outras pessoas faz tão bem à saúde?",
    "topicos": [
-    "Estudos apontam que a comensalidade, ato de comer na companhia de outras pessoas, traz benefícios importantes para a saúde física e mental, ajudando a reduzir riscos de depressão e demência.",
-    "Uma pesquisa na China com 9.361 mulheres com 60 anos ou mais indicou que o número de pessoas à mesa é um indicador claro do risco de depressão, independentemente de renda ou saúde.",
-    "Pesquisas em Tóquio revelaram que pessoas entre 65 e 74 anos que moravam com a família mas comiam sozinhas tinham cinco vezes mais chances de ter sintomas depressivos.",
-    "O Relatório Mundial da Felicidade de 2024, com cerca de 150 mil respostas globais via Gallup e Ajinomoto, mediu hábitos de almoço e jantar nos últimos sete dias.",
-    "Em 2025, cientistas japoneses descobriram que comer sozinho está ligado a volume cerebral reduzido em áreas como hipocampo, o que pode elevar o risco de demência.",
-    "A média semanal de refeições compartilhadas varia entre países: menos de quatro no Japão, de sete a oito no Reino Unido e EUA, e cerca de nove na Itália.",
-    "O aplicativo italiano Tablo, criado em 2019 por Paolo Bavaro para conectar pessoas que comem sozinhas, já foi utilizado mais de 300 mil vezes por público jovem."
+    "A comensalidade, ou o ato de fazer refeições na companhia de outras pessoas, traz benefícios comprovados para o corpo e o cérebro, incluindo a redução do risco de depressão e demência.",
+    "Um estudo chinês com 9.361 mulheres de 60 anos ou mais apontou que o número de pessoas à mesa é um indicador direto do risco de depressão, independentemente de renda ou saúde.",
+    "Pesquisadores de Tóquio mostraram em 2025 que pessoas que comem sozinhas apresentam volume cerebral reduzido em áreas cognitivas e que o Relatório Mundial da Felicidade de 2024, com cerca de 150 mil respostas via Gallup, revelou que compartilhar refeições aumenta o bem-estar emocional.",
+    "Dados globais indicam que os japoneses compartilham menos de quatro refeições por semana, enquanto no Reino Unido e nos EUA o número fica entre sete e oito, e na Itália se aproxima de nove.",
+    "O aplicativo Tablo, criado na Itália em 2019 pelo empreendedor Paolo Bavaro para conectar pessoas que comem sozinhas e ampliar seu círculo social, já foi utilizado mais de 300 mil vezes, focando especialmente no público jovem por volta dos 30 anos."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cqx2xrx7p4pko?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/d272f3948bc0.webp"
   },
   {
    "titulo": "Padilha defende ajuste fiscal e deixa cargo nas mãos de Lula",
    "topicos": [
-    "O ministro da Saúde, Alexandre Padilha, declarou neste domingo (29.nov.2026), em Brasília, que o ajuste fiscal aprovado pelo Congresso não gera cortes na pasta para 2027.",
-    "Segundo Padilha, o orçamento da Saúde terá um crescimento de pelo menos R$ 20 bilhões no próximo ano, seguindo as regras já estabelecidas.",
-    "O ministro afirmou que a redução de isenções tributárias de grandes grupos econômicos pode elevar a arrecadação e fazer o aumento dos recursos superar os R$ 20 bilhões previstos.",
-    "Questionado sobre sua permanência no cargo no próximo mandato durante evento do MEC, Padilha disse que a decisão cabe ao presidente Luiz Inácio Lula da Silva e que está à disposição.",
-    "Padilha evitou especulações sobre a tributação dos mais ricos, declarou confiar na condução econômica do ministro da Fazenda indicado por Lula, Trabuco, e reforçou que permanece no cargo até o fim do governo."
+    "O ministro da Saúde, Alexandre Padilha, declarou em 29 de novembro de 2026, em Brasília, que o ajuste fiscal aprovado pelo Congresso não traz cortes para a sua pasta.",
+    "Segundo o ministro, o orçamento da Saúde terá um crescimento de pelo menos R$ 20 bilhões em 2027, seguindo as regras já estabelecidas para o período.",
+    "Padilha avalia que a diminuição de isenções tributárias para grandes grupos econômicos pode elevar a arrecadação e fazer os recursos superarem o valor mínimo previsto.",
+    "Questionado sobre sua permanência no cargo no próximo mandato durante evento do MEC, o ministro afirmou que a decisão cabe ao presidente Luiz Inácio Lula da Silva.",
+    "O titular da pasta disse não ter conversado com Lula sobre o assunto e garantiu estar à disposição para cumprir qualquer tarefa determinada pelo presidente."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-governo/padilha-defende-ajuste-fiscal-e-deixa-cargo-nas-maos-de-lula/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/070c5fe04940.webp"
   },
   {
    "titulo": "Após aceno de Valdemar a Lula, PT diz que não aceita negociar anistia",
    "topicos": [
-    "O presidente nacional do PT, Edinho Silva, declarou neste domingo (29.nov.2026) que a legenda aceita dialogar por apoio político ao governo, mas recusa negociar anistia a envolvidos em planos de golpe de Estado.",
-    "A declaração antecede em dois dias a reunião entre o presidente Luiz Inácio Lula da Silva e o presidente do PL, Valdemar Costa Neto, agendada para esta terça-feira (1º.dez).",
-    "Valdemar afirmou que pretende debater a anistia aos presos pelos atos de 8 de janeiro de 2023 no encontro com Lula, tema que tem como prioridade em suas articulações.",
-    "O dirigente do PL citou que há cerca de 80 presos retidos há aproximadamente 900 dias em decorrência dos eventos, incluindo militares como o ex-ministro Braga Netto."
+    "O presidente nacional do PT, Edinho Silva, declarou neste domingo (29.nov.2026) que a legenda aceita dialogar com siglas para obter apoio ao governo, mas rejeita negociar qualquer anistia.",
+    "A recusa do partido envolve o perdão a indivíduos que tenham planejado um golpe de Estado e o assassinato do presidente Luiz Inácio Lula da Silva e do vice Geraldo Alckmin.",
+    "A manifestação do dirigente petista ocorreu dois dias antes de uma reunião marcada para terça-feira (1º.dez) entre Lula e o presidente do PL, Valdemar Costa Neto.",
+    "Valdemar afirmou que pretende tratar no encontro sobre a anistia aos presos ligados aos atos golpistas de 8 de janeiro de 2023, incluindo militares e o ex-ministro Braga Netto.",
+    "O líder do PL mencionou que cerca de 80 pessoas estão presas há aproximadamente 900 dias em decorrência daqueles eventos e relatou ter recebido aval do ex-presidente Jair Bolsonaro para a conversa."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-governo/apos-aceno-de-valdemar-a-lula-pt-diz-que-nao-aceita-negociar-anistia/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/fe32a9c0116a.webp"
   },
   {
    "titulo": "SUV Xiaomi tem teto expansível, cama retrátil e custa US$ 42 mil na China",
    "topicos": [
-    "O influenciador Sergi Gagliano publicou um vídeo detalhando o SUV elétrico SkyNomad, desenvolvido pela Xiaomi na China.",
-    "O veículo possui teto expansível que cria um compartimento superior com cama retrátil e janelas equipadas com zíper.",
-    "O modelo conta com bancos traseiros reclináveis para formar uma cama de casal, assentos dianteiros giratórios e tela retrátil traseira para filmes.",
-    "A autonomia anunciada para o veículo elétrico é de 1.688 km, com preço estipulado em US$ 42.000 no mercado chinês.",
-    "O projeto automotivo da Xiaomi baseia-se em três pilares fundamentais: amplo espaço interno, piso da cabine plano e assentos reconfiguráveis.",
-    "O automóvel integra as tecnologias Xiaomi Kunlun HyperRange, Xiaomi Armor Scale Battery e Xiaomi Kunlun Total Safety."
+    "O criador de conteúdo Sergi Gagliano divulgou em vídeo os detalhes do SUV elétrico SkyNomad, desenvolvido pela Xiaomi na China.",
+    "O veículo possui um teto expansível que abre um compartimento superior com cama retrátil e janelas equipadas com zíper.",
+    "Pelo celular, é possível comandar a transformação interna do carro, que inclui assentos dianteiros giratórios e bancos traseiros reclináveis para formar uma cama de casal.",
+    "O modelo conta com uma tela retrátil voltada para os passageiros traseiros assistirem a filmes.",
+    "Segundo o influenciador, o automóvel apresenta uma autonomia de 1.688 km e é comercializado na China pelo valor de US$ 42.000.",
+    "A fabricante posiciona o SkyNomad como um SUV familiar inteligente, fundamentado em amplo espaço interno, piso plano e assentos reconfiguráveis, além de tecnologias próprias."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-tech/suv-xiaomi-tem-teto-expansivel-cama-retratil-e-custa-us-42-mil-na-china/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/6395ad1ee767.webp"
   },
   {
    "titulo": "Personal publica vídeo de quando orientava exercícios de FHC",
    "topicos": [
-    "A personal trainer Karen Kataoka publicou em seu perfil no Instagram, no sábado (28.nov.2026), um vídeo com fotos do período em que orientava os exercícios físicos do ex-presidente Fernando Henrique Cardoso (PSDB), de 95 anos.",
-    "No texto que acompanha as imagens, Karen afirmou que FHC \"merece respeito\" não apenas pelo governante que foi, mas pelo homem que é, destacando sua gentileza, inteligência e educação.",
-    "A postagem da personal ocorreu no mesmo dia em que o presidente Luiz Inácio Lula da Silva (PT) pediu desculpas publicamente por ter chamado FHC de \"morto vivo\".",
-    "O pedido de desculpas de Lula foi transmitido em uma live ao lado do deputado federal André Janones (Rede-MG) e do ministro da Educação, Leonardo Barchini.",
-    "Lula classificou sua declaração como uma \"gafe muito ruim\" e pediu perdão aos familiares de FHC, citando nominalmente o filho Paulo Henrique, além de se desculpar com o povo brasileiro.",
-    "A controvérsia começou na 6ª feira (27.nov.2026), quando Lula visitou o Hospital Universitário Gaffrée e Guinle, na capital do Rio de Janeiro, e comentou sobre a saúde e a demência de Fernando Henrique."
+    "No sábado (28.nov.2026), a personal trainer Karen Kataoka publicou no Instagram um vídeo com registros da época em que orientava os exercícios físicos do ex-presidente Fernando Henrique Cardoso (PSDB), de 95 anos.",
+    "No texto da postagem, Karen afirmou que FHC merece respeito pelo ser humano que é e classificou declarações desrespeitosas como tristes e decepcionantes, pontuando que divergências políticas não justificam falta de decoro.",
+    "A publicação ocorreu no mesmo dia em que o presidente Luiz Inácio Lula da Silva (PT) pediu desculpas publicamente por ter chamado FHC de \"morto-vivo\" durante um evento no Rio de Janeiro.",
+    "O pedido de desculpas de Lula foi transmitido em uma live ao lado do ministro da Educação, Leonardo Barchini, e do deputado federal André Janones (Rede-MG).",
+    "Lula classificou a declaração anterior como uma gafe muito ruim e pediu perdão aos familiares do ex-presidente — citando nominalmente o filho Paulo Henrique — e ao povo brasileiro."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-gente/personal-publica-video-de-quando-orientava-exercicios-de-fhc/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/be0155fad310.webp"
   },
   {
    "titulo": "Famílias de vítimas da Chapecoense devem aceitar acordo de R$ 1,25 mi",
    "topicos": [
-    "Parentes de vítimas do voo da Chapecoense devem aceitar um acordo com a resseguradora Tokio Marine Kiln para receber US$ 225 mil, equivalente a R$ 1,25 milhão por família.",
-    "A proposta estabelece que o recebimento do montante está condicionado ao abandono dos processos judiciais em andamento.",
-    "O acidente aéreo completou 10 anos no sábado (28.nov.2026), deixando 71 pessoas mortas e 6 sobreviventes quando a aeronave da LaMia caiu na Colômbia em 28 de novembro de 2016.",
-    "A adesão ao Fundo de Assistência Humanitária pela maioria dos familiares ocorreu após negociações com representantes devido a impasses na Justiça dos Estados Unidos.",
-    "A Justiça da Flórida negou a execução do seguro do voo, avaliado em US$ 844 milhões ou R$ 4,7 bilhões sem juros, decisão que foi alvo de recurso sem previsão de julgamento.",
-    "O magistrado Thomas Rebull entendeu que apenas a companhia LaMia poderia cobrar a resseguradora e que o caso deveria ser julgado na Bolívia, sem analisar o mérito da cobertura."
+    "Familiares de vítimas da tragédia aérea da Chapecoense devem aceitar um acordo de US$ 225 mil, equivalente a R$ 1,25 milhão por família, proposto pela resseguradora Tokio Marine Kiln.",
+    "A aceitação da proposta exige como condição a desistência de todas as ações judiciais em andamento, após um impasse na Justiça dos Estados Unidos que reduziu as expectativas iniciais.",
+    "A maioria dos familiares aderiu ao Fundo de Assistência Humanitária criado após negociações com representantes das vítimas, segundo nota da própria resseguradora.",
+    "A Justiça da Flórida rejeitou anteriormente o pedido de execução do seguro do voo, avaliado em US$ 844 milhões ou R$ 4,7 bilhões, sem a incidência de juros.",
+    "O juiz Thomas Rebull determinou que apenas a aérea boliviana LaMia poderia cobrar o pagamento e que o caso deveria tramitar na Bolívia, sem analisar o mérito.",
+    "A Tokio Marine Kiln argumenta que o voo não contava com cobertura de seguro devido a atrasos em pagamentos, enquanto a seguradora Bisa carece de capacidade financeira."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-brasil/familias-de-vitimas-da-chapecoense-devem-aceitar-acordo-de-r-125-mi/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/c8fcfa75affb.webp"
   },
   {
    "titulo": "As mensagens desesperadas de mulheres no corredor da morte no Irã: 'Enquanto eu estiver viva, tenho esperança'",
    "topicos": [
-    "As irmãs gêmeas Taraneh e Romina foram presas no Irã após participarem dos protestos de janeiro contra o governo, que começaram no final de dezembro motivados por reivindicações econômicas.",
-    "Taraneh foi condenada à morte por moharebeh após assinar uma confissão sob ameaça, enquanto Romina pegou 25 anos de prisão por cumplicidade, conforme relataram familiares e a relatora da ONU Mai Sato.",
-    "Mai Sato apontou que seis mulheres foram condenadas à morte este ano devido aos protestos, integrando um grupo de nove sentenças femininas em 2026, patamar superior ao registrado em anos anteriores.",
-    "Outras mulheres, como a engenheira civil Mahboubeh Shabani (33 anos), Najmeh Amini (23 anos) e Mojdeh Hashemi Bazargani (27 anos), enfrentam a pena capital sob acusações de espionagem e blasfêmia.",
-    "A Anistia Internacional e defensores dos direitos humanos classificam os processos como politicamente motivados, enquanto a embaixada iraniana em Londres negou o uso de tortura e o aumento de penas por protestos pacíficos."
+    "As irmãs gêmeas Taraneh e Romina foram presas no final de janeiro de 2026 após participarem de protestos no Irã que começaram em dezembro.",
+    "Taraneh foi condenada à morte por moharebeh, crime que envolve sacar arma branca, enquanto sua irmã Romina recebeu pena de 25 anos de prisão.",
+    "A relatora da ONU Mai Sato apontou que seis mulheres foram condenadas à morte este ano devido aos protestos, num total de nove sentenças femininas.",
+    "Outras mulheres como Mahboubeh Shabani, Najmeh Amini e Mojdeh Hashemi Bazargani enfrentam a pena capital por acusações de espionagem e blasfêmia.",
+    "A Anistia Internacional e grupos de direitos humanos denunciam torturas e confissões forçadas, enquanto a embaixada do Irã rejeita tais alegações.",
+    "Segundo a ONU, pelo menos 39 pessoas foram executadas em conexão com os protestos de janeiro em meio a um aumento na repressão estatal."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/c6vg2p80vqjdo?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/e7fbe0e1897b.webp"
   },
   {
    "titulo": "Edinho diz que Lula dialoga com todos, mas que anistia a golpistas é inegociável para o PT",
    "topicos": [
-    "O presidente nacional do PT, Edinho Silva, declarou que a anistia aos envolvidos em atos golpistas é inegociável para a legenda, antecipando-se à reunião entre o presidente Lula e o presidente do PL, Valdemar Costa Neto.",
-    "O encontro entre Lula e Valdemar Costa Neto está agendado para a próxima terça-feira, às 16h, no Palácio do Planalto, sendo articulado conjuntamente pelos presidentes do PL e do PT.",
-    "Valdemar Costa Neto confirmou que o principal tema da pauta da reunião será a anistia aos envolvidos nos atos golpistas de 8 de janeiro.",
-    "Edinho Silva afirmou que Lula e o PT mantêm abertura para dialogar com qualquer partido interessado em apoiar o projeto de governo eleito nas urnas, focado no desenvolvimento e na redução de desigualdades.",
-    "O dirigente petista frisou que o partido rejeita qualquer concessão de anistia a indivíduos que tenham planejado um golpe de Estado ou atentado contra a vida do Presidente e do Vice-Presidente da República.",
-    "A manifestação pública de Edinho estabelece os limites para a ampliação da base de apoio parlamentar do governo, indicando que o partido não abrirá mão de suas bandeiras centrais."
+    "Um dia após o presidente do PL, Valdemar Costa Neto, confirmar que se reunirá com o presidente Lula na próxima terça‑feira, o blog divulgou que o principal tema será a anistia aos envolvidos nos atos golpistas de 8 de janeiro.",
+    "Edinho Silva, presidente nacional do PT, reagiu ao anúncio enviando manifestação ao blog, afirmando que Lula e o PT dialogarão com todos os partidos que queiram apoiar o projeto de governo, mas que certas bandeiras são inegociáveis.",
+    "Na declaração, Edinho destacou que o PT não aceita anistia para quem planejou o golpe de Estado e o assassinato do Presidente da República e do Vice‑Presidente, mantendo essa posição como linha dura do partido.",
+    "A reunião entre Lula e Valdemar está marcada para as 16h da terça‑feira, no Palácio do Planalto, e foi organizada a partir de conversas entre os presidentes dos partidos PL e PT.",
+    "A manifestação de Edinho, feita antes do encontro, deixa claro que a intenção de Lula de ampliar sua base de apoio no Congresso não implica abrir mão das bandeiras consideradas inegociáveis pelo PT.",
+    "O posicionamento do PT indica que, apesar da busca por apoio parlamentar, a discussão sobre anistia aos golpistas permanecerá fora da mesa de negociação entre os partidos."
    ],
    "fonte": "g1 Política",
    "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/edinho-diz-que-lula-dialoga-com-todos-mas-que-anistia-a-golpistas-e-inegociavel-para-o-pt.ghtml",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/3c98490ba12c.webp"
   },
   {
    "titulo": "Após caminhada, Lula diz que investimento precisa estar ‘acima de 20% do PIB’",
    "topicos": [
-    "O presidente Luiz Inácio Lula da Silva declarou neste domingo, 29, em Brasília, que a taxa de investimento do Brasil precisa superar 20% do Produto Interno Bruto (PIB).",
-    "Atualmente, o patamar de investimentos no país está em cerca de 16% do PIB, e o governo tem o objetivo de elevar essa marca para impulsionar o crescimento econômico.",
-    "Durante o evento, o chefe do Executivo enfatizou a relevância da educação para o desenvolvimento nacional e garantiu a continuidade dos aportes na área.",
-    "As declarações foram feitas no pódio da corrida e caminhada MEC 2026, organizada pelo Ministério da Educação na capital federal.",
-    "Lula iniciou a prova por volta das 7h50 e cruzou a linha de chegada perto das 8h30 deste domingo, 29.",
-    "O presidente participou da atividade acompanhado da primeira-dama Rosângela Lula da Silva (Janja), além dos ministros Eduardo Barchini (Educação) e Alexandre Padilha (Saúde)."
+    "No domingo, 29, o presidente Luiz Inácio Lula da Silva afirmou que a taxa de investimento do Brasil precisa ultrapassar 20% do Produto Interno Bruto (PIB), patamar que atualmente se encontra em cerca de 16% do PIB.",
+    "Durante sua declaração, o presidente enfatizou a importância de promover o crescimento do país e garantiu a continuidade dos aportes financeiros na área da educação.",
+    "As declarações foram feitas no pódio da corrida e caminhada MEC 2026, evento organizado pelo Ministério da Educação e realizado em Brasília.",
+    "Lula participou da caminhada com largada por volta das 7h50 e conclusão da prova próxima às 8h30, sendo acompanhado pela primeira-dama Rosângela Lula da Silva (Janja).",
+    "Estiveram presentes no evento autoridades como os ministros Eduardo Barchini, da Educação, e Alexandre Padilha, da Saúde, além de percursos de corrida de 5 km e 10 km."
    ],
    "fonte": "Money Times",
    "link": "https://www.moneytimes.com.br/apos-caminhada-lula-diz-que-investimento-precisa-estar-acima-de-20-do-pib/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/499c45f71591.webp"
   },
   {
    "titulo": "Sem INSS e sem aposentadoria: proposta de micropensões busca levar proteção a motoristas e entregadores de aplicativo",
    "topicos": [
     "Quase 39 milhões de brasileiros trabalham na informalidade, entre eles motoristas e entregadores de aplicativos que não contribuem ao INSS e correm risco de chegar à velhice sem aposentadoria ou patrimônio acumulado.",
-    "A Abrapp (Associação Brasileira das Entidades Fechadas de Previdência Complementar) propõe um modelo de micropensões para autônomos, profissionais de plataformas digitais e MEIs, inspirado em esquemas da Índia, Chile, México e Colômbia, com contribuições vinculadas ao CPF do trabalhador.",
-    "Em simulação, um trabalhador que ganha R$ 28 por hora, trabalha 8 h/dia, 22 dias/mês e participa por 25 anos poderia acumular R$ 433,4 mil, gerando renda de R$ 1.733 mensais vitalícios ou R$ 3.611 mensais por dez anos; a contribuição seria 5 % da corrida ou entrega, com 6 % voluntário da plataforma.",
-    "Os planos seriam flexíveis: quem tem renda maior pode aportar mais, e em períodos de baixa renda os aportes podem ser reduzidos sem sair do plano; contas individuais vinculadas ao CPF permitiriam resgates parciais para acidentes ou despesas inesperadas e incluiriam microsseguros contra perda temporária da capacidade de trabalho.",
-    "A viabilidade depende de regulamentação do INSS e da aprovação do Projeto de Lei Complementar 214/2026, apresentado pelo deputado Tadeu Veneri (PT‑PR), que incorpora a estrutura defendida pela Abrapp para micropensões de baixa renda, autônomos e trabalhadores de plataformas.",
-    "Segundo o IBGE, a taxa de informalidade chegou a 37,5 % em outubro de 2026, totalizando 38,8 milhões de trabalhadores; o modelo busca criar patrimônio para esses profissionais e aliviar a pressão sobre programas assistenciais nas próximas décadas."
+    "A Abrapp propõe um modelo de micropensões para trabalhadores informais, profissionais de plataformas digitais e MEIs, inspirado em esquemas da Índia, Chile, México e Colômbia, com contribuições vinculadas ao CPF e não ao empregador.",
+    "Em simulação, um trabalhador que ganha R$ 28/h, trabalha 8 h/dia, 22 dias/mês e contribui por 25 anos poderia acumular R$ 433,4 mil, gerando renda de R$ 1.733 mensais vitalícios ou R$ 3.611 mensais por dez anos; a contribuição seria 5 % da corrida ou entrega, com 6 % voluntário da plataforma.",
+    "Os planos seriam administrados por entidades fechadas sem fins lucrativos, usando a mesma estrutura de fundos de pensão de grandes empresas; as contribuições seriam flexíveis, permitindo aportes maiores em períodos de alta renda e resgates parciais para acidentes ou despesas inesperadas, além de microsseguros para incapacidade temporária.",
+    "A viabilidade depende de regulamentação do INSS para trabalhadores informais; o Projeto de Lei Complementar 214/2026, apresentado pelo deputado Tadeu Veneri (PT‑PR), incorpora a proposta da Abrapp e estabelece regras específicas para micropensões de baixa renda, autônomos e profissionais de plataformas.",
+    "Dados do IBGE apontam taxa de informalidade de 37,5 % em outubro de 2026, equivalente a 38,8 milhões de trabalhadores, o que pode elevar a pressão sobre programas assistenciais nas próximas décadas; a micropensão busca criar patrimônio para renda futura, não apenas aposentadoria."
    ],
    "fonte": "Money Times",
    "link": "https://www.moneytimes.com.br/sem-inss-e-sem-aposentadoria-proposta-de-micropensoes-busca-levar-protecao-a-motoristas-e-entregadores-de-aplicativo-mlim/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/84a5300a152c.webp"
   },
   {
    "titulo": "Dois homens em minha vida: como um acidente de carro me ensinou novas formas de amor",
    "topicos": [
-    "A americana Kris Armstrong, moradora do Texas, casou-se aos 21 anos com Brandon, que sofreu um grave acidente de carro e teve danos cerebrais severos quando ela estava na faixa dos 20 anos e casada havia apenas dois anos.",
-    "Brandon ficou em coma, abriu os olhos pela primeira vez duas semanas após o acidente e, com o tempo, perdeu a capacidade de caminhar, falar, alimentar-se sozinho, vestir-se e reter memórias recentes.",
-    "Com a evolução do quadro irreversível e a exaustão de cuidar dele em tempo integral, Kris passou a ser vista por ele como mãe e acabou concordando em interná-lo em uma unidade especializada.",
-    "Kris decidiu se divorciar legalmente, mas lutou por quase um ano para obter a tutela legal do ex-marido, comprovando em audiência sua dedicação diária sem oposição da família dele.",
-    "Posteriormente, Kris conheceu James em um aplicativo de relacionamentos, contou toda a história sobre Brandon e os dois começaram a namorar, construindo uma nova vida e tendo duas filhas.",
-    "Brandon integrou-se à nova família, sendo chamado de \"Tio Brandon\" pelas crianças, visitado com frequência e incluído nas celebrações e fotos familiares por quase 18 anos de cuidados contínuos."
+    "Kris Armstrong, do Texas, tinha pouco mais de 20 anos e estava casada há dois anos quando recebeu uma ligação informando que seu marido, Brandon, havia sofrido um grave acidente de carro que resultou em coma e danos cerebrais.",
+    "Brandon abriu os olhos duas semanas após o acidente, mas apresentava déficits cognitivos severos, não conseguia se alimentar, vestir, caminhar ou lembrar datas, exigindo que Kris repetisse informações constantemente.",
+    "Kris passou a ser cuidadora integral, trocando fraldas, alimentando-o e acompanhando consultas, chegando a um colapso emocional que a fez internar Brandon em uma unidade especializada de cuidados.",
+    "Mesmo após decidir o divórcio, Kris buscou a tutela legal de Brandon; o processo durou quase um ano, com documentação diária dos cuidados e sem contestação de familiares, resultando em decisão favorável na audiência.",
+    "Com a tutela garantida, Kris começou a imaginar um futuro fora da situação, criou perfil em aplicativo de relacionamento e informou ao novo parceiro, James, sobre a condição de Brandon e seu papel de cuidadora."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cqwy4nr40wvvo?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/8a91b5c4e68d.webp"
   },
   {
    "titulo": "PF prende Augusto Lima, ex-sócio de Vorcaro",
    "topicos": [
     "A Polícia Federal prendeu preventivamente Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master, conforme mandado do Supremo Tribunal Federal emitido ontem.",
     "A prisão ocorreu durante a 11.ª fase da Operação Compliance Zero.",
-    "Em 2018, Lima adquiriu a Empresa Baiana de Alimentos (Ebal) e a credora de consignado Credcesta, tornando-se sócio do Banco Master no ano seguinte.",
-    "O Master incorporou o Credcesta e Lima deixou todos os cargos executivos da instituição em maio de 2024.",
-    "Em agosto do ano passado, o Banco Central aprovou que Lima assumisse o controle societário do Banco Voiter, renomeado posteriormente como Banco Pleno."
+    "Em 2018, Lima adquiriu a Empresa Baiana de Alimentos (Ebal) e a empresa de crédito consignado Credcesta, tornando-se sócio do Banco Master no ano seguinte, após a incorporação da Credcesta.",
+    "Lima deixou suas funções executivas no Banco Master em maio de 2024.",
+    "O Banco Central aprovou em agosto do ano passado a transferência do controle societário do Banco Voiter para Augusto Lima, instituição que foi renomeada para Banco Pleno."
    ],
    "fonte": "Money Times",
    "link": "https://www.moneytimes.com.br/pf-prende-augusto-lima-ex-socio-de-vorcaro/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/1c3834bc4f19.webp"
   },
   {
    "titulo": "Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
    "topicos": [
-    "No sábado (28), o Departamento de Trabalho e Previdência (DWP) do governo britânico suspendeu seus serviços digitais após ser alvo de um ataque cibernético.",
-    "A invasão afetou as plataformas de pagamento de pensões e benefícios sociais administradas pelo departamento no Reino Unido.",
-    "Um porta-voz do DWP confirmou o incidente em comunicado oficial e informou que a situação passou a ser apurada por especialistas em segurança digital."
+    "O Departamento de Trabalho e Previdência (DWP) do governo britânico suspendeu seus serviços digitais neste sábado (28) após ser alvo de um ataque cibernético.",
+    "A invasão afetou diretamente os sistemas responsáveis pelo processamento e pagamento de pensões e benefícios sociais para a população do Reino Unido.",
+    "Um representante oficial do DWP declarou por meio de nota que a ocorrência já está sob apuração das equipes internas e de especialistas em segurança da informação."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/28/ataque-hacker-tira-do-ar-servicos-de-previdencia-e-beneficios-do-governo-britanico.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/36b571990b0a.webp"
   },
   {
    "titulo": "Bombardeio atinge casamento em Mianmar e deixa cerca de 20 mortos, dizem testemunhas",
    "topicos": [
     "Um ataque aéreo do Exército de Mianmar atingiu uma residência onde ocorria uma cerimônia de casamento neste sábado (28), deixando cerca de 20 mortos segundo testemunhas.",
-    "A investida aconteceu em uma zona de conflito no vilarejo de Moe Bye, localizado na fronteira entre os estados de Shan e Kayah.",
-    "Um representante da fundação Nway Oo Yaung Chi confirmou 21 mortes, sendo cinco de crianças, além de mais de 40 feridos no local.",
-    "Nos últimos três dias, mais de 60 pessoas perderam a vida em bombardeios das Forças Armadas, que também atingiram escola, mosteiro, residência e um mercado.",
-    "O país vive uma guerra civil deflagrada após o golpe de Estado de 2021 que derrubou o governo de Aung San Suu Kyi, acumulando mais de 100 mil mortes no conflito.",
-    "Em outro bombardeio no estado de Rakhine, um mercado em Mrauk-U foi atingido e nove pessoas faleceram, conforme um responsável funerário local."
+    "A ação militar aconteceu em uma zona de conflito no vilarejo de Moe Bye, localizado na fronteira entre os estados de Shan e Kayah.",
+    "Um representante da fundação Nway Oo Yaung Chi confirmou 21 mortes, sendo cinco crianças, e mais de 40 feridos, além de relatar um novo ataque aéreo durante o socorro.",
+    "Nos últimos três dias, mais de 60 pessoas morreram em bombardeios das Forças Armadas, que incluíram alvos como escola, mosteiro, mercado e residência.",
+    "Mianmar vive uma guerra civil iniciada após o golpe de Estado de 2021, que derrubou o governo eleito de Aung San Suu Kyi e já causou mais de 100 mil mortes no total.",
+    "Em outro bombardeio no estado de Rakhine, um ataque a um mercado em Mrauk-U resultou na morte de nove pessoas, conforme um representante funerário local."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/28/bombardeio-casamento-em-mianmar.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/ff146c80d7bb.webp"
   },
   {
    "titulo": "Confrontos eclodem na capital da Albânia enquanto manifestantes pedem a renúncia do primeiro-ministro",
    "topicos": [
-    "Confrontos entre policiais e manifestantes ocorreram neste sábado (28) em Tirana, capital da Albânia, durante um ato que exigia a renúncia do primeiro-ministro Edi Rama.",
-    "A manifestação coincidiu com o 114º aniversário da declaração de independência do país, data que é feriado nacional e motivou a viagem de cidadãos de todo o território e do exterior.",
-    "O ato começou pacífico, mas grupos mascarados quebraram janelas de ministérios e atiraram pedras, coquetéis molotov e pedaços de madeira contra prédios e câmeras.",
-    "A polícia respondeu com o uso de gás lacrimogêneo e canhões de água para conter a multidão, além de realizar revistas em veículos nas principais estradas de acesso à capital."
+    "Confrontos entre policiais e manifestantes ocorreram neste sábado (28) em Tirana, capital da Albânia, durante um ato que exigia a saída do primeiro-ministro Edi Rama.",
+    "Milhares de pessoas participaram do protesto, que coincidiu com o 114º aniversário da declaração de independência e feriado nacional no país.",
+    "Manifestantes mascarados quebraram janelas de ministérios, atiraram pedras e coquetéis molotov, enquanto a polícia usou gás lacrimogêneo e canhões de água.",
+    "A onda de protestos, chamada de Revolução dos Flamingos, começou no fim de maio contra um projeto imobiliário ligado à empresa do genro de Donald Trump, Jared Kushner.",
+    "Em setembro, estudantes realizaram atos por melhorias na educação e nas condições de vida, ampliando as demandas para a renúncia do premiê e mudança no sistema.",
+    "Aposentados relataram viver com 120 euros por mês e pediram o fim da corrupção, enquanto cidadãos viajaram do exterior, como do Reino Unido, para participar do ato."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/28/confrontos-eclodem-na-capital-da-albania-enquanto-manifestantes-pedem-a-renuncia-do-primeiro-ministro.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/8e858299420e.webp"
   }
  ]
 }
