@@ -818,267 +818,307 @@
   {
    "titulo": "Eleição na Espanha tem comparecimento recorde: quem se beneficia?",
    "topicos": [
-    "A Espanha realizou eleições gerais antecipadas neste domingo, convocadas pelo primeiro-ministro Pedro Sánchez em um contexto de forte polarização, debate migratório e crise habitacional. Até as 18h locais (14h de Brasília), a participação atingiu 68,13%, superando em 15 pontos percentuais o mesmo horário de julho de 2023. As urnas fecharam às 20h locais, sendo o recorde histórico de 79,97% registrado em 1982.",
-    "A alta participação eleitoral é tradicionalmente vista como favorável à esquerda, mas analistas apontam que a fragmentação atual e o crescimento da direita podem alterar essa dinâmica. Disputam o pleito Pedro Sánchez (PSOE), Alberto Núñez Feijóo (PP), Santiago Abascal (Vox) e Ada Colau (Frente Ampla). O PP e o Vox defendem revogar restrições a aluguéis e endurecer regras para imigrantes.",
-    "A crise habitacional motivou a antecipação das eleições, com propostas divergentes entre os partidos: o PSOE quer criar 100 mil moradias estatais e manter controle de aluguéis, o PP promete 1 milhão de moradias via setor privado, e o Vox propõe priorizar espanhóis em habitações sociais. Cerca de 70% dos estrangeiros de fora da UE moram de aluguel no país, frente a 14% dos locais.",
-    "A Espanha abriga cerca de 197 mil brasileiros, a segunda maior comunidade no continente, segundo o Itamaraty, com fluxo em expansão de 10 mil brasileiros no terceiro trimestre de 2026 (INE). O país atrai imigrantes pela possibilidade de pedir nacionalidade após dois anos de residência legal ou regularização por arraigo. O governo implementou em 2026 um processo extraordinário com quase 1,2 milhão de pedidos.",
-    "O presidente Luiz Inácio Lula da Silva visitou Madri em 16 de novembro para apoiar Pedro Sánchez, acompanhado do deputado André Janones. A visita gerou críticas da oposição espanhola, como do líder do PP Alberto Núñez Feijóo e da dirigente Isabel Díaz Ayuso. Analistas descartam ruptura diplomática com uma vitória da direita, mas avaliam que uma coalizão PP-Vox pode reduzir o apoio ao acordo UE-Mercosul."
+    "A Espanha realizou neste domingo eleições gerais antecipadas convocadas pelo primeiro-ministro Pedro Sánchez, em meio a forte polarização política, debate migratório e crise habitacional.",
+    "Até as 18h locais (14h de Brasília), a participação atingiu 68,13%, superando em 15 pontos percentuais o mesmo horário de julho de 2023 e configurando um recorde para o período.",
+    "O recorde histórico de comparecimento ao fim da votação é de 79,97%, registrado em 1982, e as urnas fecharam às 20h locais (16h de Brasília).",
+    "A crise de moradia e a imigração foram centrais no pleito, com propostas divergentes: o PSOE propõe controle de aluguéis e 100 mil imóveis públicos, enquanto o PP promete 1 milhão de moradias.",
+    "A Espanha abriga cerca de 197 mil brasileiros, segunda maior comunidade na Europa, com um fluxo que somou cerca de 10 mil novos imigrantes do Brasil no terceiro trimestre de 2026.",
+    "O presidente Lula visitou Madri em 16 de novembro, ao lado do deputado André Janones, para apoiar Pedro Sánchez, gerando críticas da oposição espanhola sobre interferência externa."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/29/eleicao-na-espanha-tem-comparecimento-recorde-quem-se-beneficia.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/3502424ae782.webp"
   },
   {
    "titulo": "No dia seguinte à Black Friday 2026, comércio eletrônico fatura 1,1% menos que em 25",
    "topicos": [
-    "O e-commerce registrou um faturamento de R$ 1,86 bilhão no dia seguinte à Black Friday 2026, uma retração de 1,1% em comparação ao mesmo dia do ano anterior, conforme levantamento da Neotrust, da Confi.",
-    "Apesar da queda no valor financeiro arrecadado no sábado, a quantidade de unidades comercializadas apresentou um avanço de 1,4% na mesma base de comparação anual.",
-    "Na sexta-feira de Black Friday, as vendas alcançaram R$ 5,45 bilhões, alta de 3%, com 10,49 milhões de pedidos, o que representou um crescimento de 10,5%. Na quinta-feira, o faturamento foi de R$ 2,94 bilhões, subindo 16,1%.",
-    "A retração do sábado concentrou-se na madrugada, que caiu 19,8%, enquanto a noite subiu 3,1%. A manhã e a tarde ficaram praticamente estáveis, com variações de 0,8% e 0,1%, respectivamente.",
-    "O desempenho reflete uma mudança de comportamento na qual as compras de novembro estão mais distribuídas, impulsionadas por datas duplas como o 11.11, que faturou R$ 3,8 bilhões, alta de 44,9% sobre 2025.",
-    "Categorias ligadas a cuidados pessoais e lazer cresceram no sábado, com destaque para Beleza e Perfumaria (13,7%), Games (10%), Casa e Construção (9,9%), Eletrodomésticos (5,6%) e Esporte e Lazer (5,3%).",
-    "Em contrapartida, produtos de maior valor agregado recuaram diante do endividamento das famílias e juros altos, liderados por Informática (-17%), Eletrônicos (-16,6%) e Ar e Ventilação (-10,4%)."
+    "O comércio eletrônico faturou R$ 1,86 bilhão no sábado seguinte à Black Friday 2026, uma retração de 1,1% frente ao mesmo dia de 2025, conforme dados da Neotrust, da Confi.",
+    "Apesar da queda no faturamento do sábado, a quantidade de unidades comercializadas no dia avançou 1,4% em comparação ao ano anterior.",
+    "Na sexta-feira de Black Friday, o e-commerce movimentou R$ 5,45 bilhões com alta de 3% e registrou 10,49 milhões de pedidos, expansão de 10,5% na comparação anual.",
+    "Na véspera, quinta-feira, o faturamento atingiu R$ 2,94 bilhões (avanço de 16,1%) e o número de pedidos somou 19 milhões (alta de 18,7%).",
+    "A data dupla 11.11 movimentou R$ 3,8 bilhões em novembro, salto de 44,9% sobre 2025, ilustrando a distribuição das compras ao longo do mês.",
+    "No sábado pós-Black Friday, a madrugada teve queda de 19,8% no faturamento, enquanto a noite cresceu 3,1% e os demais períodos ficaram estáveis.",
+    "Entre os segmentos, Beleza e Perfumaria liderou com alta de 13,7%, enquanto Informática despencou 17% e Eletrônicos recuou 16,6%."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/mercados/no-dia-seguinte-a-black-friday-2026-comercio-eletronico-fatura-11-menos-que-em-25/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/8777c8b7dd28.webp"
   },
   {
    "titulo": "Eleições na Espanha: PP, de centro-direita, lidera apuração dos votos",
    "topicos": [
-    "A apuração das eleições parlamentares na Espanha começou neste domingo (29) com 53,23% das urnas apuradas; o Partido Popular (PP) liderava com 133 deputados, seguido pelo Partido Socialista (PSOE) com 118 e o Vox com 50 cadeiras.",
-    "A pesquisa do instituto Sigma Dos para a RTVE indica vitória do PP com 32,2% dos votos e entre 129 e 134 deputados, Vox entre 44 e 48 cadeiras e PSOE entre 119 e 124; já a pesquisa do SW Demoscopia para a La Séptima projeta o PSOE com 33% dos votos e entre 132 e 138 deputados, ainda permitindo maioria de PP‑Vox.",
-    "Uma eventual aliança PP‑Vox poderia alcançar a maioria parlamentar (mínimo de 176 dos 350 deputados), encerrando oito anos de governo do socialista Pedro Sánchez e marcando a primeira participação da extrema‑direita no poder desde a redemocratização iniciada em 1975.",
-    "Os principais candidatos são Pedro Sánchez (PSOE, centro‑esquerda), Alberto Núñez Feijóo (PP, centro‑direita), Santiago Abascal (Vox, extrema‑direita) e Ada Colau (Frente Ampla, esquerda); o presidente do governo é escolhido pelo Congresso e nomeado pelo rei Felipe VI.",
-    "O comparecimento às urnas foi recorde, com 68,15% dos eleitores votando até as 14h (horário de Brasília), 15 pontos percentuais acima de 2023 e mais de 4,5 pontos acima do recorde anterior registrado em 1996.",
-    "Imigração e custo de vida dominaram o debate; protestos em agosto‑setembro, destruição de acampamento em Ceuta, controle temporário de fronteiras pela Itália afetando viajantes fora da UE e críticas do presidente dos EUA, Donald Trump, à gestão das fronteiras espanholas."
+    "A apuração das eleições parlamentares na Espanha começou neste domingo (29) após o encerramento da votação; com 53,23% das urnas apuradas, o PP lidera com 133 deputados, seguido pelo PSOE com 118 e o Vox com 50 cadeiras.",
+    "A pesquisa do instituto Sigma Dos para a RTVE indica vitória do PP com 32,2% dos votos, projetando entre 129 e 134 deputados; o Vox teria entre 44 e 48 cadeiras e o PSOE entre 119 e 124.",
+    "Já a pesquisa do instituto SW Demoscopia para a La Séptima aponta vitória do PSOE com 33% dos votos, estimando 132 a 138 deputados, embora PP e Vox ainda pudessem somar maioria parlamentar.",
+    "Se a aliança PP‑Vox se confirmar, seria a primeira vez que um partido de extrema‑direita entra no governo desde a redemocratização da Espanha, iniciada em 1975, encerrando oito anos de governo do socialista Pedro Sánchez.",
+    "Os quatro principais candidatos são: Pedro Sánchez (PSOE, centro‑esquerda), Alberto Núñez Feijóo (PP, centro‑direita), Santiago Abascal (Vox, extrema‑direita) e Ada Colau (Frente Ampla, esquerda).",
+    "Para obter maioria absoluta, um bloco precisa de ao menos 176 dos 350 deputados; a Espanha é monarquia parlamentarista, onde o rei Felipe VI é chefe de Estado e o presidente do governo é escolhido pelo Congresso e nomeado pelo rei.",
+    "O comparecimento às urnas foi recorde, com 68,15% dos eleitores votando até as 14h (horário de Brasília), 15 pontos percentuais acima de 2023 e mais de 4,5 pontos acima do recorde anterior de 1996; a eleição foi antecipada devido à insatisfação popular."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/2ca3fa22cf8e.webp"
   },
   {
    "titulo": "Trabuco diz que juros altos travam redução do Custo Brasil",
    "topicos": [
-    "O futuro ministro da Fazenda, Luiz Carlos Trabuco, apontou que os juros elevados e o custo do capital travam a competitividade do Brasil.",
-    "O artigo foi escrito antes de Trabuco aceitar o convite do presidente Luiz Inácio Lula da Silva para assumir a pasta econômica, sendo publicado em 29 de novembro de 2026.",
-    "O futuro ministro destacou que a taxa de juros no país, uma das mais altas do mundo há anos, inibe investimentos e o empreendedorismo.",
-    "Um estudo do Movimento Brasil Competitivo e da Monitor Deloitte citado no texto estima o Custo Brasil em R$ 3,5 trilhões anuais, o que equivale a 27,5% do PIB de 2025.",
-    "A pesquisa incluiu pela primeira vez o peso dos juros reais, da insegurança e da ilegalidade entre os gargalos estruturais que encarecem a produção nacional.",
-    "Trabuco defendeu ações articuladas de curto, médio e longo prazos, envolvendo os Três Poderes, empresas, trabalhadores e consumidores a partir de 2027."
+    "O futuro ministro da Fazenda, Luiz Carlos Trabuco, apontou que o custo do capital e os juros altos travam a competitividade do Brasil. A declaração consta em um artigo publicado no domingo (29.nov.2026) no jornal O Estado de S. Paulo, redigido antes de ele aceitar o convite de Lula.",
+    "Trabuco destacou que o país tem uma das maiores taxas de juros globais, cenário que paralisa investimentos, inovação e empreendedorismo. No texto, ele argumenta que combater o custo do capital é o passo fundamental para resolver outras questões de produtividade.",
+    "O futuro ministro mencionou um estudo do MBC, feito com apoio da Monitor Deloitte, que calcula o Custo Brasil em R$ 3,5 trilhões anuais. O valor equivale a 27,5% do PIB de 2025 e incluiu pela primeira vez o impacto dos juros reais, da insegurança e da ilegalidade.",
+    "Gargalos como infraestrutura precária, insegurança e incerteza regulatória afetam a cadeia produtiva e chegam ao consumidor final na forma de preços mais altos ou menor oferta. Como exemplo, Trabuco citou indústrias modernizadas que ainda sofrem com falhas no transporte e na entrega.",
+    "O texto defende medidas de curto, médio e longo prazos de forma conjunta para todos os setores, ressaltando avanços em escolaridade, abertura de empresas, digitalização pública e tecnologia. Para 2027, ele afirma que reduzir o Custo Brasil exigirá diálogo entre os Três Poderes."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-economia/trabuco-diz-que-juros-altos-travam-reducao-do-custo-brasil/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/c5d67b98f667.webp"
   },
   {
    "titulo": "Pena de morte para terroristas em Israel pode ser aplicada pela 1ª vez",
    "topicos": [
-    "A Procuradoria Geral Militar de Israel pediu a pena de morte para o palestino Kadri Samara, acusado de matar um franco-israelense em setembro de 2026 na Cisjordânia ocupada, segundo anúncio divulgado pelas Forças de Defesa de Israel no domingo (29.nov.2026).",
-    "Se aprovada pela Justiça, esta será a primeira vez que a Lei da Pena de Morte para Terroristas, sancionada pelo parlamento israelense em março de 2026, será aplicada.",
-    "A legislação foi aprovada pelo Knesset com 62 votos a favor, 48 contra e uma abstenção, determinando a pena capital obrigatória para não-cidadãos que cometam homicídio por terrorismo em regiões específicas, salvo exceções para prisão perpétua.",
-    "A norma retira do comandante das Forças de Defesa de Israel a autoridade para perdoar, atenuar ou comutar sentenças criminais, além de dispensar solicitação específica da acusação para a pena capital.",
-    "O ministro da Defesa de Israel, Israel Katz, parabenizou a Procuradoria Geral Militar pela medida em uma publicação em rede social.",
-    "O crime ocorreu em 20 de setembro de 2026, quando um atirador abriu fogo de dentro de um veículo em direção a uma nascente próxima ao assentamento de Halamish, atingindo Netanel Shukrun, morador de Alei Zahav de cerca de 30 anos.",
-    "Shukrun foi socorrido ao Hospital Beilinson, em Petah Tikva, mas não resistiu aos ferimentos, e o atirador Kadri Samara foi posteriormente detido pelas autoridades."
+    "A Procuradoria Geral Militar de Israel pediu a pena de morte para o palestino Kadri Samara, acusado pelo homicídio de um franco-israelense na Cisjordânia ocupada, conforme anúncio de 29 de novembro de 2026 e confirmado pelas IDF.",
+    "Caso a solicitação seja aprovada pela Justiça, esta será a primeira aplicação da Lei da Pena de Morte para Terroristas, que foi aprovada pelo parlamento israelense em março de 2026.",
+    "A legislação em vigor permite a pena capital obrigatória para moradores da Judeia e de Samaria, excluindo cidadãos ou residentes israelenses, que cometam homicídio intencional em ato terrorista, salvo exceções para prisão perpétua.",
+    "A norma também retira do comandante das Forças de Defesa de Israel a autoridade para comutar, atenuar ou perdoar sentenças criminais, além de dispensar pedido formal de pena capital pela acusação.",
+    "O crime ocorreu em 20 de setembro de 2026, quando o atirador Kadri Samara disparou de um veículo contra Netanel Shukrun, um franco-israelense de aproximadamente 30 anos, em uma nascente próxima ao assentamento de Halamish.",
+    "A vítima chegou a ser encaminhada em estado grave ao Hospital Beilinson, em Petah Tikva, mas não resistiu aos ferimentos, enquanto o agressor fugiu armado e posteriormente acabou detido pelas autoridades."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/pena-de-morte-para-terroristas-em-israel-pode-ser-aplicada-pela-1a-vez/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/82de25b95dcb.webp"
   },
   {
    "titulo": "SpaceX nega uso de Starlink por forças iranianas",
    "topicos": [
-    "No domingo (29.nov.2026), a SpaceX desmentiu publicamente uma reportagem do jornal Washington Post que afirmava que forças iranianas utilizaram o serviço de internet via satélite Starlink em ataques contra militares dos Estados Unidos.",
-    "A empresa de Elon Musk declarou que não possui nenhuma evidência interna, tampouco do Pentágono, de que sua tecnologia foi empregada por forças do Irã após ofensivas americanas e israelenses contra o país.",
-    "O Washington Post havia veiculado no sábado (28.nov) que o CEO ficou furioso com dois usos não autorizados da rede em operações iranianas, baseando-se em relatos de duas fontes familiarizadas com discussões internas.",
-    "Um relatório confidencial teria sido enviado ao secretário de Defesa dos Estados Unidos, Pete Hegseth, detalhando o suposto uso da tecnologia, segundo a publicação jornalística.",
-    "O Departamento de Defesa americano informou à agência Reuters que não tem conhecimento sobre o envio de tal documento ao gabinete do secretário de Defesa.",
-    "A SpaceX classificou a matéria como grosseiramente imprecisa, exigiu que o jornal publique uma retratação e um pedido de desculpas, e destacou que o Irã já declarou a empresa e o Starlink como alvos militares."
+    "Em 29 de novembro de 2026, a SpaceX repudiou publicamente a reportagem do Washington Post que afirmava que forças iranianas usaram o Starlink em ataques a tropas americanas, classificando a informação como falsa.",
+    "O Washington Post publicou a matéria em 28 de novembro de 2026, alegando que Elon Musk ficou irritado ao saber de duas supostas utilizações não autorizadas do Starlink vinculadas a operações iranianas contra forças dos EUA, baseadas em um relatório confidencial ao secretário de Defesa Pete Hegseth.",
+    "A SpaceX declarou que não possui nenhuma evidência interna nem do Pentágono de que o Starlink tenha sido utilizado por forças iranianas, afirmando que tal uso nunca ocorreu.",
+    "O Departamento de Defesa dos EUA, em comunicado à Reuters, disse desconhecer o envio de tal documento ao gabinete do secretário, e nem a SpaceX nem o Ministério das Relações Exteriores do Irã responderam aos pedidos de comentário da agência.",
+    "Em publicação na rede X (ex‑Twitter), a SpaceX informou que alertou o Washington Post semanas antes de que a história era falsa e exigiu retratação e pedido de desculpas, acusando o jornal de irresponsabilidade.",
+    "A controvérsia surge após o Irã ter ameaçado o Starlink, declarando a SpaceX e seu serviço como alvos militares, mas até o momento não há provas concretas de uso do sistema pelas forças iranianas."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-tech/spacex-nega-uso-de-starlink-por-forcas-iranianas/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/c3704ae7899c.webp"
   },
   {
    "titulo": "MinC autoriza captação de R$ 19,7 bi pela Lei Rouanet em 2026",
    "topicos": [
-    "O Ministério da Cultura autorizou 14.219 projetos a captar R$ 19,7 bilhões via Lei Rouanet para o ano de 2026, conforme dados do Salic. Até novembro, contudo, as doações e patrocínios somaram R$ 1,82 bilhão, atingindo 9,2% do total autorizado.",
-    "As artes cênicas lideram o volume de recursos autorizados com R$ 5,76 bilhões divididos em 3.905 propostas, enquanto a música teve mais iniciativas aprovadas, totalizando 4.043 projetos autorizados a captar R$ 5,38 bilhões.",
-    "A música foi o setor que mais arrecadou até novembro, acumulando R$ 526,09 milhões, ao passo que o audiovisual registrou o menor volume de captação, com R$ 110,36 milhões no período.",
-    "Para avançar na adequação e análise técnica, as propostas precisam captar no mínimo 10% do orçamento autorizado. Já o início da execução exige o aval do ministério e a captação de pelo menos 20% do valor aprovado.",
-    "Pessoas físicas podem direcionar até 6% do Imposto de Renda devido para projetos culturais, enquanto empresas tributadas pelo lucro real têm o limite de 4%. As propostas devem ser enviadas pelo Salic para verificação e publicação no DOU."
+    "O Ministério da Cultura autorizou 14.219 projetos culturais a captarem R$ 19,7 bilhões através da Lei Rouanet ao longo de 2026, conforme dados do Salic.",
+    "As doações e patrocínios efetivamente arrecadados para financiar tais iniciativas somaram apenas R$ 1,82 bilhão até novembro, atingindo 9,2% do total autorizado.",
+    "As artes cênicas lideram o volume de recursos autorizados com R$ 5,76 bilhões divididos em 3.905 projetos, enquanto a música teve 4.043 projetos aprovados somando R$ 5,38 bilhões.",
+    "A música foi o setor com maior arrecadação até novembro, registrando R$ 526,09 milhões, ao passo que o audiovisual obteve a menor captação, com R$ 110,36 milhões.",
+    "A autorização do ministério não garante o repasse financeiro, cabendo aos responsáveis buscar doações e patrocínios junto a pessoas físicas e jurídicas.",
+    "Para prosseguirem para a adequação e análise técnica, os projetos exigem a captação mínima de 10% do orçamento autorizado, além de 20% para a execução efetiva.",
+    "O mecanismo permite que pessoas físicas deduzam até 6% do Imposto de Renda devido e pessoas jurídicas no lucro real deduzam até 4% para apoiar a cultura."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-brasil/minc-autoriza-captacao-de-r-197-bi-pela-lei-rouanet-em-2026/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/531067a282bf.webp"
   },
   {
    "titulo": "Foguete sul-coreano SEBIT#2 decola de base no Maranhão",
    "topicos": [
-    "A empresa privada sul-coreana Innospace lançou neste domingo (29.nov.2026) o foguete suborbital SEBIT#2 a partir do Centro Espacial de Alcântara, no Maranhão.",
-    "A operação, batizada de Supersonic Rider 2, estava marcada para 14h30 (horário de Brasília) e decorre de um contrato comercial viabilizado pela Alada (Empresa de Projetos Aeroespaciais do Brasil S.A.).",
-    "O voo de teste teve como objetivo validar ajustes no algoritmo e correções nas aletas de direção feitas após uma falha na primeira tentativa, ocorrida em 19 de agosto de 2026 e interrompida pela FAB.",
-    "O equipamento mede 8,7 metros de comprimento, 70 centímetros de diâmetro e alcança até 100 quilômetros de altitude para testes científicos em microgravidade, sem colocar satélites em órbita.",
-    "O Centro Espacial de Alcântara, inaugurado nos anos 1980 perto de São Luís, é visto como estratégico pela proximidade com a linha do Equador, o que economiza combustível e reduz custos operacionais."
+    "A empresa privada sul-coreana Innospace lançou neste domingo (29.nov.2026) o foguete suborbital SEBIT#2 no Centro Espacial de Alcântara, no Maranhão.",
+    "A operação comercial, batizada de Supersonic Rider 2, teve decolagem programada para 14h30 no horário de Brasília por meio de contrato com a Alada.",
+    "O teste serviu para validar correções no sistema após uma falha anterior em 19 de agosto de 2026, quando a FAB interrompeu o voo aos 35 segundos.",
+    "A investigação da fabricante apontou problemas nas aletas de direção e exigiu ajustes no algoritmo de controle para evitar o desvio de rota ocorrido no teste prévio.",
+    "O SEBIT#2 mede 8,7 metros de comprimento, 70 centímetros de diâmetro e atinge até 100 quilômetros de altitude para testes em microgravidade sem orbitar a Terra."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-tech/foguete-sul-coreano-sebit2-decola-de-base-no-maranhao/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/ee2f87d636aa.webp"
   },
   {
    "titulo": "Suíça flexibiliza exportação de armas para 36 países",
    "topicos": [
-    "Eleitores suíços aprovaram em referendo realizado em 29 de novembro de 2026 a flexibilização das restrições à venda de material militar para 36 nações parceiras, mesmo que estejam em conflito.",
-    "A medida teve 54,3% dos votos favoráveis e contou com a participação de 48% do eleitorado, o equivalente a cerca de 1,4 milhão de votos, segundo o governo.",
-    "A lista de 36 países abrange 30 nações da União Europeia e da Associação Europeia de Livre Comércio, além de Argentina, Austrália, Canadá, Estados Unidos, Japão e Nova Zelândia.",
-    "O Sipri aponta que a Suíça ficou na 20ª posição entre os maiores exportadores mundiais de armas de 2021 a 2025 (0,3% do mercado), após alta de 43% nas vendas em 2025, somando cerca de R$ 6,26 bilhões.",
-    "Toda exportação continuará exigindo licença individual da Secretaria de Estado da Economia, sendo proibida caso haja risco de uso contra civis, repasse ilegal ou para a Ucrânia diretamente."
+    "Eleitores suíços aprovaram em referendo no domingo (29.nov.2026) a flexibilização das restrições à exportação de material militar para 36 nações parceiras, mesmo que estejam em conflito.",
+    "A medida teve 54,3% dos votos favoráveis e contou com a participação de 48% do eleitorado, totalizando cerca de 1,4 milhão de votos, segundo o governo.",
+    "Entre 2021 e 2025, a Suíça ficou na 20ª posição mundial em exportação de armas (0,3% do mercado). Em 2025, o setor cresceu 43% e atingiu cerca de R$ 6,26 bilhões.",
+    "A lista de 36 países inclui 30 nações da União Europeia e da EFTA, além de Argentina, Austrália, Canadá, Estados Unidos, Japão e Nova Zelândia.",
+    "Toda venda exige licença individual da Secretaria de Economia. O envio é proibido se houver risco aos direitos humanos, repasse ilegal ou para a Ucrânia.",
+    "Caso um país europeu parceiro entre em conflito, só poderá receber itens que não lhe confessem vantagem militar direta na situação."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/suica-flexibiliza-exportacao-de-armas-para-36-paises/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/3667b1b31906.webp"
   },
   {
    "titulo": "Opep+ pede segurança em rotas marítimas para estabilizar mercado",
    "topicos": [
-    "Sete nações integrantes da Opep+ realizaram uma reunião por videoconferência no domingo (29.nov.2026) para analisar o cenário global de petróleo e debater ações voltadas à estabilidade de preços e do suprimento de energia.",
-    "O grupo exigiu proteção nas rotas marítimas e em instalações de energia, alertando que atentados e bloqueios geram volatilidade nos preços, atrapalham a distribuição internacional e elevam pressões inflacionárias.",
-    "Participaram da declaração conjunta Argélia, Arábia Saudita, Cazaquistão, Iraque, Kuwait, Omã e Rússia, que reiteraram seu empenho em manter o mercado equilibrado.",
-    "Durante o encontro, a Opep+ optou por preservar os limites vigentes e determinou que não haverá alteração no volume de produção de petróleo ao longo do 1º trimestre de 2027.",
-    "O Brasil faz parte da Carta de Cooperação da Opep+, contudo ficou de fora do encontro virtual e não tomou parte nas deliberações sobre as metas de produção."
+    "Sete países da Opep+ (Argélia, Arábia Saudita, Cazaquistão, Iraque, Kuwait, Omã e Rússia) realizaram uma reunião por videoconferência no domingo (29.nov.2026).",
+    "O encontro teve como objetivo avaliar o mercado global de petróleo, discutir a estabilidade dos preços e garantir a segurança do abastecimento de energia.",
+    "Em nota oficial, o grupo alertou que ataques a infraestruturas energéticas e interrupções em rotas marítimas prejudicam a oferta global e geram pressões inflacionárias.",
+    "Os países integrantes decidiram manter inalteradas as cotas atuais de produção de petróleo, sem ajustes previstos para o 1º trimestre de 2027.",
+    "O Brasil faz parte da Carta de Cooperação da Opep+, mas ficou de fora tanto da reunião quanto das deliberações sobre os níveis de produção."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/opep-pede-seguranca-em-rotas-maritimas-para-estabilizar-mercado/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/8e36a8e2be11.webp"
   },
   {
    "titulo": "Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques",
    "topicos": [
-    "Entre 30 de novembro e 04 de dezembro de 2026, a economia brasileira focará na divulgação do PIB do terceiro trimestre e do Caged de outubro, que projeta a criação de 100 mil postos formais.",
-    "O Bradesco prevê recuo de 0,2% no PIB trimestral, refletindo a desaceleração econômica devido aos juros restritivos e à perda de fôlego industrial e de serviços.",
-    "Projeções do Itaú indicam queda trimestral de 0,1% na indústria e de 1,7% na agricultura, além de altas de 0,4% nos serviços, 0,1% no consumo das famílias e 1,1% nos investimentos.",
-    "Na política nacional, após a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda, as atenções voltam-se para a escolha do titular da Casa Civil e o ritmo do ajuste fiscal.",
-    "Na segunda-feira, a agenda doméstica traz ainda o Indicador de Incerteza da Economia da FGV e o Relatório Focus do Banco Central, seguidos pelo IPC-S e pelo PMI industrial na terça-feira.",
-    "Quarta-feira trará o IPC da Fipe, o fluxo cambial semanal do Banco Central e a divulgação oficial do PIB do terceiro trimestre pelo IBGE, com expectativa de retração trimestral de 0,2%.",
-    "A agenda internacional dos EUA destaca os dados de vagas em aberto do JOLTS na terça-feira, os pedidos de auxílio-desemprego na quinta-feira e a taxa de desemprego de novembro na sexta-feira."
+    "Entre 30 de novembro e 04 de dezembro de 2026, a agenda econômica destaca a divulgação do PIB do terceiro trimestre do Brasil e os dados de emprego dos Estados Unidos.",
+    "O Bradesco projeta uma queda de 0,2% no PIB brasileiro do terceiro trimestre, refletindo a desaceleração econômica decorrente dos juros restritivos.",
+    "O Itaú estima retrações de 0,1% na indústria e de 1,7% na agricultura, além de altas de 0,4% em serviços, 0,1% no consumo das famílias e 1,1% em investimentos.",
+    "Na política brasileira, o foco recae sobre as futuras nomeações ministeriais para o próximo mandato presidencial, especialmente o chefe da Casa Civil, após a confirmação de Luiz Carlos Trabuco na Fazenda.",
+    "A agenda doméstica de segunda-feira traz o Caged de outubro, com expectativa de abertura de 100 mil postos formais, o Indicador de Incerteza da Economia da FGV e o Relatório Focus.",
+    "Na quarta-feira, o IBGE divulga o PIB do terceiro trimestre com previsão de retração trimestral de 0,2%, enquanto a quinta-feira traz a Pesquisa Industrial Mensal de outubro com alta estimada em 0,5%.",
+    "Nos Estados Unidos, os destaques da semana incluem o relatório JOLTS na terça-feira, os pedidos de auxílio-desemprego na quinta-feira e a taxa de desemprego de novembro na sexta-feira."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/ff13d284ea67.webp"
   },
   {
    "titulo": "Força Aérea investiga incidente de proximidade entre 3 aviões em voo",
    "topicos": [
-    "O Cenipa, órgão da FAB, abriu investigação sobre um incidente de proximidade envolvendo 3 aeronaves, ocorrido em 6 de novembro de 2026.",
-    "Um avião da Azul, que decolou do Aeroporto de Viracopos, em Campinas (SP), ficou abaixo da distância mínima de segurança de outras 2 aeronaves durante a subida.",
-    "O episódio foi classificado no relatório preliminar como perda de separação mínima, sem registro de colisão ou feridos, segundo informações divulgadas em 29 de novembro de 2026.",
-    "A aeronave da Azul tinha como destino o Aeroporto Internacional Afonso Pena, situado na região metropolitana de Curitiba (PR).",
-    "A Azul declarou que cumpre rigorosamente os procedimentos operacionais e colocou-se à disposição para colaborar com a apuração do Cenipa.",
-    "A investigação busca identificar os fatores contribuintes e prevenir novas ocorrências sem apontar culpados, e o órgão não estabeleceu prazo para conclusão."
+    "O Cenipa, ligado à FAB, investiga um incidente de proximidade entre 3 aeronaves registrado em 6 de novembro de 2026. A ocorrência envolveu um avião da Azul que decolou do Aeroporto de Viracopos, em Campinas (SP).",
+    "A aeronave da Azul seguia para o Aeroporto Internacional Afonso Pena, na região metropolitana de Curitiba (PR), e o problema aconteceu durante a fase de subida. Não houve colisão nem registro de feridos.",
+    "O relatório preliminar classificou o caso como \"perda de separação mínima\", que acontece quando aviões ficam mais próximos do que o permitido pelas regras de tráfego aéreo. A trajetória foi captada pela plataforma Flightradar24.",
+    "A Azul declarou que cumpre rigorosamente os procedimentos operacionais e regulamentações, colocando-se à disposição para colaborar com a apuração. A FAB e os detalhes sobre as outras 2 aeronaves não foram detalhados.",
+    "A investigação conduzida pelo Cenipa tem o objetivo de identificar os fatores contribuintes e evitar novos episódios, sem apontar culpados. O órgão não estabeleceu um prazo final para a conclusão dos trabalhos."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/forca-aerea-investiga-incidente-de-proximidade-entre-3-avioes-em-voo/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/241099c8f440.webp"
   },
   {
    "titulo": "Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador",
    "topicos": [
-    "Em agosto de 1888, o Lyceum Theatre, em Londres, encenou a produção americana de \"O Estranho Caso do Dr. Jekyll e do Sr. Hyde\", sob a gerência de Bram Stoker, que estava prestes a iniciar a escrita de Drácula, coincidindo com a onda de assassinatos que depois seriam atribuídos a Jack, o Estripador.",
-    "O jornal Pall Mall Gazette, dirigido por W. T. Stead, adotou um estilo sensacionalista conhecido como \"jornalismo amarelo\" e, em 10 de setembro de 1888, sugeriu que o assassino poderia ser um aristocrata decadente, ligando os crimes a questões morais da época.",
-    "O ator Richard Mansfield, que interpretou Jekyll e Hyde na peça, recebeu uma denúncia à polícia de que poderia ser Jack, o Estripador; para recuperar a simpatia do público, organizou apresentações beneficentes de comédias.",
-    "Em outubro de 1888, a Gazette publicou uma carta afirmando que a peça havia influenciado os assassinatos, embora historiadores, como Christopher Frayling, apontem que o mito foi criado nos clubes de cavalheiros do oeste de Londres a partir de informações policiais escassas.",
-    "Frayling destaca que a intensa cobertura da Gazette, somada ao ressentimento de Stead contra o comissário da Polícia Metropolitana, Sir Charles Warren, aumentou a notoriedade do assassino e transformou o caso em pânico moral.",
-    "Todas as vítimas eram mulheres pobres forçadas à prostituição; Stead usou os crimes para denunciar a prostituição infantil e criticar a elite, campanha que continuou até sua morte no Titanic em 1912.",
-    "Em 1988, a BBC revisitou arquivos policiais e do Ministério do Interior para investigar se a lenda havia encoberto a verdadeira identidade do assassino, confirmando o legado duradouro do sensacionalismo do século XIX."
+    "A lenda de Jack, o Estripador, ganhou força em Londres em um contexto de imaginação coletiva febril, impulsionada por obras como O Médico e o Monstro e Sherlock Holmes.",
+    "Em dezembro de 1887, o personagem Sherlock Holmes apareceu pela primeira vez. Em agosto de 1888, o Lyceum Theatre encenava a adaptação de Dr. Jekyll e Mr. Hyde.",
+    "O jornal Pall Mall Gazette, dirigido por W. T. Stead, usou um estilo sensacionalista (\"jornalismo amarelo\") para cobrir os assassinatos iniciados em 31 de agosto de 1888.",
+    "A imprensa especulou que o assassino poderia ser um aristocrata decadente, um médico devido ao uso da faca, ou um imigrante pobre dos bairros do East End.",
+    "O diretor W. T. Stead aproveitou os crimes para promover reformas morais, atacar vícios da elite e criticar o comissário da Polícia Metropolitana, sir Charles Warren.",
+    "Em um memorando de 1894, o chefe da Scotland Yard, sir Melville Macnaghten, listou três suspeitos: o advogado Montague Druitt, o barbeiro Aaron Kosminski e o médico Michael Ostrog."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/29/como-a-imprensa-sensacionalista-do-seculo-19-transformou-em-mito-jack-o-estripador.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/4e65ea30708f.webp"
   },
   {
    "titulo": "Presidente da Petrobras tocará sino da Bolsa de Nova York",
    "topicos": [
-    "A presidente da Petrobras, Magda Chambriard, tocará o sino de abertura do pregão da Bolsa de Valores de Nova York na quarta-feira (2.dez.2026).",
-    "O evento celebra os 25 anos da presença da petroleira brasileira na lista das ADRs, que são certificados negociados em dólar no mercado dos Estados Unidos.",
-    "Durante a comemoração, a estatal apresentará o crescimento de 100% na produção de petróleo e o retorno total de 1.633% em dólares aos acionistas no período.",
-    "Em 23 de novembro, a empresa divulgou um plano de investimentos de US$ 122 bilhões (cerca de R$ 650 bilhões) voltado para os próximos 5 anos.",
-    "O novo planejamento financeiro representa um acréscimo de 12% em relação ao plano anterior de 2025, direcionando os recursos majoritariamente para exploração e produção."
+    "A presidente da Petrobras, Magda Chambriard, tocará o sino de abertura do pregão na Bolsa de Valores de Nova York na quarta-feira, 2 de dezembro de 2026.",
+    "O evento comemorará os 25 anos em que a petroleira brasileira integra a lista de ADRs, certificados negociados em dólar nos Estados Unidos que representam ações estrangeiras.",
+    "Durante a celebração, a estatal apresentará o balanço de seus últimos 25 anos, destacando a expansão de 100% na extração de petróleo.",
+    "A empresa também apontará que o retorno total de suas ADRs para os acionistas acumulou 1,633% em dólares ao longo desse período de um quarto de século.",
+    "Em 23 de novembro, a companhia divulgou um planejamento de investimentos de US$ 122 bilhões, equivalente a cerca de R$ 650 bilhões, para o horizonte de 5 anos.",
+    "O novo montante de aportes indica um acréscimo de 12% em relação ao plano anterior de 2025, com foco prioritário na atividade de exploração e produção petroleira."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-economia/presidente-da-petrobras-tocara-sino-da-bolsa-de-nova-york/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/5e5d38906c2e.webp"
   },
   {
    "titulo": "Sarney e família aguardam lançamento de foguete no Maranhão",
    "topicos": [
     "O ex-presidente José Sarney, de 96 anos, acompanhou o lançamento de um foguete sul-coreano em 29 de novembro de 2026 no Centro Espacial de Alcântara, no Maranhão.",
-    "Sarney assistiu à operação ao lado da esposa Marly, da filha Roseana Sarney e de bisnetos, destacando a relevância da missão para a ciência nacional.",
-    "O lançamento do veículo suborbital SEBIT#2, desenvolvido pela empresa Innospace, estava previsto para as 14h30 e é fruto de contrato com a Alada.",
-    "O SEBIT#2 possui 8,7 metros de comprimento, 70 centímetros de diâmetro e atinge até 100 quilômetros de altitude para experimentos em microgravidade.",
-    "Este foi o segundo teste do SEBIT; o primeiro ocorreu em 19 de agosto de 2026 e foi interrompido pela FAB após o foguete desviar da rota.",
-    "O histórico da Innospace em Alcântara inclui o teste do Hanbit-TLV em março de 2023, a explosão do Hanbit-Nano em dezembro de 2025 e nova tentativa prevista para o 1º semestre de 2027.",
-    "Inaugurado nos anos 1980 perto de São Luís, o Centro Espacial de Alcântara é estratégico devido à proximidade com a linha do Equador, que reduz custos operacionais."
+    "Sarney assistiu à operação ao lado da mulher, Marly, da filha Roseana Sarney e de bisnetos, destacando a relevância da missão para a ciência nacional.",
+    "O lançamento do veículo suborbital SEBIT#2, desenvolvido pela Innospace, estava previsto para as 14h30 e decorre de um contrato comercial viabilizado pela Alada.",
+    "O SEBIT#2 mede 8,7 metros de comprimento, possui 70 centímetros de diâmetro e atinge até 100 quilômetros de altitude para experimentos científicos em microgravidade.",
+    "Este foi o segundo teste do modelo SEBIT, após uma primeira tentativa em 19 de agosto de 2026 interrompida pela FAB por desvio de rota.",
+    "A Innospace opera na base maranhense desde 2023, tendo realizado testes anteriores como o Hanbit-TLV e programado uma nova tentativa do Hanbit-Nano para o 1º semestre de 2027."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-gente/sarney-e-familia-aguardam-lancamento-de-foguete-no-maranhao/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/3ae481d0aaa8.webp"
   },
   {
    "titulo": "Da bolha de IA à China: os 10 maiores riscos para seus investimentos em 2027",
    "topicos": [
-    "A desaceleração dos investimentos em IA é apontada como o risco mais citado por bancos e gestoras, podendo gerar retornos menores, produtividade abaixo do esperado e excesso de capacidade, o que poderia desencadear uma correção que se estenda além das empresas de tecnologia, segundo NatWest; a PGIM alerta para uma possível recessão nos EUA provocada por choques de demanda ligados à IA ou por aperto excessivo do Fed.",
-    "Na semana encerrada em 20 de novembro, o Nasdaq recuou cerca de 10%, seu pior desempenho semanal desde março de 2020; já na segunda‑feira seguinte (23), as ações da Nvidia subiram 31% após o retorno de Jensen Huang ao comando, impulsionando a recuperação das bolsas americanas.",
-    "A PGIM atribui 30% de probabilidade a uma guerra em larga escala no Oriente Médio em outubro de 2026, o que poderia elevar o preço do petróleo acima de US$ 120 o barril; o Brent fechou em 27 de novembro a US$ 95,44, alta de cerca de 3% na semana, mas projeta queda de quase 16% no mês, enquanto o Deutsche Bank vê o Brent caindo de US$ 90 no 1º trimestre para US$ 70 no segundo semestre de 2027.",
-    "Em 25 de novembro, os houthis reivindicaram ataque à refinaria de Ras Tanura (Arábia Saudita) e navios foram alvejados no Estreito de Ormuz; o negociador‑chefe iraniano afirmou em 24 de novembro que Teerã não negociará com os EUA até que sete condições sejam atendidas, enquanto em 28 de novembro o embaixador iraniano no Paquistão disse que as conversas continuam, porém em ritmo mais lento. A Opep+ adiou em 29 de novembro a definição das metas de produção para 2027, mantendo as cotas do 1º trimestre e estendendo a revisão de capacidade até o fim de março.",
-    "O núcleo do índice de preços de gastos com consumo (PCE) subiu 3,3% em outubro, mantendo a pressão inflacionária; a PGIM indica risco de alta inflação que pode forçar novos aumentos de juros, possivelmente provocando rupturas nos mercados, enquanto o NatWest alerta que bancos centrais podem tolerar inflação acima da meta por mais tempo, exigindo prêmios maiores nos títulos de longo prazo.",
-    "Os dez maiores riscos para investimentos em 2027 serão debatidos no evento online gratuito \"Onde Investir InfoMoney 2027\", que ocorrerá de 7 a 11 de dezembro, com inscrições abertas."
+    "Bancos e gestoras internacionais listam os 10 maiores riscos para investimentos em 2027, destacando desaceleração da IA, escalada de conflito no Irã, inflação persistente e juros mais altos, entre outros, conforme relatório divulgado.",
+    "A desaceleração dos investimentos em IA é o risco mais citado; retornos menores, baixa produtividade e excesso de capacidade podem levar a reavaliações de empresas de tecnologia, com efeito contagiante, segundo NatWest e PGIM, que também aponta risco de recessão nos EUA por choques de demanda ligados à IA.",
+    "O mercado já refletiu a preocupação: na semana encerrada em 20 de novembro, o Nasdaq recuou cerca de 10%, pior queda semanal desde março de 2020; porém, em 23 de novembro, as ações da Nvidia subiram 31% com o retorno de Jensen Huang, impulsionando recuperação nas bolsas americanas.",
+    "A possibilidade de escalada da guerra no Irã tem 30% de probabilidade em outubro de 2026, segundo PGIM; um conflito em larga escala poderia elevar o preço do petróleo acima de US$ 120 o barril, enquanto o Brent fechou em 27 de novembro a US$ 95,44, alta de 3% na semana.",
+    "Eventos recentes incluem ataque dos houthis a Ras Tanura (25 de novembro) e retomada de ataques no Estreito de Ormuz, além de declarações do negociador-chefe iraniano de que Teerã não negociará com EUA até que sete condições sejam atendidas (24 de novembro), enquanto o embaixador iraniano no Paquistão informou que diálogos continuam, porém mais lentos (28 de novembro).",
+    "A Opep+ adiou a definição das metas de produção para 2027 em reunião de 29 de novembro, mantendo cotas inalteradas no primeiro trimestre; a revisão da capacidade, contestada por Iraque e Cazaquistão, foi estendida até o fim de março.",
+    "A inflação nos EUA mostra sinais de resistência: o núcleo do índice de preços de gastos com consumo (PCE) subiu 3,3% em outubro, o que pode levar bancos centrais a prolongar ciclos de aperto monetário ou tolerar inflação acima da meta, gerando incerteza sobre a trajetória dos juros, conforme PGIM e NatWest."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/onde-investir/os-10-maiores-riscos-para-seus-investimentos-em-2027/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/4c8bcc1cd218.webp"
   },
   {
    "titulo": "Eleição na Espanha: direita larga na frente na apuração",
    "topicos": [
-    "Com mais de 30% dos votos apurados nas eleições gerais de 29/11, o Partido Popular (PP) liderado por Alberto Núñez Feijóo registra 31,1% e o Vox de Santiago Abascal, 15,1%, totalizando 132 e 49 cadeiras respectivamente, números que superariam a maioria absoluta de 176 assentos no Congresso de 350 cadeiras.",
-    "O PSOE, partido do primeiro‑ministro Pedro Sánchez, aparece como segunda força com 30,1% dos votos e 115 cadeiras, enquanto a soma das duas legendas de direita já ultrapassa a maioria necessária para governar.",
-    "O comparecimento às urnas foi de ao menos 78% do eleitorado, segundo o Ministério do Interior, ultrapassando os 66% de 2023 e aproximando‑se do recorde histórico de 79,97% registrado em 1982, podendo tornar‑se o maior desde a transição democrática dos anos 1970.",
-    "A votação encerrou às 20h (horário local) – 16h em Brasília – e a apuração ainda é provisória, mas já atrai atenção internacional devido ao ciclo eleitoral europeu que inclui França, Polônia e Itália, podendo reconfigurar o cenário político do continente.",
-    "Sánchez enfrenta diversas investigações: seu ex‑colaborador José Luis Ábalos foi condenado a 24 anos por corrupção, Santos Cerdán está sendo processado por acusações semelhantes, e sua esposa Begoña Gómez será julgada por tráfico de influência, alegando manobras políticas sujas.",
-    "A crise habitacional, tema central da campanha, tem 70% dos estrangeiros fora da UE vivendo de aluguel contra 14% dos espanhóis; propostas de limitar reajustes de aluguéis e suspender despejos de vulneráveis foram bloqueadas pelo Congresso.",
-    "A direita, representada por Vox, descreve o governo de Sánchez como \"máfia criminosa\" e critica suas alianças com partidos de extrema esquerda e separatistas, alimentando retórica de que o líder seria amoral e focado apenas em permanecer no poder."
+    "As eleições gerais da Espanha foram realizadas no domingo, 29/11, com as urnas encerrando às 20h (horário local) ou 16h (horário de Brasília). O Ministério do Interior informou que a participação foi de ao menos 78% do eleitorado, superando os 66% de 2023 e aproximando‑se do recorde de 79,97% de 1982.",
+    "Na apuração provisória, que já contabiliza mais de 30% dos votos, o Partido Popular (PP) liderado por Alberto Núñez Feijóo obteve 31,1% dos votos, o que lhe garante 132 cadeiras no Congresso de 350 assentos.",
+    "O Vox, de direita radical e comandado por Santiago Abascal, recebeu 15,1% dos votos, resultando em 49 cadeiras; juntos, PP e Vox somam 181 assentos, ultrapassando a maioria absoluta necessária de 176 cadeiras.",
+    "O Partido Socialista Operário Espanhol (PSOE), liderado pelo atual primeiro‑ministro Pedro Sánchez, ficou em segundo lugar com 30,1% dos votos e 115 cadeiras, ainda distante da maioria necessária para governar.",
+    "O pleito ocorre num contexto europeu de eleições consecutivas (França, Polônia e Itália) e reflete o descontentamento social com o alto custo de vida e escândalos de corrupção que ameaçam o mandato de oito anos de Sánchez.",
+    "Sánchez enfrenta diversas investigações judiciais, incluindo a condenação de seu ex‑colaborador José Luis Ábalos a 24 anos de prisão por corrupção e processos contra sua esposa Begoña Gómez por tráfico de influência, além de críticas da direita que o rotulam de autocrata."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/5f778a34fcb2.webp"
   },
   {
    "titulo": "Por que o caçador que sobreviveu a um ataque de urso e inspirou filme com DiCaprio ainda fascina historiadores",
    "topicos": [
-    "A história real do caçador de peles Hugh Glass, que sobreviveu a um ataque brutal de urso pardo nos Estados Unidos em 1823, inspirou o filme O Regresso e continua fascinando historiadores dez anos após a vitória de Leonardo DiCaprio no Oscar.",
-    "Em agosto de 1823, Glass foi gravemente ferido por uma ursa e seus filhotes enquanto explorava o terreno à frente de seu grupo, sofrendo 15 ferimentos letais antes de ser abandonado sem equipamentos por seus companheiros John Fitzgerald e Jim Bridger.",
-    "A oferta de trabalho de William Ashley pagava US$ 200 por ano para atrair caçadores que subiam o rio Missouri em busca de peles de castor, em um modelo de negócio que eliminava intermediários indígenas e aumentava as tensões na década de 1820.",
-    "Apos ser abandonado sem armas ou suprimentos, Glass sobreviveu rastejando, bebendo água de fontes, comendo frutas e carne de cascavel, enquanto larvas de moscas limparam o tecido putrefacto de suas costas infeccionadas.",
-    "Após chegar ao posto de comércio de Fort Kiowa no início de outubro de 1823 e se recuperar por uma semana, Glass perdoou Jim Bridger, mas não pôde matar John Fitzgerald por ele ter se juntado ao Exército dos Estados Unidos, contentando-se em reaver seu rifle.",
-    "Dez anos após o ataque do urso, Hugh Glass morreu em um confronto com a tribo arikara perto do rio Yellowstone, com local de sepultamento desconhecido, consolidando seu legado como um símbolo de resiliência e sobrevivência."
+    "A fascinante história real do caçador Hugh Glass, que sobreviveu a um ataque brutal de urso e inspirou o filme O Regresso, completa 10 anos da premiação de Leonardo DiCaprio no Oscar.",
+    "Em 1823, nos Estados Unidos, Glass foi atacado por uma ursa parda e seus filhotes, sofrendo 15 ferimentos graves, traqueia perfurada e costelas e pescoço expostos.",
+    "O grupo de caçadores ofereceu recompensa para dois homens, Jim Bridger e John Fitzgerald, cuidarem de Glass até sua morte iminente, mas ele foi abandonado sem equipamentos.",
+    "Apesar da carne putrefata nas costas e ferimentos infeccionados, Glass sobreviveu rastejando pela natureza, comendo frutas e carne de cascavel, e sendo auxiliado por indígenas lakota.",
+    "No início de outubro de 1823, Glass chegou a Fort Kiowa para se recuperar e partiu em busca de vingança, perdoando Bridger mas recuperando seu rifle de Fitzgerald.",
+    "Dez anos após o ataque do urso, Hugh Glass morreu em um confronto com a tribo arikara perto do rio Yellowstone, com local de sepultamento desconhecido."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cw987d8plejzo?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/12c73ccb65ce.webp"
   },
   {
    "titulo": "Sony inaugura primeira pop-up Pro Shop no Brasil em São Paulo",
    "topicos": [
-    "A Sony Brasil abriu sua primeira Sony Pro Shop no país em formato pop-up, instalada no Instituto Via Foto, no bairro de Pinheiros, zona oeste de São Paulo.",
-    "O projeto é realizado em parceria com a revenda Merlin Foto e Vídeo e permanecerá aberto ao público no período de 1º de dezembro de 2026 até fevereiro de 2027.",
-    "O espaço exibe câmeras, lentes e itens do portfólio da marca, incluindo novidades que podem ser experimentadas de forma prática pelos visitantes.",
-    "A iniciativa busca atender fotógrafos, videomakers, criadores de conteúdo e profissionais do audiovisual, oferecendo atendimento especializado e troca de conhecimento.",
-    "Os visitantes têm à disposição suporte para tirar dúvidas sobre desempenho e tecnologia, além da possibilidade de adquirir os produtos no local com garantia oficial."
+    "A Sony Brasil abriu sua primeira Sony Pro Shop no país no formato pop-up, localizada no Instituto Via Foto, no bairro de Pinheiros, na zona oeste de São Paulo.",
+    "O projeto foi desenvolvido em parceria com a revenda Merlin Foto e Vídeo e permanecerá em funcionamento para o público de 1º de dezembro de 2026 até fevereiro de 2027.",
+    "O espaço oferece aos visitantes a oportunidade de testar câmeras, lentes e outros itens da marca, incluindo novidades do portfólio de equipamentos.",
+    "A iniciativa é voltada para profissionais do audiovisual, fotógrafos, videomakers e criadores de conteúdo que buscam conhecer melhor os recursos dos produtos.",
+    "Os frequentadores contam com suporte técnico especializado para tirar dúvidas sobre o desempenho e a aplicação dos aparelhos tecnológicos.",
+    "Os itens expostos podem ser adquiridos diretamente no local por meio da Merlin Foto e Vídeo, contando com garantia oficial da Sony Brasil."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/29/11/2026/noticias-varejo/sony-inaugura-primeira-pop-up-pro-shop-no-brasil-em-sao-paulo/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/e0a1a3bc4386.webp"
   }
  ]
 }
