@@ -150,7 +150,7 @@
    "categoria": "Varejo",
    "erro_materia": "não achou o texto principal",
    "erro_ia": "texto da matéria não encontrado",
-   "tentativas_ia": 1,
+   "tentativas_ia": 2,
    "imagem": "img/2026/11/8b3fc9f437a7.webp"
   },
   {
@@ -456,10 +456,16 @@
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-saude/controle-rigoroso-da-pressao-protege-o-cerebro-apos-avc-diz-estudo/",
    "categoria": "Política",
-   "erro_materia": "TooManyRedirects: Exceeded 30 redirects.",
-   "erro_ia": "texto da matéria não encontrado",
-   "tentativas_ia": 1,
-   "imagem": "img/2026/11/fe35f6f3517c.webp"
+   "imagem": "img/2026/11/fe35f6f3517c.webp",
+   "topicos": [
+    "Um estudo brasileiro revelou que manter a pressão sistólica abaixo de 120 mmHg reduz em 21% o risco de novos eventos cardiovasculares graves em pacientes que já sofreram AVC.",
+    "Batizado de OPTIMAL-STROKE, o ensaio clínico acompanhou 4.368 pessoas com histórico de AVC isquêmico ou ataque isquêmico transitório entre 2019 e 2022 em 30 centros pelo Brasil.",
+    "A pesquisa foi conduzida pelo Einstein Hospital Israelita em parceria com o Ministério da Saúde via Proadi-SUS, sendo publicada em 7 de novembro no The New England Journal of Medicine.",
+    "O grupo com a meta intensiva (abaixo de 120 mmHg) registrou 236 casos de complicações, enquanto o grupo convencional (abaixo de 140 mmHg) teve 297 ocorrências.",
+    "Para atingir as metas, os pacientes do tratamento intensivo usaram uma média de 3 remédios anti-hipertensivos, comparado a 2 medicamentos utilizados pelo grupo padrão.",
+    "O estudo apontou que o tratamento intensivo exigiu atenção à função renal devido a mais casos de queda sustentada nessa função, além da necessidade de dieta com menos sódio."
+   ],
+   "detalhada": true
   },
   {
    "titulo": "Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda(30)",
@@ -495,498 +501,572 @@
   {
    "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
    "topicos": [
-    "O consumo de carne suína no Brasil deve crescer 7% este ano e alcançar o recorde de 4,5 milhões de toneladas, segundo relatório da Consultoria Agro do Itaú BBA.",
-    "O volume representa 21,3 quilos por habitante, o maior patamar da série histórica do banco, impulsionado pela alta nos preços da carne bovina.",
-    "Apesar dos recordes de produção, exportação e consumo interno previstos para 2026, a oferta superior à demanda derrubou os preços e pressionou as margens dos produtores.",
-    "As Filipinas, principal mercado externo da carne suína brasileira, suspenderam as compras do produto por 60 dias e investigam a adoção de salvaguardas para proteger produtores locais.",
-    "Para 2027, o Itaú BBA projeta continuidade no crescimento da produção e preços de venda abaixo do custo de produção, impactando principalmente os produtores independentes."
+    "O consumo de carne suína no Brasil deve crescer 7% este ano em relação a 2025, atingindo o recorde de 4,5 milhões de toneladas, segundo o Itaú BBA.",
+    "O volume equivale a 21,3 quilos por habitante, impulsionado pelo encarecimento da carne bovina, que tornou o porco uma opção mais barata.",
+    "Apesar do consumo recorde, a produção tem crescido acima da capacidade de absorção, gerando excesso de oferta e pressionando as margens dos produtores.",
+    "As Filipinas, principal destino da carne suína brasileira, suspenderam as compras por 60 dias e investigam a adoção de salvaguardas para 2027.",
+    "A suinocultura também monitora os custos de produção para 2027, visto que problemas climáticos na segunda safra de milho podem encarecer a ração."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/631085ed82c6.webp"
   },
   {
    "titulo": "Dólar e Ibovespa operam em alta, com foco em dados econômicos e exterior",
    "topicos": [
-    "Na sessão desta segunda-feira (30) por volta das 10h10, o dólar operava em alta de 0,85%, cotado a R$ 5,5616, enquanto o Ibovespa subia 0,31%, aos 177.119 pontos.",
-    "A dívida bruta do Brasil atingiu 83,7% do PIB em outubro, conforme dados divulgados nesta segunda-feira (30) pelo Banco Central.",
-    "O governo anunciou em quinta-feira (26) a escolha de Luiz Carlos Trabuco para assumir o Ministério da Fazenda a partir de 2027, sendo o primeiro nome confirmado para o quarto mandato de Lula.",
-    "O governo prepara uma PEC de ajuste fiscal e articula a aprovação de pelo menos oito propostas econômicas no Congresso antes do recesso parlamentar, previsto para começar em 23 de dezembro.",
-    "A Câmara dos Deputados aprovou um projeto de lei com medidas de ajuste fiscal para cumprir a meta de 2027, com potencial de gerar até R$ 56 bilhões em economia no próximo ano."
+    "Na segunda‑feira (30), o dólar subiu 0,85% e cotava R$ 5,5616 às 10h10, enquanto o Ibovespa avançava 0,31% e marcava 177.119 pontos.",
+    "Na semana, o dólar recuou 7,07% e o Ibovespa acumulou alta de 6,13%; no mês, o dólar ganhou 1,29% e o Ibovespa 5,15%; no ano, o dólar subiu 0,47% e o Ibovespa 9,59%.",
+    "Investidores aguardam indicadores: PIB do Brasil previsto para quarta‑feira, relatório de emprego payroll dos EUA na sexta, divulgação do Caged à tarde e as novas projeções do Boletim Focus.",
+    "O Banco Central informou que a dívida bruta do Brasil atingiu 83,7% do PIB em outubro.",
+    "O governo anunciou na quinta‑feira (26) que Luiz Carlos Trabuco, presidente do conselho de administração do Bradesco, assumirá o Ministério da Fazenda a partir de 2027, sendo o primeiro ministro confirmado para o quarto mandato de Lula; Trabuco tem 75 anos.",
+    "A indicação de Trabuco, próximo de Lula, foi vista como sinal de maior compromisso com o equilíbrio das contas públicas; Lula pretende aprovar uma PEC de ajuste fiscal antes do recesso parlamentar, que começa em 23 de dezembro.",
+    "Trabuco integra o Conselhão desde 2023, já criticou a taxa Selic de 13,75% ao ano, participou de encontros com Lula e foi sondado para a Fazenda em 2014, mas recusou o convite na época."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/d3ce7e8de8cf.webp"
   },
   {
    "titulo": "Eunício Oliveira deixa trajetória de destaque na política nacional",
    "topicos": [
-    "O deputado federal e ex-presidente do Congresso Nacional Eunício Lopes de Oliveira faleceu neste domingo (29), aos 74 anos, em decorrência de leucemia e mielodisplasia, conforme informou a assessoria do parlamentar.",
-    "A trajetória política de Eunício iniciou em 1972 no MDB. Ele foi eleito deputado federal a partir de 1998 e senador em 2010 com 2,68 milhões de votos, exercendo o mandato no Senado entre 2011 e 2019.",
-    "Durante sua gestão na presidência do Congresso, entre 2017 e 2018 no governo de Michel Temer, promulgou a EC 97/2017, que proibiu coligações partidárias proporcionais a partir de 2020, e conduziu a Reforma Trabalhista (Lei 13.467/2017).",
-    "Na presidência da Comissão de Constituição, Justiça e Cidadania (CCJ) nos dois primeiros anos do mandato, o colegiado realizou 116 reuniões, 16 audiências públicas e apreciou 672 proposições sob sua liderança.",
-    "Em seu discurso de despedida da presidência do Senado, em 19 de dezembro de 2018, registrou a aprovação de mais de 700 matérias em dois anos, sendo 382 em 2017 e mais de 318 em 2018.",
-    "Entre as iniciativas legislativas de sua autoria estão a EC 139, que reconhece tribunais de contas como órgãos essenciais, e as Leis 13.848/2019 (marco legal das agências reguladoras) e 13.799/2019 (incentivos à Sudene e Sudam)."
+    "O deputado federal Eunício Lopes de Oliveira faleceu neste domingo (29), aos 74 anos, após tratamento contra leucemia e mielodisplasia nos últimos meses.",
+    "A carreira política de Eunício começou em 1972 ao ingressar no MDB, e em 1998 ele foi eleito deputado federal pelo Ceará, sendo reeleito duas vezes consecutivas e depois senador em 2010 com 2,68 milhões de votos.",
+    "Como presidente do Congresso Nacional durante o governo de Michel Temer (2017-2018), promulgou a EC 97/2017, que proibiu coligações partidárias proporcionais a partir de 2020, e conduziu a Reforma Trabalhista (Lei 13.467/2017).",
+    "Sua gestão no comando do Congresso coincidiu com a aprovação da LGPD, do Susp, da reforma do ensino médio, do Regime de Recuperação Fiscal e a liberação de saques do FGTS e PIS/Pasep.",
+    "Na área social e municipalista, destacaram-se a destinação de R$ 2 bilhões aos municípios, medidas de combate à violência contra a mulher e a promulgação da EC 96/2017 sobre vaquejadas.",
+    "Eunício também foi autor da Emenda Constitucional 139, que tornou os tribunais de contas órgãos permanentes e essenciais, e da Lei 13.848 de 2019, que criou o novo marco legal das agências reguladoras."
    ],
    "fonte": "Agência Senado",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-nacional",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/525d3e97f23c.webp"
   },
   {
    "titulo": "Boletim Focus eleva projeções de inflação e dólar para 2026",
    "topicos": [
-    "O Banco Central divulgou nesta segunda-feira, 30, o Boletim Focus com novas estimativas de analistas do mercado financeiro para indicadores econômicos.",
-    "A projeção para a inflação oficial, medida pelo IPCA, subiu de 5,15% para 5,17% em 2026, ficando acima do teto da meta estabelecida pelo CMN.",
-    "Para 2026, a meta de inflação é de 3%, com tolerância de 1,5 ponto percentual para mais ou menos, resultando em um limite superior de 4,5%.",
-    "As previsões para o crescimento do PIB em 2026 continuaram inalteradas em 1,7%, enquanto a taxa básica de juros, a Selic, permaneceu em 13,75% ao ano.",
-    "A cotação esperada para o dólar em 2026 passou de R$ 5,55 para R$ 5,60, conforme o levantamento das instituições financeiras.",
-    "A coleta de dados foi finalizada na sexta-feira, 27, após a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027."
+    "Analistas do mercado financeiro elevaram as projeções para a inflação oficial e para a cotação do dólar em 2026, conforme o Boletim Focus divulgado em segunda-feira, 30, pelo Banco Central.",
+    "A estimativa para o IPCA em 2026 subiu de 5,15% para 5,17%, permanecendo acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional.",
+    "Para 2026, a meta oficial de inflação é de 3%, com tolerância de 1,5 ponto percentual para mais ou menos, resultando em um limite superior de 4,5%.",
+    "A projeção do IPCA para 2027 avançou de 5,12% para 5,19%, enquanto a estimativa para 2028 foi mantida em 4%."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/economia/boletim-focus-eleva-projecoes-de-inflacao-e-dolar-para-2026/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/21f020ba139f.webp"
   },
   {
    "titulo": "Cálculo da inflação vai incluir tablets, motos usadas e energéticos a partir de 2027",
    "topicos": [
-    "A partir de janeiro de 2027, o cálculo da inflação oficial no Brasil passará a incluir novos produtos e serviços na cesta analisada pelo IBGE.",
-    "A lista de inclusões divulgada pelo IBGE nesta segunda-feira (30) abrange tablets, motocicletas usadas, bebidas energéticas, bebidas isotônicas, acessórios para celular e vacinas.",
-    "Em contrapartida, itens como serviços de correios, planos de telefonia fixa e artigos de armarinho serão retirados da cesta de consumo.",
-    "A atualização da metodologia também ampliará a cobertura geográfica dos índices com a inclusão do município de Cuiabá, no Mato Grosso.",
-    "As mudanças refletem a revisão das cestas de consumo do IPCA e do INPC, cuja última alteração havia entrado em vigor no ano de 2020.",
-    "A nova estrutura baseia-se nos dados da Pesquisa de Orçamentos Familiares realizada entre 2024 e 2025 para refletir os hábitos atuais das famílias.",
-    "Os novos critérios serão aplicados nos cálculos referentes a janeiro de 2027, cujos resultados oficiais serão divulgados ao público em fevereiro do mesmo ano."
+    "O IBGE divulgou na segunda‑feira, 30 de maio de 2024, que a partir de 2027 a cesta usada para calcular a inflação no Brasil receberá novos produtos e serviços.",
+    "Entrarão na composição do IPCA e do INPC tablets, motocicletas usadas, bebidas energéticas, bebidas isotônicas, acessórios para celular e vacinas, conforme a nova lista apresentada.",
+    "Serão excluídos da cesta serviços de correios, planos de telefonia fixa e artigos de armarinho, que deixaram de refletir os hábitos de consumo atuais.",
+    "A atualização amplia a cobertura regional dos índices, incorporando a cidade de Cuiabá, no Mato Grosso, ao levantamento nacional de preços.",
+    "A revisão, baseada na Pesquisa de Orçamentos Familiares 2024‑2025, segue a última mudança feita em 2020 e ajusta os pesos de cada item no orçamento familiar.",
+    "A nova estrutura será utilizada nos cálculos referentes a janeiro de 2027, cujos resultados deverão ser publicados em fevereiro de 2027."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/economia/noticia/2026/11/30/ipca-calculo-cesta-2027.ghtml",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/414e1bb12b36.webp"
   },
   {
    "titulo": "Vendas no varejo dos EUA sobem 5,8% na black friday de 2026, aponta indicador da Mastercard",
    "topicos": [
-    "As vendas no varejo dos Estados Unidos, sem contar gasolina e automóveis, cresceram 5,8% na Black Friday de 2026 frente a 2025, conforme dados preliminares do Mastercard SpendingPulse divulgados em 29 de novembro.",
-    "O índice da Mastercard abrange lojas físicas e online com todas as formas de pagamento, sem ajuste pela inflação.",
-    "O comércio eletrônico norte-americano teve alta de 13,4% nas vendas, enquanto as lojas físicas registraram avanço de 3,8% mesmo com clima adverso.",
-    "Nos EUA, eletrônicos e software subiram 7,9%, com picos expressivos de 37,9% em 18 de novembro e 43,5% em 19 de novembro impulsionados pelo lançamento de videogames como o GTA VI.",
-    "No Brasil, a Cielo apontou um recorde de 13,2 milhões de transações físicas e online nas primeiras 12 horas da Black Friday de 27 de novembro, alta de 6,4% sobre 2025.",
-    "O resultado brasileiro, medido entre meia-noite e meio-dia, superou a projeção de que o consumo seria diluído ao longo de novembro e de datas promocionais espelhadas."
+    "As vendas no varejo dos Estados Unidos, sem contar gasolina e carros, subiram 5,8% na Black Friday de 2026 frente a 2025, conforme dados preliminares do Mastercard SpendingPulse divulgados em 29 de novembro.",
+    "O indicador do Mastercard abrange lojas físicas e virtuais com qualquer meio de pagamento, sem ajuste pela inflação, apontando alta de 13,4% no e-commerce e de 3,8% no comércio físico.",
+    "O setor de eletrônicos e software nos EUA teve crescimento de 7,9% ante o ano anterior, com picos de 37,9% em 18 de novembro e 43,5% em 19 de novembro devido ao lançamento de videogames como o GTA VI.",
+    "No Brasil, a Black Friday alcançou um recorde de 13,2 milhões de transações físicas e online nas primeiras 12 horas de sexta-feira, 27 de novembro, segundo levantamento da Cielo.",
+    "O volume transacionado no Brasil entre meia-noite e meio-dia superou em 6,4% o mesmo período de 2025, superando a projeção de que as compras seriam diluídas ao longo do mês e em datas promocionais."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/black-friday/vendas-no-varejo-dos-eua-sobem-58-na-black-friday-de-2026-aponta-indicador-da-mastercard/",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/882c7e4bf8a1.webp"
   },
   {
    "titulo": "Ações de 17 varejistas ganham 17,4% em valor de mercado em uma semana, aponta BTG",
    "topicos": [
-    "Após semanas de perdas, 17 varejistas brasileiras viram seu valor de mercado conjunto subir 17,4% em uma semana, segundo levantamento do BTG Pactual, impulsionado pela confirmação de Luiz Carlos Trabuco como Ministro da Fazenda.",
-    "A alta foi motivada principalmente pela queda das taxas de juros reais de longo prazo; a taxa real de cinco anos recuou cerca de 0,5 ponto percentual, passando de 7,95% para 7,49%, melhorando a percepção de risco dos investidores após o segundo turno das eleições.",
-    "No relatório Retailnomics (publicado em 29/04), a mediana do P/E das 17 empresas analisadas está em torno de 8 vezes o lucro estimado para 2027, bem abaixo da referência histórica do BTG de 14,8 vezes para seu universo mais amplo.",
-    "O rendimento implícito dos lucros caiu de 14,9% para 12,7%, resultando em um prêmio de risco de 5,2 pontos percentuais após descontar a taxa real de 5 anos, acima dos 4 pontos de maio e da média histórica de 2,1 pontos.",
-    "Os múltiplos variam por segmento: vestuário negocia a 6,4× o lucro de 2027, farmacêutico a 8×, alimentar a 10,1×, e a Raia Drogasil destaca‑se com múltiplo de 16×, acima da média de seu setor.",
-    "O BTG descreve três etapas para a recuperação completa: (1) redução do custo de capital, que eleva múltiplos em poucos dias; (2) revisões positivas de lucro quando os juros menores reduzem despesas financeiras; (3) crescimento real das vendas, dependente de expectativas macroeconômicas sustentadas.",
-    "Analistas mantêm cautela porque o endividamento elevado das famílias, o aumento da inadimplência e o recorde de comprometimento da renda com dívidas dificultam a conversão da queda dos juros em aumento imediato das vendas."
+    "Após a confirmação de Luiz Carlos Trabuco no Ministério da Fazenda, as ações de 17 varejistas brasileiras ganharam 17,4% em valor de mercado na última semana, segundo levantamento do BTG Pactual divulgado no relatório Retailnomics em 29 de setembro.",
+    "A alta foi impulsionada pela queda dos juros reais de longo prazo, que recuaram cerca de 0,5 ponto percentual, passando de 7,95% para 7,49% ao ano, favorecendo empresas sensíveis ao custo de capital.",
+    "Mesmo com a valorização, o BTG indica que as ações ainda são negociadas a múltiplos baixos: a mediana está em torno de 8 vezes o lucro projetado para 2027, contra a referência histórica de 14,8 vezes nos últimos 15 anos.",
+    "O rendimento implícito dos lucros caiu de 14,9% para 12,7%, e o prêmio de risco do setor ficou em 5,2 pontos percentuais, acima dos 4 pontos de maio e da média histórica de 2,1 pontos.",
+    "Nos diferentes segmentos, o múltiplo mediano varia: vestuário 6,4x, farmacêutico 8x, alimentar 10,1x; a Raia Drogasil destaca‑se com 16x, acima da média do seu setor.",
+    "Os analistas apontam três etapas para a recuperação completa: redução do custo de capital, revisão positiva dos lucros e, por fim, aumento real das vendas, sendo as duas últimas dependentes de melhora macroeconômica e de transmissão dos juros menores ao consumo."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/mc-capital/acoes-de-17-varejistas-ganham-174-em-valor-de-mercado-em-uma-semana-aponta-btg/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/4037c2ba5fed.webp"
   },
   {
    "titulo": "Próximos passos: o que acontece após a guinada à direita na Espanha; entenda a formação do novo governo",
    "topicos": [
-    "O conservador Partido Popular venceu a eleição geral antecipada da Espanha realizada neste domingo, conquistando 132 cadeiras no Congresso e abrindo caminho para uma possível coalizão com o partido Vox.",
-    "O Vox ampliou sua bancada de 33 para 52 assentos, tornando-se a terceira maior força política e somando 186 cadeiras com o PP, superando a maioria absoluta de 176 deputados necessária para governar.",
-    "O atual premiê Pedro Sánchez permanece no cargo de forma interina com poderes limitados até que um novo governo tome posse, enquanto PP e Vox iniciam negociações para a formação da coalizão.",
-    "O novo Congresso de 350 membros será instalado em 23 de dezembro para eleger seu presidente e iniciar o processo de indicação de um candidato a primeiro-ministro pelo rei Felipe 6°.",
-    "O candidato indicado precisará de maioria absoluta de 176 votos na primeira votação, ou de maioria simples em uma segunda votação realizada 48 horas depois, com limite de dois meses para evitar novas eleições."
+    "O conservador Partido Popular venceu a eleição geral antecipada da Espanha realizada no domingo (29), somando 132 cadeiras no Congresso dos Deputados. Juntamente com o partido de ultradireita Vox, que passou de 33 para 52 assentos, os dois partidos atingiram 186 cadeiras, superando a maioria absoluta exigida de 176 deputados.",
+    "O governo atual encerra seu mandato formal após o pleito, mas permanece de forma interina com poderes limitados sob a liderança do premiê socialista Pedro Sánchez até que um novo governo tome posse. O novo Congresso de 350 membros será instalado em 23 de dezembro para eleger seu presidente e iniciar o processo de indicação de um premiê pelo rei Felipe 6°.",
+    "O líder do PP, Alberto Núñez Feijóo, é o favorito para ser indicado ao cargo de primeiro-ministro. O candidato precisa garantir 176 votos na primeira votação do Parlamento ou obter maioria simples em uma segunda votação realizada 48 horas depois, havendo um prazo de dois meses após a votação inicial para formar governo antes de novas eleições.",
+    "Enquanto o PP prefere um pacto de apoio parlamentar sem cargos ministeriais, o Vox exige ministérios proporcionais e defende prioridade para cidadãos espanhóis na assistência social, medida rejeitada pelo PP. O cenário eleitoral também foi marcado por forte debate sobre imigração, em um país onde um em cada cinco residentes nasceu no exterior e o governo anterior regularizou cerca de 1,2 milhão de imigrantes.",
+    "A eleição espanhola registrou uma participação de cerca de 79,5% do eleitorado, impulsionando a direita e sinalizando uma guinada conservadora que prevê maior rigidez fiscal, controle migratório e alinhamento internacional com os Estados Unidos e Israel. O resultado reflete o desgaste da gestão socialista de oito anos e alinha-se a uma tendência de fortalecimento da direita nacionalista na Europa."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/proximos-passos-o-que-acontece-apos-a-guinada-a-direita-na-espanha-entenda-a-formacao-do-novo-governo.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/b7621fcf1a1f.webp"
   },
   {
    "titulo": "Dólar abre a R$ 5,55 depois de queda na última semana",
    "topicos": [
-    "Na segunda-feira (30.nov.2026), o dólar iniciou o dia cotado a R$ 5,55, registrando uma retração de 7,07% ao longo da semana anterior.",
-    "No encerramento da sexta-feira (27.nov), a moeda americana desvalorizou 4% e terminou o pregão cotada a R$ 5,515.",
-    "A retração cambial ocorreu após a confirmação de que Luiz Carlos Trabuco, que preside o Conselho de Administração do Bradesco, aceitou o convite do presidente Luiz Inácio Lula da Silva para comandar o Ministério da Fazenda a partir de 2027.",
-    "O movimento de baixa ajudou a reverter parcialmente a forte alta observada no começo de novembro, período em que a divisa atingiu R$ 5,932 em 19 de novembro, maior patamar desde abril de 2025.",
-    "A indicação de Trabuco gerou otimismo e a expectativa de que sua trajetória profissional traga maior credibilidade para a gestão econômica e o controle das contas públicas.",
-    "O principal índice da B3, o Ibovespa, recuou 0,13% na sexta-feira (27.nov), mas encerrou a semana com ganho acumulado de 6,13%.",
-    "Investidores continuam atentos às diretrizes governamentais para a política econômica do quarto mandato de Lula, especialmente no que tange aos rumos dos gastos públicos."
+    "Na segunda-feira (30.nov.2026), o dólar iniciou o dia cotado a R$ 5,55, registrando queda após ter recuado 7,07% durante a semana anterior.",
+    "No encerramento da sexta-feira (27.nov), a moeda americana caiu 4% e fechou a R$ 5,515, motivada pelo aceite do convite ministerial de Luiz Carlos Trabuco.",
+    "Luiz Carlos Trabuco, que preside o Conselho de Administração do Bradesco, aceitou o convite do presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério da Fazenda a partir de 2027.",
+    "A escolha de Trabuco gerou reação positiva no mercado e forte otimismo entre os investidores, que apostam que sua experiência trará mais credibilidade à economia e contas públicas.",
+    "A recente baixa do câmbio ajudou a reverter o cenário de alta do início de novembro, período em que a moeda atingiu R$ 5,932 no dia 19, o patamar mais alto desde abril de 2025.",
+    "O Ibovespa encerrou a sexta-feira (27.nov) com retração de 0,13%, mas fechou a semana com ganho acumulado de 6,13% devido ao desempenho favorável dos pregões anteriores.",
+    "Os investidores seguem atentos às diretrizes do governo para o quarto mandato de Lula, monitorando especialmente as decisões voltadas aos gastos públicos e seus reflexos no mercado."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-economia/dolar-abre-a-r-555-depois-de-queda-na-ultima-semana/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/7bb8f176d7d1.webp"
   },
   {
    "titulo": "Déficits primários persistentes e juros elevados pressionam a dívida pública, diz XP",
    "topicos": [
-    "A XP analisou os dados do Banco Central de 30/10 e constatou que a Dívida Bruta do Governo Geral subiu 0,8 ponto percentual, atingindo 83,7% do PIB, nível mais alto desde março de 2021, impulsionada pelos juros nominais (+0,9 p.p.) e pela desvalorização cambial (+0,2 p.p.).",
-    "No acumulado de 12 meses, a DBGG avançou 5,4 pontos percentuais do PIB, principalmente pelos pagamentos de juros (+9,5 p.p.), enquanto o crescimento do PIB nominal reduziu o efeito em 0,4 ponto percentual.",
-    "A Dívida Líquida do Setor Público recuou 0,3 ponto percentual, de 70,0% para 69,7% do PIB; porém, no período de 12 meses, ela aumentou 5,0 pontos percentuais do PIB.",
-    "Para 2026, a XP projeta déficit do governo central de R$ 55,7 bi (0,3% do PIB) e dos governos regionais de R$ 1,2 bi (0,0% do PIB), o pior resultado desde 2014; as empresas estatais devem registrar déficit de R$ 11,5 bi (0,1% do PIB), o maior da série.",
-    "O setor público consolidado deve apresentar déficit de cerca de R$ 68,4 bi (0,5% do PIB) em 2026, déficit nominal de R$ 1,2389 tri (9,0% do PIB) e a dívida bruta do governo geral permanecerá em 83,7% do PIB.",
-    "Em outubro, o superávit primário foi de R$ 49,1 bi, alinhado ao consenso de R$ 48,7 bi e à projeção da XP de R$ 49,5 bi; no ano, o déficit acumulado foi de R$ 45,3 bi e, em 12 meses, R$ 53,5 bi (0,4% do PIB). As despesas com juros somaram R$ 125,0 bi no mês e R$ 1,216 tri em 12 meses (9,0% do PIB), gerando déficit nominal de R$ 1,2695 tri (9,4% do PIB)."
+    "A XP analisou os dados fiscais divulgados pelo Banco Central nesta segunda‑feira (30) e apontou que juros nominais e a desvalorização cambial foram os principais responsáveis pelo aumento da dívida pública em outubro.",
+    "A Dívida Bruta do Governo Geral subiu 0,8 ponto percentual, atingindo 83,7% do PIB – nível mais alto desde março de 2021; juros contribuíram com 0,9 p.p., a variação cambial com 0,2 p.p., e o crescimento do PIB nominal compensou –0,4 p.p. Em 12 meses, a DBGG avançou 5,4 p.p. do PIB, impulsionada pelos juros (+9,5 p.p.).",
+    "A Dívida Líquida do Setor Público recuou 0,3 p.p., de 70,0% para 69,7% do PIB; no acumulado de 12 meses, a DLSP cresceu 5,0 p.p. do PIB.",
+    "Para 2026, a XP projeta déficit do governo central de R$ 55,7 bi (0,3% do PIB) devido ao preço do petróleo; governos regionais com déficit de R$ 1,2 bi (0,0% do PIB), pior desde 2014; empresas estatais com déficit de R$ 11,5 bi (0,1% do PIB) por conta dos Correios. O setor público consolidado teria déficit de R$ 68,4 bi (0,5% do PIB), déficit nominal de R$ 1,2389 tri (9,0% do PIB) e DBGG em 83,7% do PIB.",
+    "O superávit primário registrado em outubro foi de R$ 49,1 bi, alinhado ao consenso de mercado (R$ 48,7 bi) e à projeção da XP (R$ 49,5 bi).",
+    "No acumulado do ano, o setor público apresenta déficit de R$ 45,3 bi; em 12 meses, déficit de R$ 53,5 bi (0,4% do PIB). O governo central teve superávit de R$ 49,6 bi, enquanto regiões e estatais registraram déficits de R$ 0,2 bi e R$ 0,4 bi, respectivamente; em 12 meses, déficits de R$ 39,3 bi (0,3% do PIB), R$ 3,9 bi (0,0% do PIB) e R$ 10,2 bi (0,1% do PIB).",
+    "Despesas nominais com juros foram R$ 125,0 bi em outubro, contra R$ 113,9 bi no mesmo mês do ano anterior, influenciadas por prejuízo de swap cambial de R$ 13,6 bi em 2024 versus R$ 2,4 bi em 2023. Em 12 meses, juros totalizaram R$ 1,216 tri (9,0% do PIB), 1,2 p.p. acima de setembro de 2025. O déficit nominal consolidado foi R$ 75,9 bi; em 12 meses, R$ 1,2695 tri (9,4% do PIB), alta de 1,3 p.p. YoY."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/economia/deficits-primarios-persistentes-e-juros-elevados-pressionam-a-divida-publica-diz-xp/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/8b6931871dcc.webp"
   },
   {
    "titulo": "Longevidade abre oportunidades para empresas e marcas no mercado 50+",
    "topicos": [
-    "A população brasileira tem 27% de pessoas com 50 anos ou mais, porém a representatividade desse grupo nas empresas varia entre 3% e 5%, enquanto nos EUA chega a cerca de 30%; esse descompasso é apontado pela Maturi como oportunidade de negócio ainda não explorada.",
-    "A Maturi, consultoria de diversidade etária fundada por Mórris Litvak (CEO) e com Andrea Tenuta à frente de Negócios, destaca que profissionais 50+ enfrentam barreiras de contratação, permanência e desenvolvimento nas organizações brasileiras.",
-    "Em projeto‑piloto na rede Quem Disse, Berenice?, a Maturi contratou colaboradores acima de 50 anos para as lojas, o que reduziu turnover e absenteísmo, melhorou o clima interno, elevou o ticket médio e atraiu mais consumidores maduros.",
-    "Uma grande empresa do setor de alimentos constatou que 50% de sua base de clientes tem mais de 50 anos, mas sua equipe de marketing era composta majoritariamente por profissionais na faixa dos 20 anos, evidenciando perda de insight e receita por falta de diversidade.",
-    "A expansão da Inteligência Artificial tem valorizado competências de contextualização e repertório acumulado, favorecendo profissionais experientes; Livelo, Accenture e Oracle já mantêm programas específicos para talentos 50+.",
-    "Pela primeira vez na história, quatro gerações trabalham juntas nas empresas; ao capacitar lideranças para gerir essa diversidade, o atrito saudável se converte em inovação, e marcas como o Grupo Boticário já eliminaram o termo “anti‑aging” de sua comunicação."
+    "O envelhecimento da população brasileira traz oportunidades de negócios, mas muitas empresas ainda não ajustam suas estratégias; profissionais com 50 anos ou mais enfrentam barreiras de contratação, permanência e desenvolvimento nas organizações.",
+    "Segundo Mórris Litvak, CEO da Maturi, 27 % da população brasileira tem 50 anos ou mais, enquanto a representatividade desse grupo nas equipes corporativas varia entre 3 % e 5 %; nos EUA, esse número chega a cerca de 30 %.",
+    "A Maturi realizou um projeto‑piloto na rede Quem Disse, Berenice?, contratando colaboradores 50+, o que reduziu turnover e absenteísmo, melhorou o clima interno, elevou o ticket médio e atraiu mais consumidores maduros.",
+    "Em uma grande empresa de alimentos, a análise de clientes revelou que 50 % dos consumidores têm mais de 50 anos, mas a equipe de marketing era composta majoritariamente por profissionais na faixa dos 20 anos, evidenciando falta de diversidade de repertório.",
+    "A falta de diversidade etária gera perdas financeiras, segundo Andrea Tenuta da Maturi, que aponta dinheiro “parado na mesa” tanto em indicadores de gestão de pessoas quanto em receita e lucratividade.",
+    "A expansão da Inteligência Artificial valoriza profissionais que sabem contextualizar informações e usar repertório acumulado; empresas como Livelo, Accenture e Oracle já têm programas voltados a talentos 50+, e a presença de quatro gerações no mesmo ambiente pode gerar inovação quando bem gerida."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/economia/longevidade-abre-oportunidades-para-empresas-e-marcas-no-mercado-50/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/345458692ba7.webp"
   },
   {
    "titulo": "Embraer anuncia nova tecnologia para decolagem em aeroportos de pista curta como Santos Dumont, no Rio",
    "topicos": [
-    "A Embraer anunciou nesta segunda-feira (30) a obtenção da certificação da Anac para o EATS, um sistema patenteado que automatiza parte do processo de decolagem de aeronaves.",
-    "O recurso será integrado inicialmente ao jato E195-E2, tornando-o o primeiro modelo comercial do mundo a contar com essa tecnologia de desempenho aprimorado.",
-    "A inovação otimiza a rotação e a subida inicial da aeronave, reduzindo a distância de pista necessária e permitindo maior carga de passageiros ou mercadorias.",
-    "A tecnologia beneficia operações em locais com restrições de pista, como o aeroporto Santos Dumont (RJ), que possui extensões de 1.323 metros e 1.260 metros.",
-    "O E195-E2 é o maior jato comercial da família E-Jets E2, tem capacidade para até 146 passageiros e é fabricado na unidade Ozires Silva, em São José dos Campos (SP).",
-    "O anúncio coincide com a proposta do governo de Donald Trump de impor uma tarifa de 10% sobre aviões brasileiros importados pelos Estados Unidos, mercado onde a Embraer mantém mais de 2,5 mil funcionários e cerca de US$ 3,5 bilhões em ativos."
+    "Na segunda-feira (30), a Embraer informou que obteve da Anac a certificação para uma tecnologia que automatiza etapas da decolagem de aeronaves.",
+    "O sistema patenteado, batizado de EATS, será integrado inicialmente ao modelo E195-E2, tornando-o o primeiro avião comercial com o recurso.",
+    "A tecnologia aprimora a rotação da aeronave e a subida inicial, diminuindo o esforço dos pilotos e otimizando o uso da pista.",
+    "O recurso beneficia operações em locais de pista curta, a exemplo do Santos Dumont (RJ), que possui extensões de 1.323 metros e 1.260 metros.",
+    "A novidade também se destaca em terminais como o London City (Reino Unido) e Key West (Estados Unidos), além de ser aplicada na maior aeronave da família E-Jets E2, com capacidade para até 146 passageiros.",
+    "O anúncio coincide com a proposta do governo de Donald Trump de impor uma tarifa de 10% sobre aeronaves brasileiras importadas pelos Estados Unidos.",
+    "A Embraer atua há mais de 45 anos nos Estados Unidos, onde emprega mais de 2,5 mil trabalhadores e possui cerca de US$ 3,5 bilhões em ativos."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/30/embraer-anuncia-nova-tecnologia-para-decolagem-em-aeroportos-de-pista-curta-como-santos-dumont-no-rio.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/33d04a9ad593.webp"
   },
   {
    "titulo": "Entenda as novas regras do BC para conter o superendividamento no cartão de crédito",
    "topicos": [
-    "O Conselho Monetário Nacional e o Banco Central anunciaram um pacote de medidas em 25 de novembro para conter o superendividamento das famílias brasileiras.",
-    "A partir de julho de 2027, bancos reduzirão gradualmente os limites do cartão de quem não pagar três ou mais faturas integrais em seis meses e usar o rotativo.",
-    "A redução do limite do cartão considerará as dívidas do consumidor em todo o sistema financeiro e poderá ser interrompida após seis faturas pagas ou quitação total.",
-    "Bancos não poderão conceder novos empréstimos sem garantia a clientes com dívidas em atraso há 90 dias ou mais ou com incapacidade de pagamento.",
-    "A contratação de empréstimos e financiamentos exigirá conclusão em canais oficiais dos bancos, como internet banking, aplicativo ou atendimento presencial."
+    "O Conselho Monetário Nacional e o Banco Central anunciaram um pacote de medidas, divulgado em uma quarta-feira, 25, para conter o superendividamento das famílias brasileiras e o uso do crédito rotativo.",
+    "A partir de julho de 2027, clientes que deixarem de pagar integralmente três ou mais faturas em seis meses e usarem o rotativo terão os limites reduzidos gradualmente pelos bancos.",
+    "A diminuição do limite de crédito considerará o histórico do consumidor em todo o sistema financeiro e poderá ser interrompida após o pagamento de seis faturas consecutivas ou quitação do rotativo.",
+    "Bancos não poderão conceder novos empréstimos sem garantia a clientes com dívidas em atraso há 90 dias ou mais ou com sinais de incapacidade de pagamento, exceto renegociações e consignados.",
+    "A contratação de empréstimos e financiamentos exigirá formalização em canais autorizados como aplicativos oficiais, internet banking ou atendimento presencial, com validação de identidade.",
+    "Vendas de dívidas para fundos ou securitizadoras fora do sistema financeiro não poderão reduzir direitos, mantendo a instituição original responsável pelo atendimento ao cliente.",
+    "A maior parte das novas regras entra em vigor em 1º de julho de 2027, sendo precedida por consultas públicas que ficarão abertas por 90 dias."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/economia/entenda-mudancas-rotativo-cartao-credito-banco-central/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/95009e8dd917.webp"
   },
   {
    "titulo": "Queda de 30%: o ouro perdeu o brilho ou abriu uma oportunidade?",
    "topicos": [
-    "O preço do ouro recuou mais de 30% desde a máxima próxima de US$ 5.500 por onça registrada em fevereiro, pressionado por expectativas de elevação dos juros nos EUA, fortalecimento do dólar e restrição da liquidez global.",
-    "Investidores têm liquidado até ativos defensivos para gerar caixa, reduzir alavancagem ou atender necessidades imediatas, segundo a Global Liquidity Indexes, que aponta emissões de dívida, resiliência da economia americana e estímulos chineses insuficientes como causas da escassez de liquidez que afeta ouro, prata e criptomoedas.",
-    "O comportamento do ouro historicamente acompanha os juros reais; nas crises da bolha tecnológica no início dos anos 2000 e da crise financeira de 2008, a queda dos juros reais favoreceu a alta do metal, enquanto nas turbulências de 2020 e 2022 o cenário monetário restritivo foi menos favorável.",
-    "A postura ainda restritiva do Federal Reserve mantém elevados os rendimentos de ativos em dólares, aumentando o custo de oportunidade do ouro; se a correção das ações de IA se prolongar e frear o crescimento americano, juros nominais e reais podem cair e o dólar enfraquecer, criando ambiente mais propício ao metal.",
-    "A perspectiva de longo prazo permanece construtiva, já que fluxos continuam entrando em ETFs lastreados em ouro mesmo com a queda, indicando confiança na função de proteção; uma eventual mudança na política monetária dos EUA, redução dos juros reais e melhora da liquidez global podem sustentar a recuperação dos preços.",
-    "Para alocação, recomenda‑se entre 2,5% e 5% do portfólio em ouro, utilizando ETFs como iShares Gold Trust (IAU) ou o ETF brasileiro BTG Pactual B3 Ouro (GOLB11), ou fundos de ouro dolarizados sem hedge, que oferecem diversificação adicional, porém aumentam a sensibilidade cambial."
+    "O ouro registra uma correção superior a 30% após atingir sua máxima próxima de US$ 5.500 por onça em fevereiro, pressionado por juros altos nos EUA e dólar forte.",
+    "A queda reflete a absorção de recursos por dívidas, a força da economia americana e estímulos fracos na China, afetando também prata e criptomoedas.",
+    "A postura restritiva do Federal Reserve mantém os rendimentos dos ativos em dólar elevados, aumentando o custo de oportunidade de carregar ouro.",
+    "Investidores podem usar ETFs como o iShares Gold Trust (IAU) no exterior ou o BTG Pactual B3 Ouro (GOLB11) no Brasil para acessar o metal.",
+    "Fundos de ouro dolarizados sem hedge oferecem diversificação extra ao combinar exposição ao metal com ganhos potenciais em reais pela alta do dólar.",
+    "Especialistas indicam uma alocação recomendada entre 2,5% e 5% do portfólio para que o ouro atue na proteção patrimonial e diversificação da carteira."
    ],
    "fonte": "Money Times",
    "link": "https://www.moneytimes.com.br/o-ouro-perdeu-o-brilho-ou-abriu-uma-oportunidade-mlem/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/6315644666b6.webp"
   },
   {
    "titulo": "Netanyahu fala em 'nova era' após vitória da direita e possível aliança com extrema direita na Espanha",
    "topicos": [
-    "Na segunda‑feira (30), o primeiro‑ministro de Israel, Benjamin Netanyahu, declarou que as relações entre Israel e a Espanha entrarão numa \"nova era\" após a vitória da direita espanhola, parabenizando o líder do Partido Popular, Alberto Núñez Feijóo, em mensagem do seu gabinete.",
-    "Nas eleições antecipadas realizadas no domingo (29) na Espanha, o Partido Popular (PP) ficou em primeiro lugar com 132 deputados, o Partido Socialista (PSOE) obteve 116 cadeiras e o Vox, de extrema‑direita, conquistou 52 assentos.",
-    "O PP, de centro‑direita, deverá formar governo com o apoio do Vox, que ficou em terceiro lugar; essa aliança garantiria maioria parlamentar e poderia levar a extrema‑direita ao governo central pela primeira vez desde a ditadura de Franco.",
-    "Santiago Abascal, secretário‑geral do Vox, afirmou que o novo governo trará \"uma mudança profunda\" para a sociedade espanhola e mencionou \"várias fórmulas possíveis\" para a participação do Vox, mas não detalhou políticas específicas nem confirmou a aliança com o PP.",
-    "Pedro Sánchez anunciou que renuncia aos cargos de deputado e de secretário‑geral do PSOE, permanecendo como primeiro‑ministro até a posse do novo governo; ele indicou que o PSOE será liderado por uma mulher, ainda sem nome definido.",
-    "As eleições foram convocadas antecipadamente por Sánchez em meio à crise habitacional; ele era um dos críticos mais veementes da guerra de Israel na Faixa de Gaza e um dos primeiros líderes europeus a reconhecer o Estado palestino."
+    "Benjamin Netanyahu, primeiro‑ministro de Israel, declarou nesta segunda‑feira (30) que há uma \"nova era\" nas relações entre Israel e a Espanha, após a vitória da direita nas eleições espanholas realizadas no domingo (29).",
+    "Nas eleições antecipadas convocadas por Pedro Sánchez, o Partido Popular (PP) ficou em primeiro lugar com 132 deputados, enquanto o Partido Socialista (PSOE) obteve 116 cadeiras e o Vox, de extrema‑direita, conquistou 52 assentos.",
+    "Com 132 cadeiras do PP e 52 do Vox, a coalizão entre os dois partidos alcançaria a maioria necessária para formar governo, encerrando oito anos de administração socialista liderada por Sánchez.",
+    "Santiago Abascal, secretário‑geral do Vox, afirmou que a Espanha pode esperar uma \"mudança profunda\" e que \"as pessoas não têm nada a temer\", mas não detalhou quais políticas o partido implementaria nem como participará no governo.",
+    "Pedro Sánchez anunciou sua renúncia aos cargos de deputado e de secretário‑geral do PSOE, permanecendo como primeiro‑ministro até a posse do novo governo e indicando que a liderança do PSOE será assumida por uma mulher, ainda não nomeada.",
+    "A possível aliança PP‑Vox representaria a primeira presença da extrema‑direita no governo central da Espanha desde a ditadura de Francisco Franco, marcando um ponto de virada histórico na política do país."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/netanyahu-fala-em-nova-era-na-espanha-apos-vitoria-da-direita-e-possivel-alianca-com-extra-direita.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/8728ee9d6a00.webp"
   },
   {
    "titulo": "Líder da extrema direita da Espanha fala em 'mudança profunda' no país após resultado das eleições",
    "topicos": [
-    "As eleições antecipadas foram realizadas no domingo, 29 de novembro de 2026, após decisão do primeiro‑ministro Pedro Sánchez em meio à crise habitacional; o Partido Popular (PP) ficou em primeiro lugar e o Vox, de extrema‑direita, em terceiro.",
-    "A composição do Congresso ficou com 132 deputados para o PP, 116 para o PSOE e 52 para o Vox, totalizando 350 cadeiras; a soma PP + Vox chega a 184, superando a maioria absoluta de 176 necessárias para formar governo.",
-    "Santiago Abascal, secretário‑geral do Vox, declarou que o novo governo, possivelmente formado por PP e Vox, trará uma \"mudança profunda\" para a sociedade espanhola, embora não tenha detalhado quais políticas seriam adotadas.",
-    "Abascal afirmou que há \"várias fórmulas possíveis\" para a participação do Vox no executivo e que as negociações com o PP continuarão; o líder do PP, Alberto Núñez Feijóo, havia dito estar aberto a uma aliança, mas ainda não se pronunciou após o resultado.",
-    "Na manhã de 30 de novembro de 2026, Pedro Sánchez anunciou sua renúncia aos cargos de deputado e de secretário‑geral do PSOE, permanecendo como primeiro‑ministro até a posse do novo governo e indicando que o partido será liderado por uma mulher, ainda não nomeada.",
-    "Caso a coalizão PP‑Vox se confirme, será a primeira vez que a extrema‑direita ocupa cargos no governo central da Espanha desde a redemocratização iniciada em 1975, após a ditadura de Francisco Franco."
+    "Em 29 de novembro de 2026, a Espanha realizou eleições gerais antecipadas, convocadas pelo primeiro‑ministro Pedro Sánchez devido à crise habitacional, e no dia 30 de novembro o líder do Vox, Santiago Abascal, anunciou que o país pode esperar uma \"mudança profunda\" com o novo governo.",
+    "O Partido Popular (PP) ficou em primeiro lugar com 132 deputados, o Partido Socialista (PSOE) obteve 116 e o Vox, de extrema‑direita, conquistou 52 cadeiras, totalizando 350 assentos no Congresso; a maioria absoluta requer 176 deputados.",
+    "Com 132 cadeiras do PP somadas às 52 do Vox, a aliança entre os dois blocos chega a 184 deputados, superando a maioria necessária e permitindo que o PP, liderado por Alberto Núñez Feijóo, forme governo com apoio do Vox.",
+    "Santiago Abascal, secretário‑geral do Vox, não detalhou quais políticas adotará, mas afirmou que a população \"não tem nada a temer\" e que a participação do Vox no governo será negociada em \"várias fórmulas possíveis\" com o PP.",
+    "Pedro Sánchez anunciou sua renúncia aos cargos de deputado e de secretário‑geral do PSOE, mas permanecerá como primeiro‑ministro até a posse do novo governo; ele informou que o PSOE será agora liderado por uma mulher, ainda não nomeada.",
+    "Caso a coalizão PP‑Vox se confirme, será a primeira vez que a extrema‑direita chega ao governo central da Espanha desde a redemocratização pós‑Franco (1975), marcando o fim de oito anos de governo socialista."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/lider-da-extrema-direita-da-espanha-fala-em-mudanca-profunda-no-pais-apos-resultado-das-eleicoes.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/35f07c5fc5d0.webp"
   },
   {
    "titulo": "Europa está pagando mais pelo farelo de soja argentino do que pelo brasileiro com lei antidesmatamento prestes a entrar em vigor",
    "topicos": [
-    "A Bolsa de Comércio de Rosário informou que, nos últimos dias, o farelo de soja argentino foi negociado a cerca de US$ 25 por tonelada acima do preço praticado para o brasileiro, conforme relatório divulgado na sexta‑feira (27) e citado pela Reuters.",
-    "A diferença de preço está ligada à lei antidesmatamento da União Europeia (EUDR), que entra em vigor em 30 de dezembro e exigirá que soja e outros produtos sejam rastreáveis e não provêm de áreas desmatadas após 2020.",
-    "Compradores europeus estão priorizando a origem do farelo e buscam fornecedores que cumpram a rastreabilidade, o que tem favorecido a Argentina, cuja produção está concentrada em áreas agrícolas já consolidadas.",
-    "A indústria brasileira alertou, no início do ano, que a nova regra poderia beneficiar a Argentina, já que algumas áreas de expansão recentes no Brasil podem ter dificuldade em comprovar conformidade com a lei.",
-    "Segundo a bolsa de Rosário, a demanda da UE foi o principal motor da diferença de preços nas últimas cinco semanas, respondendo por mais da metade dos embarques de farelo de soja argentino com destino declarado, percentual bem acima dos períodos anteriores.",
-    "Brasil e Argentina permanecem como os dois maiores exportadores mundiais de farelo de soja, mas a implementação antecipada da EUDR já está alterando a dinâmica de preços e preferências dos compradores europeus."
+    "O farelo de soja da Argentina passou a ser comercializado por um valor superior ao do Brasil, impulsionado por compradores da Europa, conforme relatório da Bolsa de Comércio de Rosário divulgado na sexta-feira (27) e citado pela Reuters.",
+    "O produto argentino para exportação foi negociado recentemente a cerca de US$ 25 por tonelada acima do preço praticado pelo Brasil, refletindo uma movimentação atípica no mercado internacional.",
+    "A disparidade de preços é motivada pela lei antidesmatamento da União Europeia (EUDR), que passa a valer em 30 de dezembro e exige rastreabilidade e comprovação de ausência de desmatamento após 2020 para a importação de commodities.",
+    "A Argentina ganhou vantagem competitiva por concentrar sua produção em zonas agrícolas já consolidadas, enquanto o Brasil enfrenta temores da indústria de que áreas de expansão recente tenham mais dificuldades para atender às exigências.",
+    "Nas últimas cinco semanas, impulsionada por essa demanda, a União Europeia representou mais da metade dos embarques de farelo de soja argentino com destino declarado, superando a participação histórica registrada em anos anteriores.",
+    "Brasil e Argentina figuram atualmente como os dois maiores exportadores globais de farelo de soja, disputando espaço em um cenário de adaptação prévia do mercado às novas regras europeias."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml",
-   "categoria": "Economia"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/e48c5b14caf3.webp"
   },
   {
    "titulo": "Lula não ampliou a aprovação do governo entre evangélicos em 2026",
    "topicos": [
-    "A gestão do presidente Luiz Inácio Lula da Silva encerrou outubro de 2026 com aprovação média de 31% entre os evangélicos, sem registrar avanço consistente no segmento em relação a maio, quando o índice era de 30%.",
-    "O levantamento do Poder360 reuniu dados registrados de maio a outubro de 2026 no TSE por meio das pesquisas AtlasIntel, Quaest e PoderData, calculando a mediana dos percentuais de aprovação mensal.",
-    "O maior patamar de aprovação entre os evangélicos foi de 33,7% em junho, enquanto a pior avaliação ocorreu em agosto, com 29%, período que coincidiu com investigações envolvendo Fábio Luís Lula da Silva e Roberta Luchsinger.",
-    "O Censo de 2022 do IBGE registrou 47.418.024 brasileiros declarados evangélicos, o equivalente a 26,9% da população com 10 anos ou mais, tornando o grupo uma fatia decisiva do eleitorado.",
-    "O PT realizou o 4º Encontro Nacional de Evangélicos e Evangélicas em Brasília no dia 8 de junho de 2026, lançou o Comitê Nacional Evangélicos com Lula em agosto e estreou o jingle gospel 'Tapete Vermelho' em 16 de agosto."
+    "A gestão do presidente Luiz Inácio Lula da Silva concluiu a eleição presidencial de outubro de 2026 com uma aprovação média de 31% entre o eleitorado evangélico.",
+    "O levantamento do Poder360 reuniu pesquisas registradas no TSE de maio a outubro de 2026 pelas empresas AtlasIntel, Quaest e PoderData.",
+    "A taxa de aprovação oscilou durante o período analisado, alcançando o pico de 33,7% em junho e a menor marca de 29% em agosto.",
+    "A piora na avaliação em agosto coincidiu com desdobramentos de investigações envolvendo Fábio Luís Lula da Silva e Roberta Luchsinger.",
+    "O Censo de 2022 do IBGE registrou 47.418.024 brasileiros evangélicos, o equivalente a 26,9% da população com 10 anos ou mais.",
+    "O PT realizou o 4º Encontro Nacional de Evangélicos e Evangélicas em Brasília em 8 de junho de 2026 e lançou o comitê evangélico em agosto."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-pesquisas/lula-nao-ampliou-a-aprovacao-do-governo-entre-evangelicos-em-2026/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/2f7777fffd65.webp"
   },
   {
    "titulo": "Após derrota de Sánchez, Lula parabeniza presidente do PP, de centro-direita, por vitória na Espanha",
    "topicos": [
     "O presidente Luiz Inácio Lula da Silva parabenizou nesta segunda-feira (30), pelas redes sociais, Alberto Núñez Feijóo pela vitória na Espanha.",
     "O Partido Popular (PP), de centro-direita e liderado por Feijóo, venceu as eleições parlamentares realizadas no domingo (29).",
-    "O PP conquistou 132 deputados, enquanto o Partido Socialista (PSOE) obteve 116 e o Vox, de extrema direita, alcançou 52 cadeiras.",
-    "Com o resultado, Feijóo poderá assumir o governo com o apoio do Vox, encerrando oito anos de gestão do socialista Pedro Sánchez.",
-    "Sánchez renunciou nesta segunda-feira (30) aos cargos de deputado e de secretário-geral do PSOE, mas segue como primeiro-ministro até a posse do novo governo."
+    "A legenda vencedora conquistou 132 deputados, enquanto o Partido Socialista (PSOE) obteve 116 e o Vox, de extrema direita, alcançou 52 cadeiras.",
+    "Com a derrota nas urnas, Pedro Sánchez renunciou nesta segunda-feira (30) aos cargos de deputado e de secretário-geral do PSOE, mas segue como primeiro-ministro até a posse do novo governo.",
+    "O líder do PP poderá assumir o comando da Espanha com o apoio do Vox, encerrando oito anos de gestão do socialista Pedro Sánchez, que governava desde 2018."
    ],
    "fonte": "g1 Política",
    "link": "https://g1.globo.com/politica/noticia/2026/11/30/apos-derrota-de-sanchez-lula-parabeniza-futuro-premie-de-direita-da-espanha.ghtml",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/8664604faaf3.webp"
   },
   {
    "titulo": "Lula lamenta morte de Eunício Oliveira: “Diálogo sempre respeitoso”",
    "topicos": [
-    "O presidente Luiz Inácio Lula da Silva lamentou a morte do deputado federal Eunício Oliveira (MDB-CE), de 74 anos, que faleceu em Brasília no domingo (29) e foi anunciado na segunda-feira (30).",
-    "Eunício Oliveira foi ex‑presidente do Senado e ocupou o cargo de ministro das Comunicações entre 2004 e 2005, durante o primeiro mandato de Lula.",
-    "Lula publicou nas redes sociais um texto que destaca a carreira de Eunício nos principais debates nacionais desde a redemocratização, ressaltando sua influência no Ceará, no Nordeste e no Brasil.",
-    "O presidente afirmou que sempre mantiveram um “diálogo respeitoso”, construindo pontes políticas essenciais para a governabilidade e o desenvolvimento do país.",
-    "A assessoria do parlamentar informou que, nos últimos meses, ele enfrentou um longo tratamento contra leucemia e mielodisplasia, doenças que afetam a medula óssea.",
-    "O velório está agendado para terça‑feira (1º) das 10h às 13h, no Salão Negro do Congresso Nacional, com convite à família, colegas do Congresso e ao povo do Ceará."
+    "O presidente Luiz Inácio Lula da Silva lamentou nesta segunda-feira (30) a morte do deputado federal Eunício Oliveira (MDB-CE), ex-presidente do Senado e ex-ministro das Comunicações.",
+    "O parlamentar faleceu aos 74 anos em Brasília, no domingo (29), após enfrentar um longo tratamento contra leucemia e mielodisplasia nos últimos meses.",
+    "Em publicação, Lula destacou a trajetória do político desde a redemocratização e ressaltou que ambos mantiveram um diálogo respeitoso voltado à governabilidade do país.",
+    "O velório do deputado foi agendado para esta terça-feira (1º), ocorrendo das 10h às 13h no Salão Negro do Congresso Nacional, conforme informou a assessoria."
    ],
    "fonte": "Agência Brasil Política",
    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-lamenta-morte-de-eunicio-oliveira-dialogo-sempre-respeitoso",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/4732c2167ed6.webp"
   },
   {
    "titulo": "Israel autoriza início de plano de Trump para Gaza; tropas internacionais devem entrar em janeiro no território, diz agência",
    "topicos": [
     "Forças internacionais de manutenção da paz devem entrar na Faixa de Gaza a partir de janeiro, conforme informaram duas fontes à agência Reuters nesta segunda-feira (30).",
-    "A previsão ocorre após o Ministério das Relações Exteriores de Israel anunciar, no domingo (29), a aprovação de uma implantação piloto inicial da Força Internacional de Estabilização.",
-    "A medida atende a pressões dos Estados Unidos e do Conselho da Paz e representa um avanço no plano do presidente Donald Trump para o pós-guerra na região.",
-    "Segundo as fontes, a missão inicial da tropa estrangeira será recolher as armas do Hamas, embora as discussões sobre a operação ainda não estejam concluídas.",
-    "Autoridades israelenses indicaram que Marrocos, Uganda, Burundi, Kosovo e Albânia devem enviar tropas para integrar a força em Gaza.",
-    "O plano de Trump teve início com um cessar-fogo em outubro de 2025, estipulando a retirada de tropas israelenses, o desarmamento do Hamas e a posterior reconstrução."
+    "A previsão ocorre após o Ministério das Relações Exteriores de Israel anunciar no domingo (29) a aprovação de uma implantação piloto inicial da Força Internacional de Estabilização (ISF).",
+    "A medida representa um avanço no plano do presidente dos Estados Unidos, Donald Trump, para o período pós-guerra, após semanas de pressão sobre o governo de Benjamin Netanyahu.",
+    "Funcionários israelenses indicaram que Marrocos, Uganda, Burundi, Kosovo e Albânia devem enviar tropas para o território palestino.",
+    "A missão inicial das tropas estrangeiras terá como foco recolher as armas do Hamas, embora as discussões sobre a implantação ainda não estejam concluídas.",
+    "O plano de Trump teve início com um cessar-fogo em outubro de 2025, acordo que previa a retirada gradual de tropas israelenses e o posterior desarmamento do Hamas."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/israel-autoriza-inicio-de-plano-de-trump-para-gaza-tropas-internacionais-devem-entrar-em-janeiro-no-territorio-diz-agencia.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/9fe9b006ec1f.webp"
   },
   {
    "titulo": "Lula lamenta morte de Eunício Oliveira, ex-presidente do Senado",
    "topicos": [
-    "O presidente Luiz Inácio Lula da Silva lamentou publicamente nesta segunda-feira (30.nov.2026) a morte do ex-presidente do Senado Eunício Oliveira, ocorrida na mesma manhã.",
-    "Eunício Oliveira faleceu aos 74 anos de idade e era filiado ao MDB, tendo atuação marcante na política do Ceará, do Nordeste e do Brasil.",
-    "O petista destacou que o político teve uma presença constante nos principais debates nacionais desde o período da redemocratização e ressaltou o trabalho conjunto de ambos pelo país.",
-    "Lula pontuou que os dois mantiveram diálogos essenciais para a construção de pontes políticas voltadas à governabilidade e ao desenvolvimento do território nacional.",
-    "O ex-senador exerceu cinco mandatos como deputado federal pelo Ceará, presidiu o Senado entre 2017 e 2019 e foi ministro das Comunicações de 2004 a 2005."
+    "O presidente Luiz Inácio Lula da Silva lamentou nesta 2ª feira (30.nov.2026) a morte do ex-presidente do Senado Eunício Oliveira, ocorrida na mesma manhã.",
+    "Eunício Oliveira faleceu aos 74 anos de idade, era filiado ao MDB e teve uma trajetória marcada por presença constante nos debates nacionais desde a redemocratização.",
+    "O político cearense exerceu o cargo de deputado federal pelo Ceará ao longo de 5 mandatos na sua carreira legislativa.",
+    "Ele presidiu o Senado Federal no período de 2017 a 2019 e esteve à frente do Ministério das Comunicações entre 2004 e 2005, no primeiro mandato de Lula.",
+    "O atual presidente destacou que ambos trabalharam juntos pelo país e dialogaram para construir pontes políticas essenciais para a governabilidade e o desenvolvimento."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-governo/lula-lamenta-morte-de-eunicio-oliveira-ex-presidente-do-senado/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/2091652a4cf9.webp"
   },
   {
    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
    "topicos": [
     "A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde para o mês de dezembro, garantindo que as contas de luz não tenham custos extras.",
-    "Esta é a terceira vez consecutiva que a agência adota a bandeira verde, reflexo das condições favoráveis para a geração de energia no Brasil.",
-    "O período chuvoso elevou o nível dos reservatórios e melhorou a capacidade das usinas hidrelétricas, reduzindo a necessidade de acionar termelétricas, cuja energia é mais cara.",
-    "Criado em 2015 pela Aneel, o sistema de bandeiras tarifárias classifica por cores os custos variáveis para gerar eletricidade destinada a residências, comércios e indústrias.",
-    "Enquanto a bandeira verde não gera nenhum acréscimo na conta de luz, as bandeiras amarela e vermelha aplicam taxas extras proporcionais ao consumo de cada cliente.",
-    "Na bandeira amarela, o acréscimo é de R$ 1,88 por 100 quilowatt-hora (kWh); na vermelha Patamar 1, a taxa sobe para R$ 4,46 por 100 kWh; e na vermelha Patamar 2, atinge R$ 7,87 por 100 kWh."
+    "Esta é a terceira vez consecutiva que a bandeira verde é mantida, refletindo as condições favoráveis de geração de eletricidade no Brasil.",
+    "O período chuvoso elevou o nível dos reservatórios e melhorou a produção das hidrelétricas, reduzindo a necessidade de acionar usinas termelétricas, que geram energia mais cara.",
+    "Criado em 2015 pela Aneel, o sistema de bandeiras tarifárias indica o custo variável da geração de energia no Sistema Interligado Nacional (SIN) para residências, comércios e indústrias.",
+    "Sob a bandeira verde, nenhum acréscimo é cobrado na conta de luz, diferentemente das bandeiras amarela e vermelha, que adicionam taxas conforme o consumo.",
+    "Na bandeira amarela, o acréscimo é de R$ 1,88 por 100 quilowatt-hora (kWh) consumidos; na vermelha Patamar 1, a taxa extra é de R$ 4,46 por 100 kWh.",
+    "Na bandeira vermelha Patamar 2, que indica condições de geração ainda mais onerosas, o acréscimo chega a R$ 7,87 para cada 100 quilowatt-hora (kWh) consumidos."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/noticias/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/ab3994de0b5f.webp"
   },
   {
    "titulo": "Agricultura familiar pede permanência de ministra criticada pelo MST",
    "topicos": [
-    "Em carta enviada em 28 de novembro de 2026 ao presidente Luiz Inácio Lula da Silva, movimentos da agricultura familiar pediram a permanência da ministra Fernanda Machiaveli no comando do Ministério do Desenvolvimento Agrário e Agricultura Familiar.",
-    "O documento conta com a assinatura de 12 organizações, entre elas a Contraf, a Contag e o Movimento dos Pequenos Agricultores, que destacaram a competência técnica da ministra.",
-    "O manifesto surge como reação às críticas feitas pelo MST em 24 de novembro de 2026 contra um vídeo em que a ministra defende que a reforma agrária ocorra com pagamento de valor de mercado nas desapropriações.",
-    "O MST apontou que, das 58.600 famílias contabilizadas como novas assentadas, apenas 9.500 receberam lotes de terra efetivamente, cobrando o retorno de desapropriações de latifúndios improdutivos.",
-    "As organizações signatárias também exigiram mais força política, orçamento e estrutura para o ministério, além de prioridades como aceleração da reforma agrária, democratização do crédito e assistência técnica.",
-    "Fernanda Machiaveli assumiu o cargo de ministra em março de 2026, substituindo Paulo Teixeira, período em que a pasta buscava superar relações tensas com os movimentos sociais."
+    "Organizações da agricultura familiar enviaram uma carta em 28 de novembro de 2026 ao presidente Luiz Inácio Lula da Silva para solicitar a permanência da ministra Fernanda Machiaveli no comando do Ministério do Desenvolvimento Agrário e Agricultura Familiar.",
+    "O documento, assinado por 12 entidades como Contraf, Contag e MPA, destaca a capacidade técnica da ministra e exige maior fortalecimento orçamentário e estrutural para o ministério.",
+    "As prioridades apontadas pelas organizações incluem a aceleração da reforma agrária, facilitação de crédito, assistência técnica, agroecologia e ações voltadas a jovens, mulheres e vítimas de mudanças climáticas.",
+    "O manifesto surge como reação às críticas do MST publicadas em 24 de novembro de 2026 contra um vídeo em que a ministra defende desapropriações pagas pelo valor de mercado.",
+    "O MST contestou dados oficiais de assentamentos, apontando que apenas 9.500 das 58.600 famílias contabilizadas como novas assentadas ganharam lotes e cobrando o retorno de desapropriações de latifúndios improdutivos.",
+    "Fernanda Machiaveli assumiu a liderança da pasta em março de 2026, sucedendo o ex-ministro Paulo Teixeira, período que marcou o fim de uma trégua com o MST iniciada no final de 2025."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-brasil/agricultura-familiar-pede-permanencia-de-ministra-criticada-pelo-mst/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/dbb2593736d8.webp"
   },
   {
    "titulo": "Fachin lamenta morte de Eunício Oliveira e destaca trajetória política do parlamentar",
    "topicos": [
-    "O presidente do STF, ministro Edson Fachin, manifestou pesar pelo falecimento do deputado federal e ex-presidente do Senado Eunício Oliveira, do MDB do Ceará.",
-    "Em nota oficial divulgada, Fachin ressaltou a dedicação de décadas à vida pública e a atuação do parlamentar na representação do estado cearense.",
-    "O ministro do Supremo Tribunal Federal também expressou solidariedade à esposa Mônica Paes de Andrade, além de filhos, netos, demais familiares e amigos do político.",
-    "O velório do parlamentar está programado para acontecer no Salão Negro do Congresso nesta terça-feira (1º), com horário marcado das 10h às 13h."
+    "O presidente do Supremo Tribunal Federal, ministro Edson Fachin, manifestou pesar pelo falecimento do deputado e ex-presidente do Senado Eunício Oliveira, do MDB do Ceará.",
+    "Em nota oficial divulgada, Fachin ressaltou a dedicação e a trajetória do parlamentar na vida pública e na representação do estado no Parlamento brasileiro.",
+    "O ministro lembrou que o político atuou como presidente do Senado Federal e do Congresso Nacional durante o biênio de 2017 a 2018.",
+    "Fachin também expressou solidariedade aos familiares, incluindo a esposa Mônica Paes de Andrade, os filhos, netos e amigos do deputado.",
+    "O velório do parlamentar está programado para acontecer no Salão Negro do Congresso nesta terça-feira, dia 1º, com horário de funcionamento das 10 às 13 horas."
    ],
    "fonte": "Agência Câmara",
    "link": "https://www.camara.leg.br/noticias/1324026-fachin-lamenta-morte-de-eunicio-oliveira-e-destaca-trajetoria-politica-do-parlamentar",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/4e951c644f40.webp"
   },
   {
    "titulo": "Comissão debate transparência de algoritmos e moderação de conteúdo nas plataformas digitais",
    "topicos": [
-    "A Comissão de Ciência, Tecnologia e Inovação da Câmara dos Deputados realiza audiência pública na quarta-feira (2), às 9h30, no plenário 13, para debater moderação de conteúdo, transparência de algoritmos e publicidade político-eleitoral.",
-    "O debate foi solicitado pelo deputado Fausto Pinato (União-SP) com o intuito de esclarecer os critérios das plataformas digitais na identificação de anúncios políticos, monitoramento e moderação de publicações.",
-    "Um levantamento do NetLab da UFRJ detectou 1.613 anúncios político-eleitorais na Meta entre julho e setembro, movimentando cerca de R$ 2 milhões, 171,1 milhões de impressões e envolvendo 187 anunciantes.",
-    "A pesquisa apontou páginas com identificação restrita e pagamentos vindos do exterior, gerando questionamentos sobre a identidade dos financiadores e a origem dos recursos.",
-    "A Meta relatou ao Ministério Público Federal o bloqueio automático de 206.910 itens entre 1º e 5 de outubro, gerando dúvidas na Procuradoria Federal dos Direitos do Cidadão sobre as justificativas dadas.",
-    "A reunião examinará a Nota Técnica 03/2026 do Iria, que identificou mais de 33 mil contas, sendo cerca de 24% com indícios de possível automação, para analisar limites e comportamentos coordenados."
+    "A Comissão de Ciência, Tecnologia e Inovação da Câmara dos Deputados realiza audiência pública na quarta-feira (2), às 9h30, no plenário 13, para debater transparência de algoritmos, moderação de conteúdos e publicidade político-eleitoral nas redes.",
+    "O evento foi solicitado pelo deputado Fausto Pinato (União-SP) e visa esclarecer como as plataformas identificam anúncios políticos, monitoram publicações, aplicam regras de moderação e detalham gastos de campanhas.",
+    "Um estudo do NetLab da UFRJ apontou 1.613 anúncios político-eleitorais na Meta entre julho e setembro deste ano, somando 187 anunciantes, cerca de R$ 2 milhões em gastos e 171,1 milhões de impressões, além de páginas com identificação limitada e pagamentos do exterior.",
+    "A Meta relatou ao Ministério Público Federal o bloqueio automático de 206.910 itens entre 1º e 5 de outubro, gerando questionamentos da Procuradoria Federal dos Direitos do Cidadão sobre a suficiência das justificativas e os mecanismos de revisão.",
+    "A reunião também discutirá a Nota Técnica 03/2026 do Iria, que identificou mais de 33 mil contas, sendo cerca de 24% com indícios de automação, avaliando os procedimentos para verificar comportamentos coordenados sem presunção de ilicitude."
    ],
    "fonte": "Agência Câmara",
    "link": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/00de73916ab5.webp"
   },
   {
    "titulo": "Receita líquida da União sobe 9,7% e chega a R$ 1,67 trilhão",
    "topicos": [
-    "A receita corrente líquida da União alcançou R$ 1,666 trilhão nos 12 meses encerrados em outubro de 2026, representando um crescimento nominal de 9,7% ante o período anterior, conforme dados do Tesouro Nacional.",
-    "A receita corrente bruta somou R$ 3,235 trilhões no acumulado de 12 meses, impulsionada pelas receitas tributárias, que atingiram R$ 1,259 trilhão, e pelas contribuições, que somaram R$ 1,647 trilhão.",
-    "O deficit da Seguridade Social chegou a R$ 341,9 bilhões entre janeiro e outubro de 2026, uma alta de 4,8% em relação a 2025, impulsionado por gastos do RGPS que totalizaram R$ 939,9 bilhões.",
-    "O governo federal encerrou o mês de outubro com R$ 135,8 bilhões em restos a pagar referentes a despesas empenhadas em anos anteriores, sendo R$ 51,6 bilhões concentrados em investimentos pendentes.",
-    "As despesas em saúde e educação somaram R$ 293,7 bilhões de janeiro a outubro de 2026, deixando R$ 45,4 bilhões a executar para o cumprimento dos pisos constitucionais mínimos das duas áreas.",
-    "A disponibilidade líquida de caixa do Poder Executivo fechou outubro em R$ 1,746 trilhão, sendo R$ 1,211 trilhão vinculados à dívida pública e R$ 92 bilhões em recursos ordinários sem vinculação."
+    "A receita corrente líquida da União somou R$ 1,666 trilhão nos 12 meses até outubro de 2026, uma alta nominal de 9,7% ante o período anterior, conforme o RREO do Tesouro Nacional.",
+    "A receita bruta alcançou R$ 3,235 trilhões no acumulado de 12 meses, impulsionada pelas receitas tributárias de R$ 1,259 trilhão e contribuições de R$ 1,647 trilhão.",
+    "O deficit da Seguridade Social chegou a R$ 341,9 bilhões entre janeiro e outubro de 2026, alta de 4,8% sobre 2025, com receitas de R$ 1,284 trilhão e despesas de R$ 1,626 trilhão.",
+    "O governo federal registrou R$ 135,8 bilhões em restos a pagar em outubro de 2026, com R$ 244,4 bilhões já pagos e R$ 13,4 bilhões cancelados no período.",
+    "Nas áreas de saúde e educação, o governo federal acumulou R$ 45,4 bilhões pendentes de execução dos pisos constitucionais até outubro, somando R$ 293,7 bilhões executados.",
+    "A disponibilidade líquida de caixa do Poder Executivo atingiu R$ 1,746 trilhão em outubro, sendo R$ 1,211 trilhão vinculados à dívida pública e R$ 92 bilhões de recursos ordinários."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-economia/receita-liquida-da-uniao-sobe-97-e-chega-a-r-167-trilhao/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/9f4b2f3a82e3.webp"
   },
   {
    "titulo": "ArcelorMittal vende fatia majoritária em unidade sul-africana",
    "topicos": [
-    "A ArcelorMittal firmou um acordo nesta segunda-feira, 30, para vender uma participação majoritária em sua unidade na África do Sul, a AMSA, para a estatal Industrial Development Corporation (IDC).",
-    "A transação faz parte do plano de recapitalização da siderúrgica para fortalecer seu balanço e garantir a sustentabilidade financeira e operacional da AMSA no longo prazo.",
-    "A IDC passará a deter cerca de 78% da AMSA após a conclusão da operação, enquanto a ArcelorMittal reterá os 22% restantes por pelo menos três anos.",
-    "O acordo prevê que a IDC faça uma oferta pelas ações dos minoritários por meio de reorganização societária e compre uma parte da fatia da ArcelorMittal.",
-    "Após o prazo mínimo de três anos, opções recíprocas poderão permitir que a IDC adquira a participação remanescente da siderúrgica.",
-    "A venda e a transferência de dívidas devem cortar a dívida líquida da ArcelorMittal em cerca de US$ 400 milhões, gerando uma despesa não monetária de aproximadamente US$ 1,2 bilhão.",
-    "Com a finalização do negócio, prevista para o primeiro semestre de 2027 e dependente de aprovações regulatórias, a AMSA sairá da Bolsa de Joanesburgo e dos resultados consolidados da matriz."
+    "A ArcelorMittal anunciou na segunda-feira, 30, um acordo para vender uma participação majoritária em sua unidade sul-africana, a ArcelorMittal South Africa (AMSA), para a estatal Industrial Development Corporation (IDC).",
+    "Com a conclusão da operação, prevista para o primeiro semestre de 2027 e sujeita a aprovações, a IDC passará a deter cerca de 78% da AMSA, enquanto a ArcelorMittal ficará com os 22% restantes.",
+    "A IDC planeja realizar uma oferta pelas ações dos acionistas minoritários por meio de reorganização societária e comprar uma parcela da fatia da siderúrgica, integrando um plano de recapitalização para garantir a sustentabilidade da unidade.",
+    "A ArcelorMittal pretende manter sua participação por pelo menos três anos, período após o cual haverá opções recíprocas de compra e venda para a IDC adquirir a fatia remanescente.",
+    "A operação e a transferência de dívida devem reduzir a dívida líquida da ArcelorMittal em cerca de US$ 400 milhões, segundo estimativa da própria empresa.",
+    "Após o fechamento, a AMSA sairá da consolidação de resultados da ArcelorMittal gerando uma despesa não monetária de cerca de US$ 1,2 bilhão, além de deixar de ter suas ações listadas na Bolsa de Valores de Joanesburgo."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/economia/arcelormittal-vende-fatia-majoritaria-em-unidade-sul-africana/",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/9582e78f4e34.webp"
   },
   {
    "titulo": "4 movimentos que você deve evitar para manter sua coluna saudável",
    "topicos": [
-    "A Organização Mundial da Saúde (OMS) apontou que a lombalgia atingiu 619 milhões de pessoas em 2020 globalmente, sendo uma das principais causas de incapacidade e a segunda maior causa de consultas médicas no mundo.",
-    "O primeiro movimento a evitar é abaixar a cabeça para olhar o celular, hábito que gera o chamado pescoço tecnológico; um estudo de 2014 mostrou que a cabeça pesa cerca de 5 kg em posição neutra, mas a força sobre a coluna cervical chega a 27 kg a 60°.",
-    "O segundo movimento prejudicial é levantar peso do chão usando as costas em vez das pernas, o que pode deslocar o disco vertebral e causar hérnias. Para evitar riscos, especialistas recomendam separar os pés na largura dos ombros, dobrar os joelhos, baixar a cintura e manter a carga próxima ao tronco.",
-    "O terceiro movimento perigoso é levantar peso e girar o torso simultaneamente, combinação que sobrecarrega os músculos laterais responsáveis pela mobilidade rápida e não pelo transporte de cargas pesadas.",
-    "O quarto fator prejudicial é passar horas na mesma postura sentado, o que enfraquece a musculatura abdominal e causa alterações posturais; a recomendação é fazer pausas a cada 45 minutos para movimentar pescoço, ombros, coluna e quadris.",
-    "A prevenção de problemas na coluna baseia-se em três pilares defendidos por especialistas: ganho de força com exercícios adequados (como pranchas de 40 segundos a um minuto), foco na mobilidade e liberação dos tecidos com cilindros, bolas de tênis ou pistolas massageadoras."
+    "Em 2020, a lombalgia atingiu 619 milhões de pessoas globalmente, sendo apontada pela Organização Mundial da Saúde (OMS) como uma das principais causas de incapacidade e a segunda maior causa de consulta médica no mundo.",
+    "O primeiro movimento a evitar é abaixar a cabeça para olhar o celular, prática conhecida como 'pescoço tecnológico'. Um estudo de 2014 mostrou que a cabeça pesa cerca de 5 kg em posição neutra, mas a força sobre a cervical atinge cerca de 27 kg quando inclinada a 60°.",
+    "O segundo movimento prejudicial é levantar peso do chão usando a coluna em vez das pernas. A técnica inadequada desloca o núcleo do disco vertebral para trás, o que pode causar hérnias de disco, segundo especialistas ouvidos pela BBC News Mundo.",
+    "O terceiro movimento perigoso é levantar peso do chão e girar o torso simultaneamente. Os músculos laterais servem para mobilidade rápida e não para carregar peso, tornando essa combinação arriscada para a musculatura das costas.",
+    "O quarto hábito prejudicial é passar horas na mesma postura sentado, o que enfraquece a musculatura abdominal e causa o abaulamento da região lombar. Especialistas recomendam fazer pausas a cada 45 minutos para levantar, movimentar o pescoço, os ombros e a coluna.",
+    "Para proteger a coluna, especialistas recomendam manter a musculatura forte com exercícios adequados, como a prancha por 40 segundos a um minuto na região lombar. Também é indicado praticar pelo menos 20 minutos por dia de alongamento, mobilidade e força."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cr4gn0l4l226o?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/d9590968bf33.webp"
   },
   {
    "titulo": "Terremoto de magnitude 6,8 atinge o sul do México e é sentido na capital do país",
    "topicos": [
-    "Um terremoto de magnitude 6,8 atingiu o sul do México na segunda-feira (30), com epicentro no estado de Chiapas e profundidade de cerca de 145 quilômetros.",
-    "O tremor foi sentido na capital, Cidade do México, provocando a evacuação do Palácio Nacional e o atraso na coletiva de imprensa da presidente Claudia Sheinbaum.",
-    "Até a última atualização da reportagem, o Serviço Geológico dos Estados Unidos informou que não havia registro de danos materiais ou feridos no México.",
-    "Na madrugada de segunda-feira, um terremoto de magnitude 7,4 atingiu o mar de Bering, no Alasca, gerando um alerta de tsunami que depois foi suspenso.",
-    "No sábado (28), um tremor de magnitude 5,0 atingiu Manhattan Beach, na Califórnia, causando 40 réplicas e a arremetida de dois aviões em Los Angeles, sem feridos."
+    "Um terremoto de magnitude 6,8 atingiu o sul do México nesta segunda-feira (30), com epicentro no estado de Chiapas e reflexos na Cidade do México.",
+    "O abalo sísmico ocorreu em terra a cerca de 145 quilômetros de profundidade, segundo dados do Serviço Geológico dos Estados Unidos.",
+    "Até a última atualização da reportagem, as autoridades não haviam registrado feridos ou danos materiais decorrentes do tremor no país.",
+    "O fenômeno provocou a evacuação do Palácio Nacional, sede do Executivo federal, e atrasou a entrevista coletiva da presidente Claudia Sheinbaum.",
+    "Na madrugada de segunda-feira, um terremoto de magnitude 7,4 no mar de Bering, no Alasca, gerou alerta de tsunami que foi suspenso horas depois.",
+    "No sábado (28), um tremor de magnitude 5,0 em Manhattan Beach, na Califórnia, gerou 40 réplicas e fez dois aviões arremeterem em Los Angeles."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-atinge-o-sul-do-mexico.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/6a0ae16840c1.webp"
   },
   {
    "titulo": "Tribunal francês confirma sentença de 5 anos de prisão de Sarkozy em caso de financiamento ilegal líbio",
    "topicos": [
-    "A Justiça da França manteve, em audiência realizada nesta segunda-feira (30), a condenação do ex-presidente Nicolas Sarkozy a cinco anos de prisão.",
-    "Sarkozy foi considerado culpado pelo Tribunal de Apelação de Paris por associação criminosa no financiamento ilegal de sua campanha de 2007 pela Líbia.",
-    "O tribunal considerou Sarkozy inocente da acusação de corrupção passiva por entender que ele possuía imunidade presidencial na época.",
-    "Apesar da pena de cinco anos, o tribunal não emitiu um mandado de prisão imediata, e ainda não estava claro se ele voltará a ser preso.",
-    "O juiz Olivier Géron classificou a conspiração como de extrema gravidade e sem precedentes na história da Quinta República.",
-    "O ex-presidente também foi proibido de votar por cinco anos, com aplicação imediata, o que o impede de participar das eleições presidenciais de 2027."
+    "A Justiça da França manteve, em audiência nesta segunda-feira (30), a condenação do ex-presidente Nicolas Sarkozy a cinco anos de prisão por associação criminosa no financiamento ilegal de sua campanha de 2007.",
+    "O ex-mandatário foi acusado de tentar obter recursos públicos da Líbia, que era governada por Muammar Gaddafi, mas a corte o considerou inocente da acusação de corrupção passiva devido à imunidade presidencial.",
+    "O tribunal não emitiu um mandado de prisão imediato, deixando incerto se Sarkozy retornará de fato à prisão após a decisão desta segunda-feira.",
+    "A decisão também aplicou a proibição imediata de Sarkozy votar por cinco anos, o que o impede de participar das eleições presidenciais de 2027.",
+    "O juiz Olivier Géron suspendeu a sessão por volta das 11h30 (horário de Brasília) sem que fossem anunciados os vereditos sobre encobrimento de desvio de fundos e financiamento ilegal."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/justica-franca-rejeita-recurso-sarkozy-prisao.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/940fd6ed0769.webp"
   },
   {
    "titulo": "BTG confirma fundo de até R$ 1,5 bi para comprar consignados originados pelo BRB",
    "topicos": [
-    "O BTG Pactual comunicou à B3 e à CVM a criação de um fundo de investimento de até R$ 1,5 bilhão para comprar créditos consignados do BRB ligados a servidores públicos do Governo do Distrito Federal.",
-    "A manifestação do BTG ocorreu após um ofício da B3 pedir esclarecimentos sobre reportagem do UOL, confirmando negociações antecipadas pela Broadcast no início do mês.",
-    "A operação não estabelece obrigação de comprar todo o estoque atual ou futuro de consignados do BRB, garantindo apenas um direito de preferência ao fundo para adquirir novos contratos.",
-    "O banco privado classificou a transição de carteiras como uma atividade comum de seus negócios, pontuando que o acordo não configura ato ou fato relevante.",
-    "A Procuradoria-Geral do Distrito Federal solicitou ao STF, na quinta-feira, 5, uma indenização de R$ 2,2 bilhões ao BRB devido a fraudes cometidas pelo Banco Master."
+    "O BTG Pactual confirmou à B3 e à CVM a criação de um fundo de investimento de até R$ 1,5 bilhão voltado para comprar créditos consignados do Banco de Brasília (BRB).",
+    "Os créditos são originados pelo BRB junto a servidores públicos do Governo do Distrito Federal (GDF), conforme comunicado divulgado após pedido de explicações.",
+    "A transação não estabelece obrigatoriedade de comprar todo o estoque atual ou futuro de consignados, garantindo apenas ao fundo um direito de preferência.",
+    "O BTG esclareceu que a aquisição de carteiras de crédito faz parte de suas atividades normais de negócio e não representa ato ou fato relevante.",
+    "Anteriormente, o BTG já havia comprado grande parte dos ativos do BRB, o que inclui mais de 50% da carteira de crédito imobiliário do banco público.",
+    "Na quinta-feira, 5, a Procuradoria-Geral do Distrito Federal solicitou ao presidente do STF, Edson Fachin, uma indenização de R$ 2,2 bilhões ao BRB devido a fraudes do Banco Master.",
+    "As investigações apontam que o grupo de Daniel Vorcaro repassou R$ 12,2 bilhões em carteiras com ativos inexistentes ao BRB, após corromper executivos como o ex-presidente Paulo Henrique Costa."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/economia/btg-confirma-fundo-de-ate-r-15-bi-para-comprar-consignados-originados-pelo-brb/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/c9cd6137d7a6.webp"
   },
   {
    "titulo": "Trump afirma que Israel não deve atacar o Irã até que país tenha um governo estável, diz agência",
    "topicos": [
-    "O presidente dos Estados Unidos, Donald Trump, declarou neste domingo ao site Axios que Israel deve suspender novos ataques ao Irã até que a nação iraniana alcance estabilidade governamental.",
-    "Trump destacou em sua entrevista que é fundamental identificar quem estará no comando do governo iraniano antes de qualquer nova ofensiva militar.",
-    "Nesta segunda-feira, o gabinete do primeiro-ministro de Israel, Benjamin Netanyahu, negou a existência de pressões sobre Gadi Eisenkot, líder do partido Yashar, para atacar o Irã sem apoio dos EUA.",
-    "Veículos de imprensa israelenses relataram que Netanyahu buscou a aprovação de Eisenkot para uma ofensiva contra o Irã durante um encontro realizado nesta segunda-feira.",
-    "A imprensa local também indicou que as ações militares de Israel contra o Irã permanecerão paralisadas até a constituição de uma nova administração no território iraniano."
+    "O presidente dos Estados Unidos, Donald Trump, declarou ao site Axios no domingo que Israel deve evitar novos ataques ao Irã até que a nação iraniana alcance um governo estável.",
+    "Trump justificou ao portal de notícias que é necessário identificar quem estará no comando do governo iraniano antes de qualquer nova ofensiva militar.",
+    "Na segunda-feira, o gabinete do primeiro-ministro israelense, Benjamin Netanyahu, desmentiu os relatos de que estaria pressionando Gadi Eisenkot, líder do partido Yashar, a atacar o Irã sem o apoio dos Estados Unidos.",
+    "Conforme a imprensa de Israel, Netanyahu buscou a aprovação de Eisenkot para uma ação militar contra o Irã durante uma reunião realizada na segunda-feira.",
+    "Veículos de comunicação locais informaram que as investidas militares de Israel contra o Irã permanecerão paralisadas até a constituição de um novo governo iraniano."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/trump-afirma-que-israel-nao-deve-atacar-o-ira-ate-que-pais-tenha-um-governo-estavel-diz-agencia.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/14bbafe4d084.webp"
   },
   {
    "titulo": "Pluxee libera criação de novos cartões virtuais após cancelamentos por invasão de sistema",
    "topicos": [
-    "A empresa de benefícios corporativos Pluxee, antiga Sodexo, liberou neste domingo, 29, a geração de novos cartões virtuais para os clientes no Brasil.",
-    "A medida ocorre após a companhia cancelar todos os cartões digitais na quinta-feira, 26, em decorrência de uma invasão aos seus sistemas operacionais.",
-    "Os novos cartões virtuais já podem ser utilizados nas plataformas 99Food e Keeta, enquanto a empresa trabalha para normalizar os demais aplicativos.",
-    "O incidente de segurança expôs números de cartões e CPFs de clientes, mas a Pluxee garantiu que senhas, dados biométricos e transações não foram acessados.",
-    "A companhia acionou protocolos de segurança, suspendeu temporariamente o uso em plataformas online como iFood e comunicará o fato à ANPD e às autoridades."
+    "A empresa de benefícios corporativos Pluxee, antiga Sodexo, liberou neste domingo, 29, a criação de novos cartões virtuais para os seus clientes no Brasil.",
+    "O recurso foi disponibilizado após a companhia cancelar todos os cartões digitais na quinta-feira, 26, em decorrência de uma invasão aos seus sistemas.",
+    "Neste momento, os novos cartões virtuais já podem ser utilizados nas plataformas 99Food e Keeta, enquanto a empresa busca normalizar o serviço nos demais aplicativos.",
+    "O incidente cibernético resultou na exposição de dados como CPFs e números de cartões, o que levou à suspensão temporária do uso em apps como o iFood.",
+    "A Pluxee informou que informações críticas, como senhas e dados biométricos, não foram acessadas e que não foram identificadas transações ilegais.",
+    "A companhia comunicou que acionou as autoridades competentes, avisará a Autoridade Nacional de Proteção de Dados (ANPD) e informará os usuários afetados."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/foodservice/pluxee-libera-criacao-de-novos-cartoes-virtuais-apos-cancelamentos-por-invasao-de-sistema/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/7b4f0f4b7e15.webp"
   },
   {
    "titulo": "Para evitar multas, Meta vai facilitar denúncias de conteúdo ilegal na União Europeia",
    "topicos": [
-    "A Meta anunciou alterações em suas plataformas para facilitar a denúncia de conteúdo ilegal por usuários na União Europeia, com o objetivo de evitar sanções financeiras.",
-    "A iniciativa ocorre após a empresa ser acusada no ano passado de descumprir a Lei de Serviços Digitais da UE por dificultar a sinalização de postagens irregulares.",
-    "Com as atualizações, o acesso à ferramenta de denúncia exigirá apenas dois cliques, reduzição drástica em relação aos 11 a 20 cliques anteriores informados pela Reuters.",
-    "Os usuários poderão classificar o motivo da sinalização, como golpes ou fraudes, sem a necessidade de justificar legalmente a violação da postagem.",
-    "Quem denunciar conteúdos ou recorrer de exclusões próprias terá a opção de complementar a reclamação com mais informações e anexar até três arquivos.",
-    "A companhia também assumiu o compromisso de reduzir a exposição do público a materiais ilegais, conforme exigido pelas autoridades reguladoras.",
-    "Segundo a Comissão Europeia, a big tech tem um prazo de até quatro meses para colocar todas as modificações em funcionamento."
+    "A Meta planeja simplificar o processo de denúncia de conteúdo ilegal na União Europeia para tentar evitar sanções financeiras da Comissão Europeia, conforme informações da agência Reuters.",
+    "A iniciativa ocorre após a empresa ser acusada no ano passado de descumprir a Lei de Serviços Digitais da UE por não disponibilizar um canal simples para relatar postagens irregulares.",
+    "O acesso à ferramenta de denúncias será reduzido para dois cliques, enquanto anteriormente o procedimento exigia de 11 a 20 cliques.",
+    "Os denunciantes poderão indicar categorias específicas, como fraude ou golpe, sem a exigência de justificar como a postagem infringe a legislação.",
+    "Usuários que denunciarem publicações ou contestarem a exclusão de seus próprios conteúdos terão a opção de fornecer mais detalhes e anexar até três arquivos.",
+    "A empresa assumiu o compromisso de restringir a exposição de seus usuários a materiais ilegais, tendo um prazo de até quatro meses estabelecido pela Comissão Europeia para aplicar as modificações."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/para-evitar-multas-meta-vai-facilitar-denuncias-de-conteudo-ilegal-na-uniao-europeia.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/df815d297def.webp"
   },
   {
    "titulo": "Vox, de extrema direita, se fortalece e cobrará preço alto para levar o PP ao poder na Espanha",
    "topicos": [
-    "As eleições espanholas resultaram no fim da era do premiê Pedro Sánchez e marcaram a ascensão do partido Vox, de extrema direita liderado por Santiago Abascal, que entrou pela primeira vez no governo desde a redemocratização.",
-    "O Vox foi a legenda que mais cresceu ao ampliar sua bancada de 33 para 52 deputados, enquanto o Partido Popular (PP), de Alberto Feijóo, e o PSOE perderam 5 cadeiras cada no Parlamento.",
-    "Para governar, o PP tem 132 cadeiras e precisa obrigatoriamente da aliança com o Vox para alcançar a maioria necessária de 176 assentos, resultando em uma coligação com 184 deputados no total.",
-    "A legenda de extrema direita já governa em parceria com o PP em quatro regiões autônomas: Andaluzia, Aragão, Castela e Leão e Extremadura.",
-    "O Vox defende a \"prioridade nacional\" para destinar subsídios sociais apenas a cidadãos espanhóis, além de propor a deportação de imigrantes irregulares e o fim da ajuda à Ucrânia.",
-    "A agenda do Vox também inclui a revogação de regularizações de estrangeiros feitas pelo governo anterior, o fim de políticas contra o aquecimento global e a revisão de leis de violência de gênero."
+    "As eleições espanholas deste domingo consolidaram o fim da gestão do premiê Pedro Sánchez, após oito anos no poder, e a avassaladora ascensão do partido Vox, de extrema direita liderado por Santiago Abascal.",
+    "O Vox foi a legenda que mais cresceu no pleito, expandindo sua bancada parlamentar de 33 para 52 assentos, ao passo que o Partido Popular (PP) e o PSOE perderam 5 cadeiras cada um no Parlamento.",
+    "Para governar o país, o PP de Alberto Feijóo, que conquistou 132 cadeiras, necessita obrigatoriamente da aliança com o Vox, já que sozinho fica aquém da maioria parlamentar necessária.",
+    "Uma eventual coligação entre PP e Vox asseguraria ao bloco uma maioria de 184 deputados, superando em oito cadeiras o mínimo exigido, mas colocando Santiago Abascal em posição de influenciar o governo e pleitear ministérios e a vice-presidência.",
+    "Historicamente, o PP e o Vox já mantêm acordos de governo conjuntos em quatro regiões autônomas da Espanha: Andaluzia, Aragão, Castela e Leão e Extremadura.",
+    "O programa político do Vox abrange propostas como restringir subsídios sociais a cidadãos espanhóis, deportar imigrantes ilegais, acabar com a ajuda à Ucrânia e suspender políticas de combate ao aquecimento global."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/11/30/vox-de-extrema-direita-se-fortalece-e-cobrara-preco-alto-para-levar-o-pp-ao-poder-na-espanha.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/d972dcca71e5.webp"
   }
  ]
 }
