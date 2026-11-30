@@ -81,8 +81,7 @@
      "c": "Varejo",
      "f": "InfoMoney",
      "l": "https://www.infomoney.com.br/mercados/gpa-pcar3-negocia-acordo-tributario-com-a-receita-federal-e-a-pgfn/",
-     "i": "img/2026/11/8b3fc9f437a7.webp",
-     "r": ""
+     "i": "img/2026/11/8b3fc9f437a7.webp"
     },
     {
      "t": "Comissão aprova tarifa social de luz para idoso sem CadÚnico",
@@ -240,9 +239,9 @@
      "t": "Controle rigoroso da pressão protege o cérebro após AVC, diz estudo",
      "c": "Política",
      "f": "Poder360",
+     "r": "Um estudo brasileiro revelou que manter a pressão sistólica abaixo de 120 mmHg reduz em 21% o risco de novos eventos cardiovasculares graves em pacientes que…",
      "l": "https://www.poder360.com.br/poder-saude/controle-rigoroso-da-pressao-protege-o-cerebro-apos-avc-diz-estudo/",
-     "i": "img/2026/11/fe35f6f3517c.webp",
-     "r": "Um estudo brasileiro revelou que manter a pressão sistólica abaixo de 120 mmHg reduz em 21% o risco de novos eventos cardiovasculares graves em pacientes que…"
+     "i": "img/2026/11/fe35f6f3517c.webp"
     },
     {
      "t": "Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda(30)",
@@ -547,6 +546,265 @@
      "r": "As eleições espanholas deste domingo consolidaram o fim da gestão do premiê Pedro Sánchez, após oito anos no poder, e a avassaladora ascensão do partido Vox,…",
      "l": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/11/30/vox-de-extrema-direita-se-fortalece-e-cobrara-preco-alto-para-levar-o-pp-ao-poder-na-espanha.ghtml",
      "i": "img/2026/11/d972dcca71e5.webp"
+    },
+    {
+     "t": "Brasil tem pior outubro na geração de novos empregos durante governo Lula",
+     "c": "Economia",
+     "f": "g1 Economia",
+     "r": "O Ministério do Trabalho e Emprego divulgou, em 30 de outubro de 2026, que outubro registrou apenas 3.271 novas vagas, o menor número desde o início do…",
+     "l": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml"
+    },
+    {
+     "t": "Savegnago adota escala 12×36 em nova loja de Campinas",
+     "c": "Varejo",
+     "f": "Mercado & Consumo",
+     "r": "O Grupo Savegnago vai inaugurar uma nova unidade no Parque Dom Pedro, em Campinas (SP), na primeira quinzena de dezembro, gerando 240 postos de trabalho e…",
+     "l": "https://mercadoeconsumo.com.br/30/11/2026/supermercados/savegnago-adota-escala-12x36-em-nova-loja-de-campinas/"
+    },
+    {
+     "t": "Supermercados concentram maior parte das transações na Black Friday, diz Fiserv",
+     "c": "Varejo",
+     "f": "InfoMoney",
+     "r": "Os supermercados lideraram as compras na semana da Black Friday, respondendo por 52% de todas as negociações registradas pelo levantamento da empresa de…",
+     "l": "https://www.infomoney.com.br/business/supermercados-concentram-maior-parte-das-transacoes-na-black-friday-diz-fiserv/"
+    },
+    {
+     "t": "Moraes autoriza ex-comandante do Exército condenado pela trama golpista a fazer Enem em Brasília",
+     "c": "Política",
+     "f": "g1 Política",
+     "r": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, permitiu que o ex-comandante do Exército Paulo Sérgio Nogueira de Oliveira realize as provas do…",
+     "l": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/moraes-autoriza-ex-comandante-do-exercito-condenado-pela-trama-golpista-a-fazer-enem-em-brasilia.ghtml"
+    },
+    {
+     "t": "Stilo A estreia no Rio Grande do Sul com loja de autoatendimento",
+     "c": "Varejo",
+     "f": "Mercado & Consumo",
+     "r": "A Stilo A, marca integrante do Grupo Anita Shoes, inaugura sua primeira unidade no Rio Grande do Sul em 3 de dezembro, no Canoas Shopping, marcando a estreia…",
+     "l": "https://mercadoeconsumo.com.br/30/11/2026/noticias-varejo/stilo-a-estreia-no-rio-grande-do-sul-com-loja-de-autoatendimento/"
+    },
+    {
+     "t": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
+     "c": "Política",
+     "f": "Agência Câmara",
+     "r": "A Comissão de Educação da Câmara dos Deputados aprovou o Projeto de Lei 2721/26, do deputado Tarcísio Motta (Psol-RJ), que isenta de Imposto de Renda verbas…",
+     "l": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores"
+    },
+    {
+     "t": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+     "c": "Política",
+     "f": "Agência Câmara",
+     "r": "A Comissão de Finanças e Tributação da Câmara dos Deputados promove nesta quarta-feira (2), às 10 horas, no plenário 4, uma audiência pública sobre a…",
+     "l": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria"
+    },
+    {
+     "t": "PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta",
+     "c": "Política",
+     "f": "Agência Senado",
+     "r": "O Plenário do Senado pode votar nesta quarta-feira (2) a PEC 1/2025, de autoria do senador Izalci Lucas (PL-DF), que assegura a correção anual dos repasses da…",
+     "l": "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta"
+    },
+    {
+     "t": "MP que subsidia diesel é prorrogada; medida anterior perde a validade",
+     "c": "Política",
+     "f": "Agência Senado",
+     "r": "O Congresso Nacional prorrogou por mais 60 dias a vigência da medida provisória que destina R$ 7,52 bilhões em subsídios para produtores e importadores de…",
+     "l": "https://www12.senado.leg.br/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade"
+    },
+    {
+     "t": "Inflação terá vacinas, tablets e isotônicos no cálculo a partir de 2027",
+     "c": "Economia",
+     "f": "Mercado & Consumo",
+     "r": "A partir de 2027, o IBGE atualizará o cálculo da inflação oficial (IPCA) e do INPC para refletir as transformações no consumo das famílias brasileiras,…",
+     "l": "https://mercadoeconsumo.com.br/30/11/2026/economia/inflacao-tera-vacinas-tablets-e-isotonicos-no-calculo-a-partir-de-2027/"
+    },
+    {
+     "t": "Seminário debate novo padrão de combustível para navios",
+     "c": "Política",
+     "f": "Agência Câmara",
+     "r": "A Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde da Câmara dos Deputados realiza um seminário nesta quarta-feira (2), às 14…",
+     "l": "https://www.camara.leg.br/noticias/1323943-seminario-debate-novo-padrao-de-combustivel-para-navios"
+    },
+    {
+     "t": "Quarto mandato: Lula fala em mudar 'patamar' e em tratar mais da agenda econômica",
+     "c": "Política",
+     "f": "g1 Política",
+     "r": "O presidente Luiz Inácio Lula da Silva declarou nesta segunda-feira (30), em evento no Palácio do Planalto em Brasília (DF), o desejo de ampliar o foco de seu…",
+     "l": "https://g1.globo.com/politica/noticia/2026/11/30/quarto-mandato-lula-fala-em-mudar-patamar-e-em-tratar-mais-da-agenda-economica.ghtml"
+    },
+    {
+     "t": "VÍDEO: Agente do ICE arrasta homem para fora de mercado nos EUA e usa spray de pimenta",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "Um agente federal de imigração dos Estados Unidos arrastou um trabalhador para fora do mercado Fiesta Market, na Califórnia, na manhã de domingo (29).",
+     "l": "https://g1.globo.com/mundo/noticia/2026/11/30/video-agente-do-ice-arrasta-homem-para-fora-de-mercado-nos-eua-e-usa-spray-de-pimenta.ghtml"
+    },
+    {
+     "t": "MP abre inquérito para investigar contratos da decoração de Natal em SP",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "Na segunda‑feira (30 de novembro de 2026), o Ministério Público de São Paulo instaurou um inquérito civil para apurar possíveis irregularidades nos contratos…",
+     "l": "https://www.poder360.com.br/poder-brasil/mp-abre-inquerito-para-investigar-contratos-da-decoracao-de-natal-em-sp/"
+    },
+    {
+     "t": "Dólar fecha em alta em meio à pressão externa após euforia com Trabuco",
+     "c": "Economia",
+     "f": "Money Times",
+     "r": "O mercado de câmbio brasileiro registrou alta do dólar nesta segunda-feira (30), após o recuo observado na semana anterior devido à repercussão positiva da…",
+     "l": "https://www.moneytimes.com.br/dolar-30-11-2026-davs/"
+    },
+    {
+     "t": "Árvore de Natal holográfica de Melania Trump falha durante inauguração na Casa Branca; veja VÍDEO",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "A árvore de Natal holográfica apresentada pela primeira-dama dos Estados Unidos, Melania Trump, apagou durante a inauguração da decoração na Casa Branca nesta…",
+     "l": "https://g1.globo.com/mundo/noticia/2026/11/30/arvore-de-natal-holografica-de-melania-trump-falha-durante-inauguracao-na-casa-branca.ghtml"
+    },
+    {
+     "t": "Nova equipe econômica ajudou a reduzir os juros, diz Tesouro",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "Helano Borges Dias, coordenador-geral de Operações da Dívida Pública, declarou nesta 2ª feira (30.nov.2026) que a nova equipe econômica e a expectativa de…",
+     "l": "https://www.poder360.com.br/poder-economia/nova-equipe-economica-ajudou-a-reduzir-os-juros-diz-tesouro/"
+    },
+    {
+     "t": "Comissão aprova regra contra venda casada na contratação de crédito rural",
+     "c": "Política",
+     "f": "Agência Câmara",
+     "r": "A Comissão de Agricultura, Pecuária e de Abastecimento da Câmara dos Deputados aprovou o Projeto de Lei 523/26, do deputado Pezenti (MDB-SC), que proíbe…",
+     "l": "https://www.camara.leg.br/noticias/1324050-comissao-aprova-regra-contra-venda-casada-na-contratacao-de-credito-rural"
+    },
+    {
+     "t": "Dívida pública federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilhões no ano",
+     "c": "Economia",
+     "f": "g1 Economia",
+     "r": "A dívida pública federal aumentou R$ 117,62 bilhões em outubro de 2026, registrando uma alta de 1,25% e alcançando R$ 9,5 trilhões, conforme dados divulgados…",
+     "l": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml"
+    },
+    {
+     "t": "Dívida pública avança e vai a 83,7% do PIB em outubro; o maior valor em cinco anos",
+     "c": "Economia",
+     "f": "g1 Economia",
+     "r": "A dívida bruta do setor público consolidado alcançou 83,7% do PIB, somando R$ 11,3 trilhões em outubro, segundo dados divulgados pelo Banco Central em 30 de…",
+     "l": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml"
+    },
+    {
+     "t": "Moradores de Los Angeles se preparam para evacuação antes de tempestade intensa",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "Moradores de áreas específicas de Los Angeles, nos Estados Unidos, receberam orientações para se prepararem para possíveis evacuações devido à aproximação de…",
+     "l": "https://g1.globo.com/mundo/noticia/2026/11/30/moradores-de-los-angeles-se-preparam-para-evacuacao-antes-de-tempestade-intensa.ghtml"
+    },
+    {
+     "t": "Como comprar ingressos para a Copa do Mundo Feminina 2027?",
+     "c": "Mundo",
+     "f": "InfoMoney",
+     "r": "A venda de ingressos para a Copa do Mundo Feminina da FIFA 2027 começou nesta terça-feira (1º), às 10h (horário de Brasília), exclusivamente no site oficial…",
+     "l": "https://www.infomoney.com.br/esportes/ingressos-copa-mundo-feminina-2027/"
+    },
+    {
+     "t": "Dólar hoje sobe 1%, a R$ 5,57, em sessão com volatilidade; no mês, alta é de 2,28%",
+     "c": "Economia",
+     "f": "InfoMoney",
+     "r": "O dólar à vista fechou em alta de 1,00% cotado a R$ 5,5702, impulsionado pela volatilidade da disputa pela Ptax de fim de mês e por dados do Caged.",
+     "l": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-30112026/"
+    },
+    {
+     "t": "Açaí, energético e acessório para celular: o que muda no cálculo da inflação a partir de 2027, segundo o IBGE",
+     "c": "Economia",
+     "f": "Money Times",
+     "r": "O IBGE anunciou em segunda-feira (30) que o cálculo do IPCA e do INPC será atualizado a partir de janeiro de 2027 para refletir o perfil de consumo dos…",
+     "l": "https://www.moneytimes.com.br/acai-energetico-e-acessorio-para-celular-o-que-muda-no-calculo-da-inflacao-a-partir-de-2027-segundo-o-ibge-ccgg/"
+    },
+    {
+     "t": "Deborah Secco diz que 'Bruna Surfistinha 2' é sua despedida de personagens do tipo: 'Foi no set, junto da minha filha, que entendi que não quero mais'",
+     "c": "Mundo",
+     "f": "BBC News Brasil",
+     "r": "A atriz Deborah Secco confirmou que o filme \"Bruna Surfistinha 2\" marcará sua despedida de papéis com esse perfil, afirmando que entendeu sua decisão durante…",
+     "l": "https://www.bbc.com/portuguese/articles/cmqlq9k4dv06o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "t": "Mesmo com El Niño, é esperada safra recorde de soja em 2026/27, diz StoneX",
+     "c": "Varejo",
+     "f": "InfoMoney",
+     "r": "A consultoria StoneX aponta que a safra brasileira de soja em 2026/27 tem projeção de atingir um recorde de 184,9 milhões de toneladas, registrando um…",
+     "l": "https://www.infomoney.com.br/mercados/mesmo-com-el-nino-e-esperada-safra-recorde-de-soja-em-2026-27-diz-stonex/"
+    },
+    {
+     "t": "O 'cogumelo mágico sombrio e psicodélico' descoberto por estudante nos EUA",
+     "c": "Mundo",
+     "f": "BBC News Brasil",
+     "r": "O estudante Andrew Kunik descobriu um pequeno cogumelo marrom em pântanos de uma reserva natural da Universidade da Flórida, nos Estados Unidos.",
+     "l": "https://www.bbc.com/portuguese/articles/cwg5r1e7yvn0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "t": "Atividade contraída por juro alto explica pior saldo do Caged em outubro desde 2020",
+     "c": "Economia",
+     "f": "InfoMoney",
+     "r": "O saldo líquido de empregos formais com carteira assinada em outubro registrou 3.271 vagas, o pior resultado para o mês desde 2020, segundo o Ministério do…",
+     "l": "https://www.infomoney.com.br/economia/caged-outubro-cria-3271-vagas-pior-resultado-desde-2020/"
+    },
+    {
+     "t": "O nobre e a plebeia: por que casamento de 'príncipe' brasileiro sacudiu as tradições da antiga família imperial",
+     "c": "Mundo",
+     "f": "BBC News Brasil",
+     "r": "No último sábado (28/11), o engenheiro de produção Rafael de Orleans e Bragança, tetraneto de Pedro 2º, casou-se com a organizadora de eventos Margherita…",
+     "l": "https://www.bbc.com/portuguese/articles/cqly4z27d4e0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "t": "Estônia fecha fronteira com a Rússia após acusação de sabotagem e aumento de tensões",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "A Estônia determinou o fechamento total de seus postos de fronteira com a Rússia a partir de 1º de dezembro, com duração inicial de pelo menos seis meses,…",
+     "l": "https://g1.globo.com/mundo/noticia/2026/11/30/estonia-fecha-fronteira-com-a-russia-apos-acusacao-de-sabotagem-e-aumento-de-tensoes.ghtml"
+    },
+    {
+     "t": "Israel: Eisenkot diz que negociações para formar governo com Netanyahu estão rompidas",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "Gadi Eisenkot, político de oposição encarregado de montar o próximo Executivo israelense, anunciou nesta segunda-feira (30) o rompimento das tratativas para…",
+     "l": "https://g1.globo.com/mundo/noticia/2026/11/30/eisenkot-diz-que-negociacoes-para-formar-governo-em-israel-com-netanyahu-estao-rompidas.ghtml"
+    },
+    {
+     "t": "Diretor da Embraer vê China como mercado promissor e fala em crescimento de 9 vezes no país",
+     "c": "Mundo",
+     "f": "Mercado & Consumo",
+     "r": "Fernando Grau, diretor da Embraer, afirmou nesta segunda-feira (30), em São Paulo, que a China possui potencial para multiplicar por nove a frota de aeronaves…",
+     "l": "https://mercadoeconsumo.com.br/30/11/2026/economia/diretor-da-embraer-ve-china-como-mercado-promissor-e-fala-em-crescimento-de-9-vezes-no-pais/"
+    },
+    {
+     "t": "Demanda global por voos cai 0,3% em outubro e completa três meses de queda",
+     "c": "Mundo",
+     "f": "Mercado & Consumo",
+     "r": "A demanda global por voos de passageiros caiu 0,3% em outubro na comparação com o mesmo período do ano anterior, marcando o terceiro mês consecutivo de…",
+     "l": "https://mercadoeconsumo.com.br/30/11/2026/economia/demanda-global-por-voos-cai-03-em-outubro-e-completa-tres-meses-de-queda/"
+    },
+    {
+     "t": "Söderhem alcança R$ 2 milhões em contratos e mira dez empreendimentos no mercado da longevidade",
+     "c": "Varejo",
+     "f": "Mercado & Consumo",
+     "r": "A Söderhem, empresa sueco-brasileira com sede em Florianópolis (SC) focada em soluções residenciais para maiores de 55 anos, alcançou cerca de R$ 2 milhões em…",
+     "l": "https://mercadoeconsumo.com.br/30/11/2026/economia/soderhem-alcanca-r-2-milhoes-em-contratos-e-mira-dez-empreendimentos-no-mercado-da-longevidade/"
+    },
+    {
+     "t": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
+     "c": "Mundo",
+     "f": "BBC News Brasil",
+     "r": "Lula indicou Luiz Carlos Trabuco, ex‑CEO do Bradesco, para ser ministro da Fazenda no seu quarto mandato, gerando comparações com Joaquim Levy, que assumiu a…",
+     "l": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "t": "Esquerda x direita na Europa: veja MAPA político do continente após derrota de Sánchez na Espanha",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "O governo do socialista Pedro Sánchez na Espanha foi derrotado nas urnas após oito anos no poder, em meio a uma crise interna e ao avanço da direita na Europa.",
+     "l": "https://g1.globo.com/mundo/noticia/2026/11/30/esquerda-x-direita-europa-derrota-sanchez-espanha.ghtml"
+    },
+    {
+     "t": "Quando decidimos que alguém “já deu o que tinha que dar”?",
+     "c": "Varejo",
+     "f": "Mercado & Consumo",
+     "r": "A cultura corporativa e social atual frequentemente impõe um limite de idade para a relevância, a criatividade e a ambição, ignorando a realidade da…",
+     "l": "https://mercadoeconsumo.com.br/30/11/2026/artigos/quando-decidimos-que-alguem-ja-deu-o-que-tinha-que-dar/"
     }
    ]
   },
