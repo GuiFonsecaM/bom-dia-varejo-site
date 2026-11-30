@@ -150,7 +150,7 @@
    "categoria": "Varejo",
    "erro_materia": "não achou o texto principal",
    "erro_ia": "texto da matéria não encontrado",
-   "tentativas_ia": 2,
+   "tentativas_ia": 3,
    "imagem": "img/2026/11/8b3fc9f437a7.webp"
   },
   {
@@ -1071,517 +1071,593 @@
   {
    "titulo": "Brasil tem pior outubro na geração de novos empregos durante governo Lula",
    "topicos": [
-    "O Ministério do Trabalho e Emprego divulgou, em 30 de outubro de 2026, que outubro registrou apenas 3.271 novas vagas, o menor número desde o início do governo Lula.",
-    "O ministro Luiz Marinho atribuiu a queda à alta taxa de juros, que segundo ele desacelera a economia e reduz investimentos, além de apontar alta rotatividade que impede planos de carreira.",
-    "No mesmo mês, o balanço de movimentação foi de 2,1 milhões de contratações e 2,1 milhões de demissões, mantendo o estoque de empregos formais em 48,359 milhões ao final de outubro.",
-    "Entre janeiro e outubro de 2026, foram criados 1,26 milhão de empregos formais, queda de 29,8% em relação ao mesmo período de 2025, quando foram abertas 1,8 milhão de vagas.",
-    "O total de vagas criadas nos anos de governo Lula diminuiu de 190.366 em 2023 para 132.714 em 2024, 85.147 em 2025 e 3.271 em 2026.",
-    "A partir de 1º de dezembro, o e‑social passará a aceitar informações sobre a nova escala 5x2 e a distribuição dos dias de descanso, embora o ministro afirme que a redução de jornada não está ligada à escala 6x1.",
-    "Dados do Caged mostram que, em outubro, a criação de empregos formais ocorreu em apenas dois dos cinco setores da economia, embora haja abertura de vagas nas cinco regiões do país."
+    "Em outubro de 2026, o Brasil registrou apenas 3.271 novas vagas formais, o menor número desde o início do governo de Luiz Inácio Lula da Silva, segundo o Ministério do Trabalho e Emprego (MTE) divulgado em 30 de outubro.",
+    "No mesmo mês, o balanço de contratações e demissões ficou equilibrado, com 2,1 milhões de admissões e 2,1 milhões de desligamentos.",
+    "De janeiro a outubro de 2026, foram criados 1,26 milhão de empregos formais, queda de 29,8% em relação ao mesmo período de 2025 (1,8 milhão) e o pior resultado para esse intervalo desde 2020, quando foram fechadas 156 mil vagas.",
+    "O estoque de empregos com carteira assinada chegou a 48,359 milhões ao final de outubro de 2026, praticamente estável em relação a setembro (48,356 milhões) e acima de outubro de 2025 (47,64 milhões).",
+    "O ministro do Trabalho, Luiz Marinho, atribuiu a retração ao alto nível de juros, que freia investimentos e gera alta rotatividade em certas carreiras, e pediu ao empresariado mais planos de carreira para melhorar a produtividade.",
+    "Marinho descartou risco de recessão e elogiou a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda, afirmando que sua atuação pode contribuir para o crescimento econômico.",
+    "A partir de 1º de dezembro, o e‑Social passará a oferecer campo para informar alterações na jornada e nos dias de descanso, desvinculando a medida de eventuais mudanças na escala 6x1, que o ministro afirmou não impactar a demissão."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/da89f6ccd7f9.webp"
   },
   {
    "titulo": "Savegnago adota escala 12×36 em nova loja de Campinas",
    "topicos": [
-    "O Grupo Savegnago vai inaugurar uma nova unidade no Parque Dom Pedro, em Campinas (SP), na primeira quinzena de dezembro, gerando 240 postos de trabalho e mantendo mais de 100 vagas abertas.",
-    "A rede adotará pela primeira vez a escala de trabalho 12 por 36, que será testada inicialmente para operadores de caixa e de supermercado.",
-    "Os novos contratados poderão escolher livremente entre a nova jornada de 12 horas de trabalho por 36 de descanso e o modelo tradicional de 5 dias trabalhados e 2 de folga.",
-    "Os interessados sem experiência prévia, pessoas com deficiência e profissionais com 50 anos ou mais podem se candidatar participando do Feirão de Oportunidades On-line em 3 de dezembro, das 14h às 16h.",
-    "Os contratados para a nova loja receberão um Bônus Inauguração de R$ 300 mensais nos três primeiros meses, totalizando R$ 900, e funcionários de outras unidades ganharão R$ 250 no Cartão Alimentação por indicação aprovada."
+    "O Grupo Savegnago vai estrear a escala de trabalho de 12 horas de atividade por 36 horas de descanso em sua nova unidade localizada no Parque Dom Pedro, em Campinas (SP). A nova modalidade funcionará inicialmente para os cargos de operador de caixa e operador de supermercado, permitindo que os funcionários escolham entre esse formato e o modelo tradicional de cinco dias de trabalho e dois de folga.",
+    "A nova loja tem abertura programada para a primeira quinzena de dezembro e disponibilizará 240 postos de trabalho ao todo, sendo que mais de 100 vagas continuam abertas. A empresa informou que não é exigida experiência prévia dos candidatos, pois oferece treinamento interno, e que há oportunidades direcionadas a pessoas com deficiência e profissionais com 50 anos ou mais.",
+    "Para selecionar novos colaboradores, a empresa realizará um Feirão de Oportunidades On-line no dia 3 de dezembro, das 14h às 16h. Os interessados devem entrar no portal de carreiras do grupo, escolher a opção correspondente à contratação de Campinas e efetuar a inscrição digitalmente.",
+    "Os contratados para a unidade recém-inaugurada receberão um Bônus Inauguração de R$ 300 por mês ao longo dos três primeiros meses após a abertura do estabelecimento, acumulando o total de R$ 900 por funcionário.",
+    "Funcionários de outras unidades que indicarem conhecidos ou parentes para as vagas da nova loja ganharão R$ 250 por indicação aprovada na seleção, com o montante pago diretamente no Cartão Alimentação."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/supermercados/savegnago-adota-escala-12x36-em-nova-loja-de-campinas/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/5d5816e5b6ba.webp"
   },
   {
    "titulo": "Supermercados concentram maior parte das transações na Black Friday, diz Fiserv",
    "topicos": [
-    "Os supermercados lideraram as compras na semana da Black Friday, respondendo por 52% de todas as negociações registradas pelo levantamento da empresa de tecnologia de pagamentos Fiserv.",
-    "A pesquisa da Fiserv contabilizou 361 milhões de transações entre 20 e 27 de novembro, movimentando um volume financeiro total de R$ 38 bilhões no período.",
-    "Na sexta-feira do evento, em 27 de novembro, ocorreram 54,6 milhões de operações que somaram R$ 7,7 bilhões, um resultado 1,5% maior que o da data comercial no ano anterior.",
-    "O estudo monitorou pagamentos via Pix, cartões de débito, crédito e voucher, com a Fiserv presente em 1,5 milhão de pontos comerciais e em 86% das 100 maiores varejistas do país.",
-    "O uso do Pix registrou alta de 29% e sua fatia subiu de 15% para 19% do total de transações, enquanto o débito caiu de 44% para 42%, refletindo a preferência por pagamentos à vista.",
-    "O volume de operações por modalidade incluiu 151,6 milhões no débito, 106,9 milhões no crédito à vista, 16,4 milhões no crédito parcelado e 67,2 milhões no Pix.",
-    "O ticket médio geral nos oito dias de monitoramento foi de R$ 105, com mediana de R$ 40,57, ao passo que as compras parceladas alcançaram ticket médio de R$ 482."
+    "Os supermercados lideraram as compras na semana da Black Friday, respondendo por 52% de todas as negociações registradas no período pelo levantamento da empresa de tecnologia de pagamentos Fiserv.",
+    "A pesquisa da Fiserv contabilizou 361 milhões de transações entre 20 e 27 de novembro, alcançando um volume financeiro total de R$ 38 bilhões em estabelecimentos monitorados.",
+    "Somente na sexta-feira, dia 27, ocorreram 54,6 milhões de operações que movimentaram R$ 7,7 bilhões, superando em 1,5% o valor registrado na mesma data comercial do ano passado.",
+    "O estudo baseia-se no monitoramento de pagamentos via Pix, cartões de débito, crédito e voucher, abrangendo 1,5 milhão de comércios e 86% das 100 maiores varejistas do país.",
+    "O Pix registrou avanço de 29% e elevou sua participação de 15% para 19% das transações, somando 67,2 milhões de operações, enquanto o débito recuou de 44% para 42%, com 151,6 milhões.",
+    "O volume total de transações dividiu-se ainda entre 106,9 milhões para o crédito à vista e 16,4 milhões para o crédito parcelado, modalidade com ticket médio de R$ 482.",
+    "O ticket médio geral nos oito dias foi de R$ 105, mas a mediana ficou em R$ 40,57, indicando a preferência do consumidor por pagamentos à vista e itens de menor valor."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/business/supermercados-concentram-maior-parte-das-transacoes-na-black-friday-diz-fiserv/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/ee817d22550b.webp"
   },
   {
    "titulo": "Moraes autoriza ex-comandante do Exército condenado pela trama golpista a fazer Enem em Brasília",
    "topicos": [
-    "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, permitiu que o ex-comandante do Exército Paulo Sérgio Nogueira de Oliveira realize as provas do Enem nos dias 15 e 16 de dezembro.",
-    "A decisão judicial foi emitida em 27 de novembro e registrada em 30 de novembro, determinando que o deslocamento do ex-ministro ocorra com escolta militar e medidas de segurança.",
-    "O Comando Militar do Planalto, localizado em Brasília, deve ser comunicado oficialmente sobre a autorização para o exame nacional.",
-    "Paulo Sérgio Nogueira está preso desde novembro de 2025 e cumpre pena no Comando Militar do Planalto, após ser condenado por crimes relacionados à trama golpista."
+    "O ministro Alexandre de Moraes, do STF, permitiu que o ex-comandante do Exército Paulo Sérgio Nogueira de Oliveira realize as provas do Enem nos dias 15 e 16 de dezembro.",
+    "A decisão de Moraes foi emitida em 27 de novembro e teve o andamento registrado na segunda-feira (30), determinando ainda a comunicação ao Comando Militar do Planalto.",
+    "O deslocamento do ex-ministro para a realização do exame em Brasília precisará ser feito sob escolta militar e com a adoção de medidas de segurança necessárias.",
+    "Paulo Sérgio Nogueira cumpre pena desde novembro de 2025 no Comando Militar do Planalto após ser condenado por crimes que incluem organização criminosa armada e tentativa de golpe de Estado.",
+    "A Lei de Execução Penal permite que detentos em regime fechado ou semiaberto diminuam o tempo de pena por meio de atividades de estudo e trabalho."
    ],
    "fonte": "g1 Política",
    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/moraes-autoriza-ex-comandante-do-exercito-condenado-pela-trama-golpista-a-fazer-enem-em-brasilia.ghtml",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/2940f2cc413f.webp"
   },
   {
    "titulo": "Stilo A estreia no Rio Grande do Sul com loja de autoatendimento",
    "topicos": [
-    "A Stilo A, marca integrante do Grupo Anita Shoes, inaugura sua primeira unidade no Rio Grande do Sul em 3 de dezembro, no Canoas Shopping, marcando a estreia da empresa no mercado gaúcho.",
-    "A nova loja ocupa uma área de 720 m² e recebeu um investimento inicial de R$ 4,5 milhões, com a escolha de Canoas baseada no potencial do mercado local, segundo o CEO Alexandro Azambuja.",
-    "A operação adota o modelo de autoatendimento, permitindo que os consumidores circulem livremente, experimentem calçados e façam escolhas sem interferências, com auxílio de funcionários quando solicitado.",
-    "No dia da abertura, o estoque contará com cerca de 30 mil pares de calçados divididos em 2,5 mil modelos, com portfólio que inclui opções femininas, masculinas, infantis, esportivas, casuais e acessórios.",
-    "O mix de marcas traz nomes como Vizzano, Moleca, Zaxy, Beira Rio, Grendene, Havaianas, Democrata, Olympikus, Nike, Adidas e Converse, com preços iniciais de R$ 49,99 e reposição semanal de novidades.",
-    "Após o período de lançamento, a previsão é manter um estoque estável de aproximadamente 25 mil pares, sendo que a fundação da holding pertence ao casal gaúcho Anita e Carlos Bellin.",
-    "Na inauguração, a loja oferecerá 30% de desconto em todo o estoque e presenteará os 100 primeiros clientes com um vale-compras no valor de R$ 100."
+    "A Stilo A, marca integrante do Grupo Anita Shoes com mais de 35 anos de mercado, inaugura sua primeira unidade no Rio Grande do Sul em 3 de dezembro, no Canoas Shopping.",
+    "A nova operação ocupa um espaço de 720 metros quadrados e recebeu um investimento inicial de R$ 4,5 milhões para sua implantação no mercado gaúcho.",
+    "A loja adota um modelo de autoatendimento, dando total autonomia aos clientes para circular, explorar e experimentar produtos no próprio ritmo, com auxílio sob demanda.",
+    "No dia da inauguração, o estoque contará com cerca de 30 mil pares de calçados divididos em 2,5 mil modelos, com preço inicial de R$ 49,99 e reposição semanal.",
+    "Após o período inicial, a operação planeja manter um estoque estabilizado de aproximadamente 25 mil pares de calçados por unidade.",
+    "O portfólio inclui calçados femininos, masculinos, infantis, esportivos e casuais, além de acessórios, de marcas como Vizzano, Nike, Adidas, Olympikus e Havaianas.",
+    "Como promoção de abertura, a loja oferecerá 30% de desconto em todo o estoque e um vale-compras de R$ 100 para os primeiros 100 clientes."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/noticias-varejo/stilo-a-estreia-no-rio-grande-do-sul-com-loja-de-autoatendimento/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/c7589414d835.webp"
   },
   {
    "titulo": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
    "topicos": [
-    "A Comissão de Educação da Câmara dos Deputados aprovou o Projeto de Lei 2721/26, do deputado Tarcísio Motta (Psol-RJ), que isenta de Imposto de Renda verbas indenizatórias de professores.",
-    "A medida abrange profissionais do magistério da educação básica e superior, contemplando tanto o setor público quanto o privado.",
-    "Para receber a isenção, as parcelas devem compensar condições especiais ou graves de trabalho, sem representar acréscimo patrimonial permanente ou pagamento por desempenho comum.",
-    "A proposta lista como passíveis de isenção gratificações por atuação em áreas de difícil acesso, vulnerabilidade socioeducacional, locais rurais, ribeirinhos, indígenas, quilombolas, prisionais ou hospitalares, além de verbas de deslocamento.",
-    "A aprovação não garante devolução ou compensação automática de impostos, devendo seguir os procedimentos e prazos da legislação tributária vigente, e a frequência do pagamento não descaracteriza a natureza indenizatória.",
-    "O texto seguirá para análise nas comissões de Finanças e Tributação e de Constituição e Justiça e de Cidadania, e precisará passar pela Câmara e pelo Senado para virar lei."
+    "A Comissão de Educação da Câmara dos Deputados aprovou o Projeto de Lei 2721/26, de autoria do deputado Tarcísio Motta (Psol-RJ), que isenta de Imposto de Renda verbas indenizatórias de professores.",
+    "A medida abrange profissionais da educação básica e superior, contemplando tanto o setor público quanto o privado, conforme o texto aprovado.",
+    "Para obter a isenção, as verbas devem ter caráter compensatório por condições especiais ou graves de trabalho, sem representar acréscimo patrimonial ou incorporação salarial.",
+    "A regra exclui pagamentos por desempenho comum de funções e determina que verbas que remuneram o trabalho ordinário seguem tributadas.",
+    "Entre as verbas incluídas estão gratificações por atuação em áreas de difícil acesso, vulnerabilidade, regiões rurais, indígenas, prisionais, hospitalares e deslocamento.",
+    "O projeto ainda precisa passar pelas comissões de Finanças e Tributação e de Constituição e Justiça e de Cidadania, além de ser votado na Câmara e no Senado."
    ],
    "fonte": "Agência Câmara",
    "link": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/8bd8efe810c7.webp"
   },
   {
    "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
    "topicos": [
-    "A Comissão de Finanças e Tributação da Câmara dos Deputados promove nesta quarta-feira (2), às 10 horas, no plenário 4, uma audiência pública sobre a regulamentação da reforma tributária.",
-    "O evento contará com a presença do secretário especial da Receita Federal, Robinson Barreirinhas, a convite do deputado Luiz Carlos Hauly (Pode-PR).",
-    "O encontro visa debater critérios técnicos e econômicos da implementação do novo sistema, com foco nas alíquotas da Contribuição sobre Bens e Serviços (CBS) e do Imposto Seletivo.",
-    "Um dos destaques é a alíquota de referência da CBS prevista para 2027, calculada pelo Tribunal de Contas da União (TCU) em 11,3468% e arredondada para 11,3%, aguardando avaliação do Senado Federal.",
-    "Os participantes discutirão os impactos da Medida Provisória 1399/26, que define alíquotas, regras complementares, mecanismos de compensação e reflexos na carga tributária do Imposto Seletivo.",
-    "A pauta inclui a incidência do Imposto Seletivo na base de cálculo da CBS e do IBS, avaliando efeitos sobre custos, preços ao consumidor, investimentos e competitividade empresarial.",
-    "O debate abordará desafios operacionais da transição, como adaptação de sistemas, obrigações acessórias, créditos tributários e custos de conformidade para micro e pequenas empresas."
+    "A Comissão de Finanças e Tributação da Câmara dos Deputados promove, na quarta-feira (2), às 10 horas, no plenário 4, uma audiência pública para debater a regulamentação da reforma tributária com o secretário especial da Receita Federal, Robinson Barreirinhas.",
+    "A reunião foi proposta pelo deputado Luiz Carlos Hauly (Pode-PR) com o objetivo de esclarecer os critérios técnicos e econômicos da implementação do novo sistema, com foco nas alíquotas da CBS e do Imposto Seletivo.",
+    "Um dos destaques do encontro será a análise da alíquota de referência da CBS para o ano de 2027, calculada pelo TCU em 11,3468% e arredondada para 11,3%, índice que ainda precisa ser avaliado pelo Senado Federal.",
+    "O debate também abordará os reflexos da Medida Provisória 1399/26, que fixa regras e alíquotas complementares para o Imposto Seletivo, incluindo seus mecanismos de compensação e os impactos sobre a carga tributária.",
+    "Serão avaliados os efeitos da inclusão do Imposto Seletivo na base de cálculo da CBS e do IBS, além das consequências para preços ao consumidor, custos produtivos, investimentos e competitividade empresarial.",
+    "A pauta inclui os desafios operacionais do novo modelo, como adaptação de sistemas, obrigações acessórias, créditos tributários e custos de conformidade para micro e pequenas empresas."
    ],
    "fonte": "Agência Câmara",
    "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/9512b604dcad.webp"
   },
   {
    "titulo": "PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta",
    "topicos": [
-    "O Plenário do Senado pode votar nesta quarta-feira (2) a PEC 1/2025, de autoria do senador Izalci Lucas (PL-DF), que assegura a correção anual dos repasses da União ao Fundo Constitucional do Distrito Federal com base na variação da receita corrente líquida da União.",
-    "Os recursos do FCDF são destinados ao custeio das forças de segurança e do Corpo de Bombeiros do DF, com o objetivo de conceder maior autonomia administrativa ao governo distrital em questões como concursos e despesas.",
-    "O Senado também pode apreciar na quarta-feira o PL 6.461/2019, que institui o Estatuto do Aprendiz para regulamentar a aprendizagem profissional e conceder prioridade a pessoas em situação de vulnerabilidade.",
-    "Está prevista a votação do PL 2.896/2022, que altera a Lei de Responsabilidade das Estatais para diminuir de 36 meses para 30 dias o prazo de quarentena para dirigentes partidários e ex-integrantes de campanhas eleitorais assumirem cargos diretivos em estatais e agências reguladoras.",
-    "O projeto que insere a equoterapia na Política Nacional de Práticas Integrativas e Complementares do SUS (PL 3.446/2019) igualmente consta na pauta de votações da Casa.",
-    "A pauta inclui três medidas provisórias aprovadas pela Câmara: a MP 1.383/2026 (R$ 360 milhões para defesa civil), a MP 1.384/2026 (R$ 925 milhões para mitigar os efeitos do El Niño em 2026 e 2027 e formar estoques) e a MP 1.397/2026 (crédito de R$ 6,5 bilhões para o Fundo de Garantia à Exportação)."
+    "O Plenário do Senado pode votar nesta quarta-feira (2) a PEC 1/2025, de autoria do senador Izalci Lucas (PL-DF), que assegura a correção anual dos repasses da União ao Fundo Constitucional do Distrito Federal com base na variação da receita corrente líquida federal.",
+    "A proposta sobre o fundo, custeador das forças de segurança e dos bombeiros locais, pretende conferir maior autonomia administrativa ao governo distrital em questões como concursos e despesas, após aprovação de calendário especial de tramitação em 25 de novembro.",
+    "O PL 6.461/2019, que institui o Estatuto do Aprendiz para reorganizar a aprendizagem profissional com foco em formação técnico-profissional e prioridade a vulneráveis, também consta na pauta de votações da próxima quarta-feira.",
+    "O PL 2.896/2022 propõe alterar a Lei de Responsabilidade das Estatais para diminuir de 36 meses para 30 dias o prazo de quarentena exigido de dirigentes de partidos e participantes de campanhas eleitorais antes de assumirem cargos de direção em estatais e agências reguladoras.",
+    "O projeto que insere a equoterapia na Política Nacional de Práticas Integrativas e Complementares do SUS (PL 3.446/2019) é outro item previsto para apreciação dos senadores na pauta da quarta-feira.",
+    "A pauta inclui três medidas provisórias aprovadas pela Câmara: a MP 1.383/2026, com R$ 360 milhões para proteção civil; a MP 1.384/2026, com R$ 925 milhões para mitigar efeitos do El Niño em 2026 e 2027; e a MP 1.397/2026, com R$ 6,5 bilhões para o Fundo de Garantia à Exportação."
    ],
    "fonte": "Agência Senado",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/e990a892e4bc.webp"
   },
   {
    "titulo": "MP que subsidia diesel é prorrogada; medida anterior perde a validade",
    "topicos": [
-    "O Congresso Nacional prorrogou por mais 60 dias a vigência da medida provisória que destina R$ 7,52 bilhões em subsídios para produtores e importadores de combustíveis, com foco principal no diesel.",
-    "Publicado no Diário Oficial da União na segunda-feira (30), o ato garante que o Congresso tenha até 18 de março de 2027 para votar a MP 1.395/2026, que já recebeu quatro emendas na Comissão Mista de Orçamento.",
-    "Do valor total da MP prorrogada, R$ 6,17 bilhões são direcionados ao diesel rodoviário e R$ 1,35 bilhão são reservados para outros derivados de petróleo, sob a relatoria do deputado Hugo Leal.",
-    "Outra medida provisória com o mesmo objetivo, a MP 1.380/2026, de R$ 3,33 bilhões, perdeu a validade em 19 de novembro após não ser votada dentro do prazo constitucional.",
-    "O Congresso tem até 28 de fevereiro de 2027 para aprovar um decreto legislativo que regule as situações ocorridas durante a vigência da MP que perdeu validade, caso contrário os atos continuam regidos pelo texto original."
+    "O Congresso Nacional prorrogou por mais 60 dias a medida provisória que destina R$ 7,52 bilhões em subsídios para produtores e importadores de combustíveis, com foco principal no diesel. Os atos foram divulgados no Diário Oficial da União de segunda-feira (30).",
+    "A medida faz parte das ações do governo para mitigar os impactos da alta internacional do petróleo nos preços dos combustíveis e é voltada ao Ministério de Minas e Energia.",
+    "Da verba total de R$ 7,52 bilhões da MP 1.395/2026, publicada em 9 de outubro, o valor de R$ 6,17 bilhões vai para o diesel rodoviário e R$ 1,35 bilhão para outros derivados de petróleo.",
+    "A MP em questão tramita na Comissão Mista de Orçamento, tem como relator o deputado Hugo Leal e relator revisor o senador Lucas Barreto, além de ter recebido quatro emendas. Com a extensão, o prazo para votação pelo Congresso vai até 18 de março de 2027.",
+    "Outra medida semelhante, a MP 1.380/2026 de 23 de julho, que previa R$ 3,33 bilhões para subvenções ao setor, perdeu a validade em 19 de novembro por falta de votação dentro do prazo constitucional.",
+    "O encerramento da vigência da MP 1.380/2026 não invalida atos passados. O Congresso tem até 28 de fevereiro de 2027 para editar um decreto legislativo regulamentador; caso contrário, os atos seguem regidos pelo texto original da medida."
    ],
    "fonte": "Agência Senado",
    "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/3d66efa9a3dc.webp"
   },
   {
    "titulo": "Inflação terá vacinas, tablets e isotônicos no cálculo a partir de 2027",
    "topicos": [
-    "A partir de 2027, o IBGE atualizará o cálculo da inflação oficial (IPCA) e do INPC para refletir as transformações no consumo das famílias brasileiras, conforme anúncio feito em 30 de dezembro.",
-    "O IPCA passará de 377 para 353 subitens, com a inclusão de 25 itens — como tablets, vacinas, isotônicos, açaí e motocicletas usadas — e a retirada de 49.",
-    "O INPC passará de 367 para 360 subitens, após a entrada de 39 novos elementos e a exclusão de 46, como correios, telefonia fixa e revistas.",
-    "No IPCA, o grupo de transportes subiu de 20,88% para 22,20%, e alimentação e bebidas passou de 18,96% para 21,55%. O plano de saúde assumiu o maior peso individual, com 5,95%.",
-    "A capital de Mato Grosso, Cuiabá, passará a integrar as localidades pesquisadas a partir de 2027, com representatividade de 1,81% no IPCA, enquanto a Grande São Paulo responderá por 29,9%.",
-    "A metodologia anterior será mantida até o indicador de dezembro de 2027 (divulgado em 12 de janeiro). A nova cesta será usada na apuração de janeiro de 2027, e o IPCA-15 a adotará em fevereiro de 2027."
+    "O IBGE anunciou em 30 de novembro de 2026 que a inflação oficial do país passará por alterações metodológicas a partir de 2027 para refletir o consumo das famílias.",
+    "A mudança afeta o IPCA e o INPC, utilizando dados da Pesquisa de Orçamentos Familiares divulgada em 27 de novembro, após ouvir mais de 77 mil domicílios.",
+    "No IPCA, o número de subitens cairá de 377 para 353, com a entrada de 25 itens e a exclusão de 49; no INPC, passa de 367 para 360 subitens.",
+    "Produtos como tablets, vacinas, açaí e isotônicos entram no cálculo, enquanto correios, telefonia fixa e armarinho deixam de ser pesquisados.",
+    "O grupo de transportes lidera o IPCA com peso de 22,20%, seguido por alimentação e bebidas com 21,55%; o plano de saúde passa a ser o subitem de maior peso, com 5,95%.",
+    "A capital mato-grossense Cuiabá será incluída como a 17ª localidade pesquisada a partir de 2027, tendo peso de 1,81% no IPCA nacional.",
+    "A nova metodologia vale a partir de janeiro de 2027, cujos dados serão divulgados após a base de dezembro de 2026; a prévia IPCA-15 adota a nova cesta em fevereiro."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/economia/inflacao-tera-vacinas-tablets-e-isotonicos-no-calculo-a-partir-de-2027/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/2693786063cd.webp"
   },
   {
    "titulo": "Seminário debate novo padrão de combustível para navios",
    "topicos": [
     "A Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde da Câmara dos Deputados realiza um seminário nesta quarta-feira (2), às 14 horas, no plenário 13.",
-    "O evento foi solicitado pelo presidente da comissão, deputado Arnaldo Jardim (Cidadania-SP), para debater o novo padrão de combustível para navios e a precificação de carbono.",
-    "O parlamentar aponta que o Brasil possui vantagens para fabricar combustíveis marítimos de baixa emissão de dióxido de carbono (CO2), superando a demanda portuária interna e gerando excedente para exportação.",
-    "As alternativas em discussão incluem óleo vegetal bruto (SVO), óleo vegetal hidrotratado (HVO), diesel Fischer-Tropsch (FT-diesel), biometanol e e-diesel, capazes de cortar de 75% a 97% dos gases estufa em relação aos fósseis.",
-    "Apesar do potencial nacional, o seminário abordará os desafios logísticos que dificultam a produção desses combustíveis limpos no país.",
-    "O encontro também examinará o modelo de corte de emissões que a Organização Marítima Internacional (IMO) planeja implementar no transporte marítimo global."
+    "O evento, solicitado pelo presidente da comissão, deputado Arnaldo Jardim (Cidadania-SP), debate o novo padrão de combustível para navios e o mecanismo de precificação de carbono.",
+    "O parlamentar destaca que o Brasil possui vantagens na produção de combustíveis marítimos com baixa emissão de dióxido de carbono e capacidade de exportar o excedente.",
+    "Entre as alternativas avaliadas estão o óleo vegetal bruto, o óleo vegetal hidrotratado, o FT-diesel, o biometanol e o e-diesel, que podem diminuir de 75% a 97% das emissões de gases estufa.",
+    "Desafios logísticos foram apontados como obstáculos para a produção nacional, e o encontro também abordará o modelo de redução de emissões da Organização Marítima Internacional."
    ],
    "fonte": "Agência Câmara",
    "link": "https://www.camara.leg.br/noticias/1323943-seminario-debate-novo-padrao-de-combustivel-para-navios",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/6076726c4dfc.webp"
   },
   {
    "titulo": "Quarto mandato: Lula fala em mudar 'patamar' e em tratar mais da agenda econômica",
    "topicos": [
-    "O presidente Luiz Inácio Lula da Silva declarou nesta segunda-feira (30), em evento no Palácio do Planalto em Brasília (DF), o desejo de ampliar o foco de seu governo para além de programas sociais.",
-    "Em seu quarto mandato, o petista afirmou que pretende priorizar discussões sobre desenvolvimento e crescimento econômico com o objetivo de elevar a qualidade de vida da população.",
+    "Durante ato pela igualdade racial no Palácio do Planalto, em Brasília, o presidente Luiz Inácio Lula da Silva declarou nesta segunda-feira (30) que pretende ampliar os debates para além de programas sociais e focar no crescimento econômico.",
+    "O chefe do Executivo afirmou que o objetivo em seu quarto mandato é falar mais sobre desenvolvimento e expansão da economia para elevar a qualidade de vida da população.",
     "Na última quinta-feira (26), Lula anunciou Luiz Carlos Trabuco, de 75 anos e presidente do Conselho de Administração de um banco, como o novo titular do Ministério da Fazenda.",
-    "Antes da confirmação oficial pelo Palácio do Planalto, o presidente se reuniu com o futuro ministro, que é conhecido por sua proximidade com Lula e bom trânsito entre empresários e o mercado financeiro.",
-    "Em transmissão com universitários, o chefe do Executivo ressaltou a credibilidade de Trabuco para impulsionar a meta de desenvolver a indústria e a economia nacional."
+    "Trabuco é apontado como um nome próximo ao presidente e possui trânsito favorável entre empresários, membros do governo e representantes do mercado financeiro.",
+    "Em transmissão com estudantes universitários, Lula destacou a credibilidade do novo ministro para impulsionar a indústria nacional e a economia do país.",
+    "As metas mencionadas pelo presidente incluem transformar o Brasil na sexta economia global e alcançar US$ 1 trilhão no fluxo de comércio exterior."
    ],
    "fonte": "g1 Política",
    "link": "https://g1.globo.com/politica/noticia/2026/11/30/quarto-mandato-lula-fala-em-mudar-patamar-e-em-tratar-mais-da-agenda-economica.ghtml",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/bd3a7508227a.webp"
   },
   {
    "titulo": "VÍDEO: Agente do ICE arrasta homem para fora de mercado nos EUA e usa spray de pimenta",
    "topicos": [
-    "Um agente federal de imigração dos Estados Unidos arrastou um trabalhador para fora do mercado Fiesta Market, na Califórnia, na manhã de domingo (29).",
-    "O homem de avental vermelho, que vendia frango assado em um food truck externo, correu para o interior do estabelecimento ao notar abordagens na região.",
-    "Testemunhas e funcionários tentaram impedir a prisão segurando o trabalhador pelas pernas, momento em que o agente utilizou spray de pimenta para dispersá-los.",
-    "Outros dois agentes chegaram para auxiliar na ação, retirando o homem e o pressionando contra um veículo estacionado do lado de fora.",
-    "O Departamento de Segurança Interna informou que o ICE prendeu quatro cidadãos mexicanos durante a operação realizada no local.",
-    "Dois dos detidos foram encaminhados para retorno voluntário ao México, o terceiro recebeu notificação judicial e o destino do quarto não foi esclarecido."
+    "Um agente federal de imigração dos EUA arrastou um trabalhador de dentro do Fiesta Market, na Califórnia, na manhã de domingo (29).",
+    "O homem de avental vermelho, que vendia frango assado em um food truck externo, correu para o mercado ao ver agentes detendo pessoas na região.",
+    "Testemunhas, incluindo o funcionário Jesus Lopez e o gerente, tentaram impedir a prisão segurando o trabalhador e foram atingidos por spray de pimenta.",
+    "O agente mascarado usou o produto químico contra as pessoas e contou com a ajuda de outros dois policiais para pressionar o homem contra um carro.",
+    "O Departamento de Segurança Interna informou que o ICE prendeu quatro cidadãos mexicanos durante a operação realizada na Califórnia.",
+    "Dois dos detidos foram encaminhados para retorno voluntário ao México e o terceiro recebeu notificação para comparecer à Justiça de imigração.",
+    "O governo não esclareceu o destino do homem filmado nem detalhou a situação do quarto detido, tampouco informou sobre antecedentes criminais."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/video-agente-do-ice-arrasta-homem-para-fora-de-mercado-nos-eua-e-usa-spray-de-pimenta.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/ad34730f6644.webp"
   },
   {
    "titulo": "MP abre inquérito para investigar contratos da decoração de Natal em SP",
    "topicos": [
-    "Na segunda‑feira (30 de novembro de 2026), o Ministério Público de São Paulo instaurou um inquérito civil para apurar possíveis irregularidades nos contratos da Prefeitura de São Paulo destinados à decoração de Natal de 2026, citando o prefeito Ricardo Nunes (MDB).",
-    "A prefeitura firmou contratos com três empresas: o Instituto Girassol recebeu R$ 6,1 milhões para o projeto “Natal Iluminado Paulista 2026”, e o Instituto Agon tem orçamento de R$ 13,6 milhões para o “Natal Centro Histórico de São Paulo”.",
-    "A concessionária Iluminação Paulistana (Ilumina SP), responsável pela iluminação da avenida Paulista, também executa a decoração natalina, porém o valor destinado a ela não foi divulgado; o MP verifica se já havia obrigação contratual ou se foi contratação excepcional este ano.",
-    "A decoração na avenida Paulista foi considerada feia e precária pela população; o prefeito Ricardo Nunes reconheceu as críticas no fim da semana anterior e solicitou melhorias nos enfeites.",
-    "O MP pediu ao Tribunal de Contas do Município de São Paulo que realize, com prioridade, auditoria contábil, financeira, orçamentária, operacional e patrimonial dos gastos natalinos, concedendo ao TCM‑SP prazo de 30 dias para apresentar providências e resultados.",
-    "A Prefeitura de São Paulo foi contatada por e‑mail para se manifestar sobre o inquérito, mas não respondeu até a publicação da reportagem."
+    "O Ministério Público de São Paulo instaurou um inquérito civil nesta segunda-feira (30.nov.2026) para investigar os contratos da Prefeitura de São Paulo voltados à decoração de Natal deste ano.",
+    "A investigação busca apurar possíveis irregularidades no planejamento, escolha de instrumentos jurídicos, seleção, celebração, execução, custeio e fiscalização das parcerias, citando nominalmente o prefeito Ricardo Nunes (MDB).",
+    "O projeto \"Natal Iluminado Paulista 2026\" é executado pelo Instituto Girassol, que recebeu o repasse de R$ 6,1 milhões.",
+    "A iniciativa \"Natal Centro Histórico de São Paulo\" é produzida pelo Instituto Agon, contando com um orçamento de R$ 13,6 milhões.",
+    "A concessionária Iluminação Paulistana (Ilumina SP), responsável pela iluminação pública da capital, também participa da decoração na avenida Paulista, embora o valor destinado a ela não tenha sido divulgado.",
+    "A promotoria quer esclarecer se a Ilumina SP já possuía a obrigação contratual de fornecer os enfeites natalinos ou se a atuação ocorreu de forma excepcional neste momento.",
+    "O MP-SP solicitou que o Tribunal de Contas do Município de São Paulo realize, com prioridade, uma auditoria abrangente nos ajustes festivos, estabelecendo o prazo de 30 dias para a apresentação de providências e resultados."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-brasil/mp-abre-inquerito-para-investigar-contratos-da-decoracao-de-natal-em-sp/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/26dfd715b7f5.webp"
   },
   {
    "titulo": "Dólar fecha em alta em meio à pressão externa após euforia com Trabuco",
    "topicos": [
-    "O mercado de câmbio brasileiro registrou alta do dólar nesta segunda-feira (30), após o recuo observado na semana anterior devido à repercussão positiva da indicação de Luiz Carlos Trabuco para o Ministério da Fazenda.",
-    "A moeda norte-americana encerrou o dia com valorização de 0,95%, cotada a R$ 5,5680, acompanhando o desempenho positivo do dólar no cenário internacional.",
-    "Por volta das 17h10, o índice DXY, responsável por comparar o dólar a uma cesta de seis moedas fortes, apresentou alta de 0,38%, atingindo 104,3940 pontos.",
-    "Especialistas apontam que a alta funcionou como uma correção natural após a divisa negociar abaixo de R$ 5,50 na semana passada, quando o real ganhou força.",
-    "Apesar da manutenção do otimismo do mercado brasileiro com a nomeação de Trabuco, o entusiasmo diminuiu devido à cautela com as medidas do governo para equilibrar as contas públicas.",
-    "Segundo analistas, o comportamento futuro da moeda americana dependerá tanto de novidades domésticas relativas ao plano fiscal e à tramitação de PEC de ajuste quanto de influências externas."
+    "O mercado de câmbio brasileiro registrou alta do dólar acima de 1% nesta segunda-feira (30), após o recuo observado na semana anterior.",
+    "A moeda norte-americana encerrou o pregão com valorização de 0,95%, cotada a R$ 5,5680, acompanhando o desempenho da divisa no cenário global.",
+    "Por volta das 17h10, o índice DXY, que compara o dólar a uma cesta de seis moedas fortes, apresentava alta de 0,38%, atingindo 104,3940 pontos.",
+    "Especialistas apontam que o movimento atual funcionou como uma correção natural após a forte queda da semana anterior, quando o real negociou abaixo de R$ 5,50.",
+    "A alta do dólar também refletiu a cautela do mercado em relação aos próximos passos do governo sobre o equilíbrio das contas públicas e o avanço da PEC de ajuste fiscal."
    ],
    "fonte": "Money Times",
    "link": "https://www.moneytimes.com.br/dolar-30-11-2026-davs/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/cd4986c8164a.webp"
   },
   {
    "titulo": "Árvore de Natal holográfica de Melania Trump falha durante inauguração na Casa Branca; veja VÍDEO",
    "topicos": [
-    "A árvore de Natal holográfica apresentada pela primeira-dama dos Estados Unidos, Melania Trump, apagou durante a inauguração da decoração na Casa Branca nesta segunda-feira (30).",
-    "O equipamento instalado na Sala Vermelha foi desligado da tomada, aparentemente por um agente do Serviço Secreto, enquanto Melania exibia a instalação para um grupo de crianças.",
-    "O incidente na residência presidencial em Washington gerou surpresa e confusão entre os visitantes presentes no evento natalino.",
-    "A administração informou que o holograma, que flutua sobre presentes vermelhos com laços prateados, une tecnologia e tradição para simbolizar o compromisso com a educação infantil.",
-    "Melania declarou que a experiência imersiva ilumina a Casa Branca em um período de reflexão, esperança e amor para os americanos.",
-    "No mesmo dia, na Sala Leste, a primeira-dama recebeu crianças carentes e filhos de militares para atividades como confecção de enfeites e buquês de flores."
+    "A árvore de Natal holográfica apresentada pela primeira-dama dos Estados Unidos, Melania Trump, apagou durante a inauguração da decoração natalina da Casa Branca nesta segunda-feira (30).",
+    "O equipamento foi desligado da tomada, aparentemente por um agente do Serviço Secreto, no momento em que Melania exibia a instalação para um grupo de crianças, gerando surpresa e confusão.",
+    "A estrutura holográfica foi montada na Sala Vermelha da residência presidencial, em Washington, flutuando sobre uma pilha de presentes vermelhos enfeitados com laços prateados.",
+    "Segundo a administração, a tecnologia une inovação à tradição e reflete o empenho da primeira-dama em preparar as crianças para o futuro por meio da tecnologia e da educação.",
+    "Durante o evento na Sala Leste da Casa Branca, Melania recebeu crianças carentes e filhos de militares para participarem de atividades festivas e oficinas de artesanato."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/arvore-de-natal-holografica-de-melania-trump-falha-durante-inauguracao-na-casa-branca.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/a443290d1055.webp"
   },
   {
    "titulo": "Nova equipe econômica ajudou a reduzir os juros, diz Tesouro",
    "topicos": [
-    "Helano Borges Dias, coordenador-geral de Operações da Dívida Pública, declarou nesta 2ª feira (30.nov.2026) que a nova equipe econômica e a expectativa de medidas fiscais ajudaram a reduzir os juros futuros.",
-    "O presidente Luiz Inácio Lula da Silva (PT) anunciou na 5ª feira (26.nov) Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco, como o futuro ministro da Fazenda.",
-    "Segundo o Tesouro Nacional, o Brasil sofreu menos impacto que outros países emergentes com o aumento da aversão ao risco no mercado internacional durante o mês de novembro.",
-    "O desempenho do país foi impulsionado pela percepção dos investidores sobre o pacote fiscal, que terá impacto de quase R$ 60 bilhões em 2027, e pela busca de estabilização da dívida pública.",
-    "O coordenador afirmou que a gestão do endividamento em 2027 dependerá de decisões fiscais e monetárias, além da percepção de risco, visando construir fundamentos para o grau de investimento."
+    "Helano Borges Dias, coordenador-geral de Operações da Dívida Pública, declarou nesta 2ª feira (30.nov.2026) que a nova equipe econômica ajudou a reduzir os juros futuros na última semana.",
+    "O presidente Luiz Inácio Lula da Silva anunciou na 5ª feira (26.nov) Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco, como o futuro ministro da Fazenda.",
+    "Segundo o Tesouro, a queda nas taxas ocorreu devido à expectativa de medidas estruturantes para consolidação fiscal e ao anúncio da nova equipe, o que ampliou o apetite ao risco dos investidores.",
+    "O Brasil foi menos impactado em novembro pelo aumento da aversão ao risco internacional em comparação a outros países emergentes, conforme avaliação apresentada durante o Relatório Mensal da Dívida Pública.",
+    "A percepção do mercado foi influenciada pelo pacote fiscal com impacto projetado de quase R$ 60 bilhões em 2027 e pela expectativa de estabilização da dívida pública.",
+    "O Tesouro avalia que a consolidação fiscal, o crescimento econômico e a redução dos juros podem ajudar o país a construir fundamentos para recuperar o grau de investimento."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-economia/nova-equipe-economica-ajudou-a-reduzir-os-juros-diz-tesouro/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/e8ddc626972a.webp"
   },
   {
    "titulo": "Comissão aprova regra contra venda casada na contratação de crédito rural",
    "topicos": [
-    "A Comissão de Agricultura, Pecuária e de Abastecimento da Câmara dos Deputados aprovou o Projeto de Lei 523/26, do deputado Pezenti (MDB-SC), que proíbe bancos de exigirem produtos extras no crédito rural.",
-    "O texto classifica como abusiva a prática de condicionar o financiamento a itens sem relação com a operação, seguros excessivos ou compra de produtos não bancários com o dinheiro do crédito.",
-    "A proposta amplia as normas da Lei do Crédito Rural (Lei 4.829/65) e do Código de Defesa do Consumidor (Lei 8.078/90) para combater a venda casada direcionada a empresas do mesmo grupo econômico.",
-    "O relator deputado Alceu Moreira (MDB-RS) destacou que a medida protege pequenos e médios produtores contra pressões na contratação, sem proibir o seguro rural ligado aos riscos da atividade.",
-    "As punições para os infratores incluem a anulação de cláusulas irregulares, a restituição em dobro dos valores cobrados e a responsabilização civil.",
-    "O projeto estabelece uma condenação por dano social de 1% a 20% do faturamento das operações ilícitas, com valor determinado judicialmente e direito de defesa.",
-    "Para se tornar lei, a proposta ainda precisa passar pelas comissões de Finanças e Tributação; e de Constituição e Justiça e de Cidadania, além de ser aprovada na Câmara e no Senado."
+    "A Comissão de Agricultura, Pecuária e de Abastecimento da Câmara dos Deputados aprovou o Projeto de Lei 523/26, do deputado Pezenti (MDB-SC), que proíbe bancos de exigirem produtos ou serviços na contratação de crédito rural.",
+    "O projeto classifica a venda casada nessa modalidade como prática abusiva e amplia normas já previstas na Lei do Crédito Rural (Lei 4.829/65) e no Código de Defesa do Consumidor (Lei 8.078/90).",
+    "A proposta veda condicionar o financiamento a seguros sem relação com o risco, exigir garantias excessivas e direcionar o produtor a adquirir itens não bancários com os recursos obtidos.",
+    "Segundo o relator Alceu Moreira (MDB-RS), a medida combate o direcionamento operacional para empresas do mesmo grupo econômico, prática que afeta principalmente pequenos e médios produtores.",
+    "As punições para os infratores incluem a anulação de cláusulas irregulares, devolução em dobro dos valores cobrados, responsabilização civil e multa por dano social de 1% a 20% do faturamento ilícito.",
+    "O texto não veda a contratação legítima de seguro rural voltado aos riscos da atividade, mas busca impedir o uso distorcido dessa exigência pelas instituições financeiras.",
+    "A proposta ainda passará pelas comissões de Finanças e Tributação e de Constituição e Justiça e de Cidadania, precisando ser aprovada pela Câmara e pelo Senado para virar lei."
    ],
    "fonte": "Agência Câmara",
    "link": "https://www.camara.leg.br/noticias/1324050-comissao-aprova-regra-contra-venda-casada-na-contratacao-de-credito-rural",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2026/11/f204d7bcd643.webp"
   },
   {
    "titulo": "Dívida pública federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilhões no ano",
    "topicos": [
-    "A dívida pública federal aumentou R$ 117,62 bilhões em outubro de 2026, registrando uma alta de 1,25% e alcançando R$ 9,5 trilhões, conforme dados divulgados na segunda-feira (30) pela Secretaria do Tesouro Nacional.",
-    "O crescimento de outubro foi impulsionado majoritariamente pela apropriação de juros, que somou R$ 113,16 bilhões e representou 96,2% do total, enquanto a emissão líquida de dívida respondeu por R$ 4,45 bilhões (3,8%).",
-    "Em relação a dezembro de 2025, o estoque da dívida acumula alta entre 12,3% e 19,3%, o que representa um incremento de R$ 1,065 trilhão a R$ 1,665 trilhão ao longo de 2026.",
-    "O Plano Anual de Financiamento prevê que a dívida pública federal encerre o ano de 2026 situada em uma faixa entre R$ 9,7 trilhões e R$ 10,3 trilhões.",
-    "A dívida mobiliária interna cresceu 1,12% em outubro e chegou a R$ 9,139 trilhões, ao passo que a dívida externa avançou 4,65% e atingiu R$ 361,48 bilhões.",
-    "O custo médio da dívida pública subiu de 12,63% para 12,72% ao ano, os títulos com remuneração por taxa flutuante alcançaram 51,89% do total, e o prazo médio caiu de 4,10 para 4,04 anos."
+    "A dívida pública federal aumentou R$ 117,62 bilhões, alta de 1,25%, e alcançou R$ 9,5 trilhões em outubro de 2026, conforme dados divulgados na segunda-feira (30) pela Secretaria do Tesouro Nacional.",
+    "O crescimento em outubro foi impulsionado pela apropriação de juros, que somou R$ 113,16 bilhões e representou 96,2% do resultado, além da emissão líquida de dívida de R$ 4,45 bilhões.",
+    "Em relação a dezembro de 2025, o estoque acumulou alta de R$ 865,4 milhões no ano, com o Plano Anual de Financiamento projetando o encerramento de 2026 entre R$ 9,7 trilhões e R$ 10,3 trilhões.",
+    "O custo médio da dívida pública subiu de 12,63% para 12,72% ao ano, enquanto a dívida interna cresceu 1,12% (R$ 9,139 trilhões) e a externa avançou 4,65% (R$ 361,48 bilhões).",
+    "Os títulos remunerados por taxa flutuante passaram a corresponder a 51,89% da dívida, a reserva de liquidez caiu 1,45% (R$ 1,254 trilhão) e o prazo médio reduziu de 4,10 para 4,04 anos."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/126281cee2cb.webp"
   },
   {
    "titulo": "Dívida pública avança e vai a 83,7% do PIB em outubro; o maior valor em cinco anos",
    "topicos": [
-    "A dívida bruta do setor público consolidado alcançou 83,7% do PIB, somando R$ 11,3 trilhões em outubro, segundo dados divulgados pelo Banco Central em 30 de setembro.",
-    "O indicador subiu 0,8 ponto percentual em relação a setembro, quando estava em 82,9%, atingindo o maior patamar desde março de 2021, quando registrou 85,1%.",
-    "O crescimento da dívida foi impulsionado principalmente por despesas com juros e pelo efeito da desvalorização cambial, enquanto o PIB nominal contribuiu positivamente.",
-    "O setor público consolidado registrou um superávit primário de R$ 49 bilhões em outubro, revertendo o déficit de R$ 5,4 bilhões observado no mês de setembro.",
-    "No acumulado dos dez primeiros meses do ano, o resultado primário do setor público permaneceu negativo, somando um déficit de R$ 45,2 bilhões.",
-    "O avanço da dívida pressiona a taxa de juros brasileira e restringe o crescimento econômico, representando um grande desafio para o ministro da Fazenda, Luiz Carlos Trabuco."
+    "A dívida bruta do setor público consolidado alcançou 83,7% do Produto Interno Bruto, somando R$ 11,3 trilhões em outubro, conforme dados divulgados pelo Banco Central em 30 de novembro.",
+    "O indicador subiu 0,8 ponto percentual em relação a setembro, quando estava em 82,9%, registrando o maior patamar desde março de 2021, período em que atingiu 85,1% do PIB.",
+    "O crescimento mensal da dívida foi impulsionado principalmente pelas despesas com juros e pelo efeito da desvalorização cambial, enquanto o PIB nominal contribuiu de forma positiva.",
+    "Em outubro, União, estados, Distrito Federal e municípios registraram um superávit primário de R$ 49 bilhões, revertendo o déficit de R$ 5,4 bilhões observado em setembro.",
+    "Nos dez primeiros meses do ano, o resultado primário acumulou um saldo negativo de R$ 45,2 bilhões, métrica que contabiliza receitas e gastos públicos sem incluir as despesas com juros.",
+    "O avanço da dívida pressiona a taxa básica de juros brasileira, encarecendo o crédito para o setor produtivo e restringindo o crescimento econômico do país, segundo analistas."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/279577d6b265.webp"
   },
   {
    "titulo": "Moradores de Los Angeles se preparam para evacuação antes de tempestade intensa",
    "topicos": [
-    "Moradores de áreas específicas de Los Angeles, nos Estados Unidos, receberam orientações para se prepararem para possíveis evacuações devido à aproximação de uma tempestade severa nesta segunda-feira (30).",
-    "O Serviço Nacional de Meteorologia americano prevê que as precipitações intensas comecem na noite de segunda-feira e persistam ao longo da terça-feira (1°), trazendo riscos de alagamentos letais e ventos danosos.",
-    "A prefeita Karen Bass destacou no domingo que o temporal oferece perigo redobrado a locais afetados por incêndios florestais recentes, aconselhando preparo para deixar as residências.",
-    "O volume esperado de chuva varia de 5 a 10 centímetros nas regiões afetadas, podendo atingir até 20 centímetros em zonas de encostas e montanhas, conforme o Serviço Nacional de Meteorologia.",
-    "Alertas de enchentes foram emitidos para o condado de Los Angeles e para os condados vizinhos de Ventura e Santa Bárbara, localizados ao norte da cidade.",
-    "A população foi aconselhada a ponderar a ausência no trabalho na terça-feira e a abster-se de trânsitos desnecessários no pico da tempestade, enquanto bombeiros distribuíam sacos de areia na segunda-feira (30).",
-    "Novas tempestades estão previstas para alcançar o sul da Califórnia a partir de quinta-feira, com expectativa de chuvas contínuas durante todo o próximo fim de semana."
+    "Moradores de áreas específicas de Los Angeles, nos Estados Unidos, receberam orientações para se prepararem para abandonar suas residências devido à proximidade de uma tempestade severa.",
+    "As precipitações intensas devem começar na noite de segunda-feira (30) e persistir ao longo de terça-feira (1°), com riscos de enchentes fatais, ventos destrutivos e deslizamentos de terra.",
+    "A prefeita Karen Bass destacou no domingo que o temporal oferece riscos elevados para zonas afetadas por incêndios florestais recentes, aconselhando o preparo para evacuações.",
+    "O Serviço Nacional de Meteorologia emitiu alertas de enchentes para o condado de Los Angeles, além de Ventura e Santa Bárbara, pedindo que a população ignore minimizações nas redes sociais.",
+    "A expectativa é de um volume de chuva de 5 a 10 centímetros nas regiões afetadas, podendo atingir até 20 centímetros em áreas de encostas e montanhas.",
+    "Autoridades sugeriram que trabalhadores de outras regiões considerem faltar ao trabalho na terça-feira e evitem deslocamentos durante o pico da tempestade, que pode ter novos episódios a partir de quinta-feira."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/moradores-de-los-angeles-se-preparam-para-evacuacao-antes-de-tempestade-intensa.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/8ea91c1e471f.webp"
   },
   {
    "titulo": "Como comprar ingressos para a Copa do Mundo Feminina 2027?",
    "topicos": [
-    "A venda de ingressos para a Copa do Mundo Feminina da FIFA 2027 começou nesta terça-feira (1º), às 10h (horário de Brasília), exclusivamente no site oficial FIFA.com/tickets.",
-    "Nesta primeira etapa, válida até o dia 8 de dezembro, são oferecidos três tipos de pacotes por ordem de chegada: Passaporte Seleção Brasileira, Passaporte Arena e Passaporte Flex.",
-    "O Sorteio Final que definirá o calendário completo está marcado para o dia 11 de dezembro, abrindo posteriormente uma segunda janela de vendas exclusiva para clientes Visa.",
-    "Os bilhetes avulsos partem de R$ 30, enquanto os pacotes para acompanhar a Seleção Brasileira na fase de grupos começam em R$ 205 na categoria de 3 ingressos.",
-    "A Seleção Brasileira estreará no Maracanã em 24 de junho, jogará na Neo Química Arena (São Paulo) em 29 de junho e no Mané Garrincha (Brasília) em 4 de julho.",
-    "Há disponibilidade de meia-entrada conforme a legislação brasileira e bilhetes adaptados para pessoas com deficiência ou mobilidade reduzida, com direito a acompanhante nos casos previstos."
+    "A venda de ingressos para a Copa do Mundo Feminina da FIFA 2027 começou nesta terça-feira (1º), às 10h (horário de Brasília), no site oficial da FIFA (FIFA.com/tickets).",
+    "Os torcedores podem adquirir pacotes de ingressos por ordem de chegada até o dia 8 de dezembro, antes do Sorteio Final programado para o dia 11 de dezembro.",
+    "Estão disponíveis três tipos de pacotes na primeira etapa: Passaporte Seleção Brasileira (três jogos do Brasil na fase de grupos), Passaporte Arena e Passaporte Flex.",
+    "O pacote Passaporte Arena é comercializado com preço 27% mais barato do que a compra de ingressos avulsos para os mesmos confrontos.",
+    "Os ingressos mais baratos custam a partir de R$ 30, enquanto os pacotes para acompanhar a Seleção Brasileira na fase inicial partem de R$ 205.",
+    "A Seleção Brasileira fará sua estreia no Maracanã em 24 de junho, jogará na Neo Química Arena (São Paulo) em 29 de junho e no Mané Garrincha (Brasília) em 4 de julho.",
+    "A comercialização ocorre exclusivamente online, com disponibilidade de meia-entrada conforme a lei brasileira, assentos para PCDs e inclusão de impostos nos preços."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/esportes/ingressos-copa-mundo-feminina-2027/",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/8590430d77ee.webp"
   },
   {
    "titulo": "Dólar hoje sobe 1%, a R$ 5,57, em sessão com volatilidade; no mês, alta é de 2,28%",
    "topicos": [
-    "O dólar à vista fechou em alta de 1,00% cotado a R$ 5,5702, impulsionado pela volatilidade da disputa pela Ptax de fim de mês e por dados do Caged.",
-    "No acumulado do mês, a moeda norte-americana registra um ganho de 2,28% frente ao real, segundo dados divulgados após a sessão desta segunda-feira.",
-    "Às 17h05, o dólar futuro para janeiro recuava 0,07% na B3, negociado a R$ 5,6010, tornando-se o contrato mais líquido no mercado brasileiro.",
-    "O Banco Central vendeu US$ 1,5 bilhão em dois leilões de linha simultâneos, de uma oferta total de US$ 2 bilhões disponibilizada ao mercado.",
-    "O leilão de linha A aceitou três propostas totalizando US$ 500 milhões, com taxa de corte de 5,671000% e liquidação em 2 de dezembro de 2026.",
-    "O leilão de linha B totalizou US$ 1 bilhão em três propostas aceitas, taxa de corte de 5,988000% e recompra agendada para 4 de outubro de 2027."
+    "O dólar à vista fechou em alta de 1,00% cotado a R$ 5,5702, impulsionado por uma sessão volátil influenciada pela disputa da Ptax de fim de mês e pelo avanço da moeda americana no exterior.",
+    "No acumulado do mês, a divisa norte-americana registra um ganho de 2,28%, conforme os dados de mercado divulgados recentemente.",
+    "O dólar futuro para janeiro, que passou a ser o mais líquido na B3, registrava queda de 0,07% aos R$ 5,6010 por volta das 17h05.",
+    "O Banco Central realizou dois leilões de linha simultâneos vendendo um total de US$ 1,5 bilhão, de uma oferta total de US$ 2 bilhões.",
+    "No leilão de linha A, com liquidação em 2 de dezembro de 2026 e recompra em 2 de abril de 2027, foram aceitas três propostas totalizando US$ 500 milhões com taxa de corte de 5,671000%.",
+    "No leilão de linha B, com liquidação em 2 de dezembro de 2026 e recompra em 4 de outubro de 2027, aceitaram-se três propostas de US$ 1 bilhão com taxa de corte de 5,988000%."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-30112026/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/799a6b998d28.webp"
   },
   {
    "titulo": "Açaí, energético e acessório para celular: o que muda no cálculo da inflação a partir de 2027, segundo o IBGE",
    "topicos": [
-    "O IBGE anunciou em segunda-feira (30) que o cálculo do IPCA e do INPC será atualizado a partir de janeiro de 2027 para refletir o perfil de consumo dos brasileiros, baseando-se na Pesquisa de Orçamentos Familiares divulgada em sexta-feira (27).",
-    "A nova Pesquisa de Orçamentos Familiares entrevistou mais de 77 mil domicílios em todo o país com referência nos anos de 2024 e 2025, substituindo a edição anterior que utilizava os anos de 2017 a 2018.",
-    "No IPCA, o número de subitens pesquisados cairá de 377 para 353, com 25 entradas e 49 saídas; no INPC, a cesta passará de 367 para 360 subitens, registrando 39 inclusões e 46 exclusões.",
-    "Passam a integrar a inflação itens como açaí, energético, isotônico, acessórios para celular, tablets, vacinas, motocicletas usadas e conserto de ar-condicionado, enquanto serviços de Correios, telefonia fixa e autoescola saem da pesquisa.",
-    "No IPCA, o grupo transportes lidera com peso de 22,20% e alimentação e bebidas vai a 21,55%; entre os subitens, o plano de saúde passa a ser o líder com 5,95%, seguido por gasolina com 4,97% e aluguel residencial com 4,64%.",
-    "No INPC, o grupo alimentação e bebidas salta para 24,27%, tendo o aluguel residencial como o subitem líder com 6,60%, seguido por energia elétrica residencial com 5,12% e gasolina com 4,75%.",
-    "A pesquisa ganha uma nova localidade geográfica com a inclusão de Cuiabá, que terá peso de 1,81% no IPCA nacional, enquanto a Grande São Paulo passa a ter participação de 29,9%, frente aos 32,28% anteriores."
+    "O IBGE anunciou em segunda-feira (30) que a metodologia do IPCA e do INPC será atualizada a partir de janeiro de 2027 para refletir o perfil de consumo atual dos brasileiros, substituindo a revisão anterior de janeiro de 2020.",
+    "A mudança baseia-se na Pesquisa de Orçamentos Familiares (POF), divulgada em sexta-feira (27), após entrevistar mais de 77 mil domicílios em todo o país com referência nos anos de 2024 e 2025.",
+    "No IPCA, o número de subitens cairá de 377 para 353 (com 25 entradas e 49 saídas). No INPC, a cesta passará de 367 para 360 subitens (com 39 inclusões e 46 exclusões).",
+    "Passam a integrar a pesquisa itens como acessórios para celular, tablets, vacinas, energéticos, isotônicos, motocicletas usadas, açaí e conserto de ar-condicionado. Deixam de ser pesquisados serviços como Correios, telefonia fixa e autoescola.",
+    "No IPCA, transportes (22,20%) e alimentação e bebidas (21,55%) lideram a cesta. No INPC, alimentação e bebidas passa a ser o grupo de maior peso, com 24,27%.",
+    "A pesquisa geográfica passará de 16 para 17 localidades com a inclusão de Cuiabá, que terá peso de 1,81% no IPCA nacional, enquanto a Grande São Paulo segue com a maior participação, de 29,9%.",
+    "Os índices de dezembro, divulgados em 12 de janeiro de 2027, seguirão a metodologia antiga. A nova cesta valerá a partir da apuração de janeiro, e o IPCA-15 usará a atualização a partir de fevereiro de 2027."
    ],
    "fonte": "Money Times",
    "link": "https://www.moneytimes.com.br/acai-energetico-e-acessorio-para-celular-o-que-muda-no-calculo-da-inflacao-a-partir-de-2027-segundo-o-ibge-ccgg/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/835178a34256.webp"
   },
   {
    "titulo": "Deborah Secco diz que 'Bruna Surfistinha 2' é sua despedida de personagens do tipo: 'Foi no set, junto da minha filha, que entendi que não quero mais'",
    "topicos": [
-    "A atriz Deborah Secco confirmou que o filme \"Bruna Surfistinha 2\" marcará sua despedida de papéis com esse perfil, afirmando que entendeu sua decisão durante as gravações no set.",
-    "A estreia do longa-metragem nos cinemas brasileiros está programada para o dia 25 de fevereiro de 2027, conforme divulgado junto ao lançamento do trailer oficial.",
-    "O enredo da sequência acompanha a trajetória de Raquel Pacheco, a verdadeira Bruna Surfistinha, após deixar a prostituição e se casar com um de seus clientes.",
-    "Aos 47 anos, a atriz relatou que a experiência de se despir diante das câmeras foi mais difícil desta vez devido à maior maturidade e à responsabilidade com a maternidade.",
-    "Para ajudar a filha Maria Flor, de 10 anos, a compreender seu ofício, Deborah levou a menina ao set de filmagens em algumas gravações realizadas no ano passado."
+    "A atriz Deborah Secco confirmou que o filme \"Bruna Surfistinha 2\" marcará sua despedida de papéis com esse perfil, afirmando que a decisão amadureceu durante as gravações no set.",
+    "O longa-metragem tem estreia oficial nos cinemas brasileira programada para o dia 25 de fevereiro de 2027, mantendo detalhes da trama em segredo.",
+    "A nova produção cinematográfica acompanha a trajetória de Raquel Pacheco, a verdadeira Bruna Surfistinha, após deixar a prostituição e se casar com um de seus clientes.",
+    "Aos 47 anos e exercendo a maternidade, a atriz relatou que enfrentou maiores dificuldades emocionais para realizar cenas de nudez e lidar com a exposição física em comparação ao primeiro filme.",
+    "Durante as filmagens realizadas no ano passado, Deborah levou sua filha Maria Flor, de 10 anos, para acompanhar algumas gravações apropriadas para sua idade com o apoio de um coordenador de intimidade."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cmqlq9k4dv06o?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/0197726d0e72.webp"
   },
   {
    "titulo": "Mesmo com El Niño, é esperada safra recorde de soja em 2026/27, diz StoneX",
    "topicos": [
-    "A consultoria StoneX aponta que a safra brasileira de soja em 2026/27 tem projeção de atingir um recorde de 184,9 milhões de toneladas, registrando um crescimento de 1,3% mesmo com a atuação do El Niño.",
-    "O plantio da soja brasileira já cobre 84,3% da área total, enquanto o USDA e a Conab estimam a produção entre 181,6 milhões e 186 milhões de toneladas.",
-    "A colheita começa a partir de janeiro, mantendo os prêmios da nova safra pressionados no primeiro trimestre, com as vendas atreladas ao câmbio e à bolsa de Chicago.",
-    "O clima de novembro foi favorável, mas o impacto do El Niño tende a se intensificar com o pico entre dezembro e fevereiro, fase de floração e enchimento de grãos.",
-    "No Rio Grande do Sul, um temporal em 20/11 atingiu 29 mil hectares, o equivalente a 0,4% da área do estado, embora o plantio em andamento permita recuperação.",
-    "Na China, o setor de suinocultura acumula margens negativas desde agosto de 2025 com piora em novembro, e o esmagamento de soja caiu para 2,14 milhões de toneladas em novembro."
+    "A consultoria StoneX aponta a expectativa de uma safra recorde de soja para 2026/27, mesmo com a presença do fenômeno climático El Niño.",
+    "Projeções do USDA e da Conab situam a produção entre 181,6 milhões de toneladas e 186 Mt, enquanto a StoneX prevê alta de 1,3% para 184,9 milhões de t.",
+    "O plantio da soja já cobre 84,3% da área total e o clima em novembro foi favorável, com necessidade de replantio limitada e antecipação do semear.",
+    "O Sul registra chuvas acima da média com temporais que afetaram 29 mil hectares no RS até 20/11 (0,4% da área), enquanto o Norte, Nordeste e Centro-Oeste enfrentam calor, chuvas abaixo da média e distribuição irregular.",
+    "A StoneX alerta que o impacto do El Niño pode se intensificar entre dezembro e fevereiro, fase de floração e enchimento de grãos, lembrando perdas de produtividade de 8,1% em 2015/16 e 5,9% em 2023/24.",
+    "Na China, margens negativas na suinocultura desde agosto de 2025 e estoques altos de 7,98 milhões de toneladas pesam na demanda, com esmagamento de 93,2 milhões de t até 15/11/2026."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/mercados/mesmo-com-el-nino-e-esperada-safra-recorde-de-soja-em-2026-27-diz-stonex/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/313a6171c6ce.webp"
   },
   {
    "titulo": "O 'cogumelo mágico sombrio e psicodélico' descoberto por estudante nos EUA",
    "topicos": [
-    "O estudante Andrew Kunik descobriu um pequeno cogumelo marrom em pântanos de uma reserva natural da Universidade da Flórida, nos Estados Unidos.",
-    "A descoberta foi apelidada de cogumelo mágico sombrio e divulgada em novembro deste ano na revista Current Biology.",
-    "O fungo é o primeiro conhecido por produzir simultaneamente psilocibina (composto psicodélico) e amatoxinas (venenos potencialmente mortais).",
-    "A análise genética revelou que os ancestrais do cogumelo receberam genes da psilocibina por transferência genética horizontal de outro organismo.",
-    "A presença de psilocibina não torna o cogumelo seguro para consumo, pois a espécie também contém toxinas letais do grupo Galerina.",
-    "Cerca de 200 espécies conhecidas produzem psilocibina, enquanto a ciência já descreveu cerca de 150 mil espécies de fungos entre 3 a 5 milhões estimados."
+    "O estudante Andrew Kunik descobriu um pequeno cogumelo marrom em uma reserva natural da Universidade da Flórida, nos Estados Unidos, durante viagens de graduação.",
+    "A descoberta foi apelidada de cogumelo mágico sombrio e publicada na revista Current Biology em novembro deste ano por pesquisadores.",
+    "A análise química confirmou que a espécie produz simultaneamente psilocibina, composto psicodélico, e amatoxinas, venenos potencialmente mortais.",
+    "A espécie pertence ao grupo Galerina e é a única conhecida no cruzamento entre fungos produtores de toxinas letais e substâncias psicodélicas.",
+    "A análise genética revelou que os ancestrais do cogumelo receberam genes para fabricar psilocibina por transferência genética horizontal de outro organismo.",
+    "Os cientistas estimam que existam de 3 a 5 milhões de espécies de fungos no mundo, mas apenas cerca de 150 mil foram descritas até o momento."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cwg5r1e7yvn0o?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/792166abf6af.webp"
   },
   {
    "titulo": "Atividade contraída por juro alto explica pior saldo do Caged em outubro desde 2020",
    "topicos": [
-    "O saldo líquido de empregos formais com carteira assinada em outubro registrou 3.271 vagas, o pior resultado para o mês desde 2020, segundo o Ministério do Trabalho e Emprego.",
-    "O Caged contabilizou 2.107.702 admissões e 2.104.431 desligamentos em outubro, ficando muito abaixo da expectativa de criação de 77,5 mil vagas e dos 92.054 postos de outubro de 2025.",
-    "Economistas apontam que a fraqueza econômica decorre de uma taxa de juros restritiva e em patamar elevado, provocando uma desaceleração e o menor saldo acumulado de vagas entre janeiro e outubro desde 2021.",
-    "Três dos cinco setores fecharam mais postos do que abriram em outubro: Construção (-15.486), Indústria (-11.764) e Agropecuária (-10.359), totalizando quase 38 mil vagas fechadas.",
-    "O setor de serviços gerou 21,9 mil vagas em outubro, mas ficou 14,6 mil abaixo do resultado de setembro, com perdas puxadas por informação e comunicação e atividades administrativas.",
-    "Para 2026, a projeção de criação de empregos formais foi revisada ou estimada em 780 mil vagas, enquanto para 2027 as estimativas variam entre 350 mil e 490 mil postos."
+    "Em 30 de outubro de 2024, o Caged registrou saldo líquido de apenas 3.271 vagas em outubro, o pior resultado desde 2020, muito abaixo da expectativa de 77,5 mil vagas; em outubro de 2025 foram criadas 92.054 vagas.",
+    "O levantamento mostrou 2.107.702 admissões e 2.104.431 desligamentos, resultando em saldo acumulado de janeiro a outubro de 2024 o menor desde 2021, segundo o economista Antonio Ricciardi, do Banco Daycoval.",
+    "André Valério, do Inter, apontou recuo de 6,5% nas admissões em relação a setembro – segundo mês consecutivo de queda – enquanto as demissões caíram apenas 1,24%; comparado a outubro de 2025, as admissões recuaram 8,3%.",
+    "Os setores de Construção (-15.486), Indústria (-11.764) e Agropecuária (-10.359) tiveram mais desligamentos que contratações, somando quase 38 mil postos perdidos, segundo Gabriel Foglieni, da Eleva Invest.",
+    "No setor de Serviços, apesar de ainda gerar 21,9 mil vagas, o resultado ficou 14,6 mil abaixo de setembro (36,5 mil); informação e comunicação passou de +1,9 mil para -9,1 mil e atividades administrativas de +6,3 mil para -2 mil, totalizando perda de 19,3 mil vagas.",
+    "O salário médio real de admissão recuou 0,2% em outubro frente a setembro, mas registrou alta de 0,5% em relação a outubro de 2025, indicando desaceleração no crescimento salarial.",
+    "Para 2026, a XP projeta criação de 780 mil empregos formais, caindo para 350 mil em 2027; a 4Intelligence revisou suas estimativas para 780 mil em 2026 e 490 mil em 2027, e analistas sugerem que a fraqueza do Caged pode abrir espaço para cortes de juros em 2027."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/economia/caged-outubro-cria-3271-vagas-pior-resultado-desde-2020/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2026/11/4945738f5165.webp"
   },
   {
    "titulo": "O nobre e a plebeia: por que casamento de 'príncipe' brasileiro sacudiu as tradições da antiga família imperial",
    "topicos": [
-    "No último sábado (28/11), o engenheiro de produção Rafael de Orleans e Bragança, tetraneto de Pedro 2º, casou-se com a organizadora de eventos Margherita delle Piane em Florença, na Itália.",
-    "O atual chefe da Casa Imperial do Brasil, Bertrand de Orleans e Bragança, publicou um documento no mesmo dia declarando que Rafael perdeu seus direitos sucessórios por se casar com uma plebeia.",
-    "Segundo a tradição do ramo de Vassouras, a união é considerada não dinástica por não integrar uma casa soberana, repetindo um precedente histórico de 1908.",
+    "No último sábado (28/11), o engenheiro de produção Rafael de Orleans e Bragança casou-se com a historiadora da arte Margherita delle Piane na cidade de Florença, na Itália.",
+    "O noivo é tetraneto de Pedro 2º e a noiva é uma aristocrata italiana sem sangue azul, o que motivou uma controvérsia na Casa Imperial do Brasil.",
+    "No mesmo dia do casamento, o chefe da Casa Imperial, Bertrand de Orleans e Bragança, publicou um documento declarando a perda dos direitos sucessórios de Rafael.",
+    "A justificativa é que a noiva não integra uma Casa soberana ou ex-soberana, tornando a união incompatível com as regras dinásticas para a ordem de sucessão.",
     "O site oficial da Casa Imperial substituiu Rafael pelo nome de sua irmã, a cantora Maria Gabriela de Orleans e Bragança, três anos mais nova.",
-    "Especialistas apontam que a medida é contestada internamente, pois Maria Gabriela, familiares e simpatizantes apoiam o casamento e rejeitam a destituição de Rafael.",
-    "A monarquia brasileira possui apenas caráter simbólico desde a Proclamação da República em 1889, e os membros da família imperial não recebem recursos do Estado brasileiro."
+    "Especialistas apontam que a decisão de Bertrand é vista como solitária e letra morta, já que a irmã e outros familiares apoiam o casamento e rejeitam a destituição."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cqly4z27d4e0o?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/bc35f9b22a2a.webp"
   },
   {
    "titulo": "Estônia fecha fronteira com a Rússia após acusação de sabotagem e aumento de tensões",
    "topicos": [
-    "A Estônia determinou o fechamento total de seus postos de fronteira com a Rússia a partir de 1º de dezembro, com duração inicial de pelo menos seis meses, após uma tentativa frustrada de incêndio em uma fábrica de drones perto de Talin no início de novembro.",
-    "As passagens de veículos e pedestres foram encerradas na segunda-feira às 19h (14h no horário de Brasília), e a única ligação mantida aberta será uma conexão ferroviária exclusiva para cargas a partir de terça-feira (1º).",
-    "O governo estoniano justificou a medida como uma ação de segurança nacional devido ao aumento das acusações de sabotagem e da chamada guerra híbrida atribuída a Moscou contra aliados europeus da Ucrânia.",
-    "O Kremlin criticou a decisão, classificando-a como parte de uma política hostil que prejudicará a população de ambas as nações e criará uma nova cortina de ferro, além de acusar a Estônia de permitir o uso de seu espaço aéreo por drones ucranianos."
+    "O governo da Estônia decidiu fechar os postos de fronteira terrestres com a Rússia após uma tentativa frustrada de incêndio contra uma fábrica de drones perto da capital, Talin, ocorrida no início de novembro.",
+    "O fechamento total para veículos e pedestres começou nesta segunda-feira às 19h no horário local, correspondente às 14h no horário de Brasília, com vigência estipulada em pelo menos seis meses a partir de 1º de dezembro.",
+    "Como exceção à medida, a única ligação que continuará aberta entre as nações será uma conexão ferroviária destinada com exclusividade ao transporte de cargas, com início nesta terça-feira (1º).",
+    "O primeiro-ministro estoniano, Kristen Michal, justificou a ação como uma exigência de segurança nacional diante da intensificação dos ataques russos na Estônia e na Europa.",
+    "O Kremlin classificou a atitude como uma política hostil que prejudicará a população de ambos os lados, além de advertir sobre os riscos de uma guerra aberta e o surgimento de uma nova cortina de ferro."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/estonia-fecha-fronteira-com-a-russia-apos-acusacao-de-sabotagem-e-aumento-de-tensoes.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/7525a5eb4338.webp"
   },
   {
    "titulo": "Israel: Eisenkot diz que negociações para formar governo com Netanyahu estão rompidas",
    "topicos": [
-    "Gadi Eisenkot, político de oposição encarregado de montar o próximo Executivo israelense, anunciou nesta segunda-feira (30) o rompimento das tratativas para um governo de unidade com o partido Likud, do primeiro-ministro Benjamin Netanyahu.",
-    "O partido Yashar, liderado por Eisenkot, dispõe de prazo até 6 de dezembro (próximo domingo) para constituir um governo alternativo, sendo possível a prorrogação desse período por mais 14 dias conforme as regras vigentes.",
-    "As divergências entre os grupos incluem a gestão sobre o Irã, a criação de uma comissão investigativa sobre o ataque de 7 de outubro de 2023 e o avanço de uma reforma judicial essencial para o país.",
-    "Eisenkot conduz negociações com o partido ultraortodoxo Judaísmo Unido da Torá para tratar da isenção do serviço militar obrigatório voltada a estudantes religiosos.",
-    "Caso obtenha êxito em pactos com o partido Judaísmo Unido da Torá e com o partido árabe-israelense Raam (cujo líder classificou o Hamas como terrorista), o bloco somará 63 das 120 cadeiras parlamentares."
+    "Gadi Eisenkot, político da oposição israelense, anunciou nesta segunda-feira (30) que as conversas para estabelecer um governo de unidade com o partido Likud, do primeiro-ministro Benjamin Netanyahu, foram encerradas após um encontro pessoal realizado no domingo.",
+    "O partido de centro Yashar, liderado por Eisenkot, possui prazo até o próximo domingo, 6 de dezembro, para estruturar uma nova gestão que substitua a de Netanyahu, período que ainda pode ser prorrogado por mais 14 dias.",
+    "A oposição enfrenta divergências internas sobre alianças com legendas ultraortodoxas ou árabes, enquanto Eisenkot negocia atualmente com o partido Judaísmo Unido da Torá a isenção militar para estudantes religiosos.",
+    "Se conseguir alianças sem perder aliados, o bloco de Eisenkot pode alcançar uma maioria de 63 assentos no Parlamento, que possui um total de 120 cadeiras.",
+    "Entre os principais impasses com o Likud estão a divergência sobre uma eventual operação militar contra o Irã, a criação de uma comissão de inquérito sobre o ataque de 7 de outubro de 2023 e a reforma judicial."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/eisenkot-diz-que-negociacoes-para-formar-governo-em-israel-com-netanyahu-estao-rompidas.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/b2e7e2012b99.webp"
   },
   {
    "titulo": "Diretor da Embraer vê China como mercado promissor e fala em crescimento de 9 vezes no país",
    "topicos": [
-    "Fernando Grau, diretor da Embraer, afirmou nesta segunda-feira (30), em São Paulo, que a China possui potencial para multiplicar por nove a frota de aeronaves da empresa.",
-    "A declaração foi feita durante a Conferência Anual do Conselho Empresarial Brasil-China (CEBC), comparando o mercado chinês ao desempenho da fabricante nos Estados Unidos.",
-    "Atualmente, a Embraer possui 80 aviões em operação na China, gerando cerca de 10 mil decolagens mensais, enquanto nos EUA a frota soma 800 aeronaves.",
-    "No mercado doméstico americano, a frota da fabricante realizou 108 mil decolagens apenas no mês de outubro.",
-    "Para alcançar o patamar norte-americano, o mercado chinês precisaria de um acréscimo de 720 aviões em sua frota atual.",
-    "A fabricante brasileira atua no mercado chinês desde o ano de 2000, contando com equipe técnica local e estrutura de atendimento dedicada.",
-    "O diretor também destacou que a quebra de suprimentos na pandemia evidenciou a necessidade de desenvolver mais fornecedores de sistemas e componentes."
+    "O diretor de Pesquisa de Mercado e Produto da Embraer, Fernando Grau, afirmou nesta segunda-feira (30), em São Paulo, que a China possui potencial para um crescimento de nove vezes na frota de aeronaves da empresa.",
+    "A declaração foi feita na Conferência Anual do Conselho Empresarial Brasil-China (CEBC) e se baseia na comparação com o mercado dos Estados Unidos, que possui demanda doméstica semelhante à chinesa.",
+    "Atualmente, a Embraer possui 80 aviões em operação na China, gerando cerca de 10 mil decolagens mensais, enquanto o mercado americano conta com 800 aeronaves e 108 mil decolagens apenas em outubro.",
+    "Para alcançar o patamar norte-americano, a fabricante precisaria de um acréscimo de 720 aviões no território chinês, multiplicando por nove a quantidade atual.",
+    "A Embraer mantém operações na China desde o ano 2000, contando com uma equipe técnica local e estrutura própria de atendimento.",
+    "Durante o evento, Grau também comentou os impactos da pandemia de covid-19 nas cadeias de suprimentos, destacando a importância de diversificar e desenvolver novos fornecedores para sistemas e componentes."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/economia/diretor-da-embraer-ve-china-como-mercado-promissor-e-fala-em-crescimento-de-9-vezes-no-pais/",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/c4c1ff71a734.webp"
   },
   {
    "titulo": "Demanda global por voos cai 0,3% em outubro e completa três meses de queda",
    "topicos": [
-    "A demanda global por voos de passageiros caiu 0,3% em outubro na comparação com o mesmo período do ano anterior, marcando o terceiro mês consecutivo de retração segundo dados divulgados em segunda-feira, 30, pela Iata.",
-    "A oferta global de assentos subiu 0,5%, resultando em uma taxa média de ocupação de 83,9%, o que representa um recuo de 0,7 ponto porcentual em relação ao ano anterior.",
-    "No mercado doméstico brasileiro, a demanda cresceu 0,9% em outubro, enquanto a oferta subiu 3,3% e a taxa de ocupação diminuiu 1,9 ponto porcentual, atingindo 82,8%.",
-    "A América Latina e o Caribe registraram o maior avanço regional, com alta de 5,4% no total, enquanto o mercado internacional das companhias latino-americanas subiu 11,1% com oferta 10,6% maior.",
-    "O Oriente Médio apresentou a pior queda regional, com recuo total de 9,1%, e o mercado doméstico dos Estados Unidos registrou baixa de 1,9%, caindo pelo sexto mês consecutivo.",
-    "A economista-chefe da Iata, Marie Owens Thomsen, apontou que conflitos no Oriente Médio, preços elevados do petróleo e a fragilidade na confiança dos consumidores mantêm o cenário de incerteza para o setor."
+    "A demanda global por voos de passageiros sofreu retração de 0,3% em outubro em comparação com o mesmo período de 2025, de acordo com dados divulgados em segunda-feira, 30, pela Associação Internacional de Transporte Aéreo (Iata).",
+    "O indicador completou o terceiro mês consecutivo de queda, sendo medido em passageiros-quilômetro pagos (RPK), enquanto a oferta de assentos-quilômetro oferecidos (ASK) registrou alta de 0,5%.",
+    "A taxa global de ocupação das aeronaves atingiu 83,9% em outubro, o que representa um resultado 0,7 ponto porcentual abaixo do verificado no mesmo mês do ano anterior.",
+    "No mercado doméstico do Brasil, a demanda apresentou crescimento de 0,9% em outubro, acompanhada por uma expansão de 3,3% na oferta e queda de 1,9 ponto porcentual na ocupação, que foi a 82,8%.",
+    "A América Latina e o Caribe registraram o maior avanço regional com alta de 5,4% no total de voos, enquanto o Oriente Médio obteve a pior retração global, com queda de 9,1% no total.",
+    "A economista-chefe da Iata, Marie Owens Thomsen, apontou que os conflitos no Oriente Médio contêm o crescimento internacional, havendo ainda previsão de queda na oferta de assentos programada para novembro e recuperação leve em dezembro."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/economia/demanda-global-por-voos-cai-03-em-outubro-e-completa-tres-meses-de-queda/",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/de7f34edc31f.webp"
   },
   {
    "titulo": "Söderhem alcança R$ 2 milhões em contratos e mira dez empreendimentos no mercado da longevidade",
    "topicos": [
-    "A Söderhem, empresa sueco-brasileira com sede em Florianópolis (SC) focada em soluções residenciais para maiores de 55 anos, alcançou cerca de R$ 2 milhões em contratos firmados.",
-    "Com menos de dois anos de atividade, a companhia possui um valuation indicativo de R$ 35 milhões e planeja atingir dez empreendimentos em seu portfólio nos próximos cinco anos.",
-    "O modelo de negócios adotado combina desenvolvimento imobiliário, gestão patrimonial e operação de comunidades residenciais independentes.",
-    "A empresa utiliza uma metodologia trazida da Suécia baseada em autonomia, bem-estar e envelhecimento ativo, além de operar com um formato asset-light para reduzir riscos imobiliários.",
-    "A Söderhem iniciou uma parceria com a Prefeitura de Florianópolis e órgãos municipais para estudar a viabilidade de projetos voltados à locação social e habitação acessível para pessoas com 60 anos ou mais.",
-    "A iniciativa voltada para a população de baixa renda está em fase inicial de estruturação, contemplando análises de terrenos públicos, opções de financiamento e modelos operacionais."
+    "A Söderhem, empresa sueco-brasileira com sede em Florianópolis (SC) focada em soluções residenciais para maiores de 55 anos, acumula R$ 2 milhões em contratos firmados após menos de dois anos de operação e apresenta valuation de R$ 35 milhões.",
+    "A companhia projeta expandir seu portfólio para dez empreendimentos nos próximos cinco anos, fortalecendo sua presença no mercado nacional de moradia voltada à longevidade.",
+    "O modelo de negócios adotado combina desenvolvimento imobiliário, gestão patrimonial e operação de comunidades com foco em autonomia, convivência, saúde preventiva e tecnologia, além de utilizar o formato asset-light para reduzir riscos imobiliários.",
+    "A empresa baseia seus projetos em uma metodologia própria originada na Suécia, que prioriza o bem-estar e o envelhecimento ativo dos moradores.",
+    "Para o futuro, a Söderhem planeja desenvolver novas linhas de habitação acessível e locação social voltadas a pessoas com 60 anos ou mais de baixa renda.",
+    "Em Florianópolis, a companhia iniciou uma parceria com a Prefeitura e órgãos municipais para analisar a viabilidade de projetos públicos que integram moradia, serviços e saúde para diferentes perfis socioeconômicos."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/economia/soderhem-alcanca-r-2-milhoes-em-contratos-e-mira-dez-empreendimentos-no-mercado-da-longevidade/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/55fcd033c566.webp"
   },
   {
    "titulo": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
    "topicos": [
-    "Lula indicou Luiz Carlos Trabuco, ex‑CEO do Bradesco, para ser ministro da Fazenda no seu quarto mandato, gerando comparações com Joaquim Levy, que assumiu a pasta em 2015 no segundo governo de Dilma Rousseff.",
-    "Em 2015, Levy foi o primeiro nome de Dilma; Trabuco, então CEO do Bradesco, recusou a proposta, permitindo que Levy, então diretor‑superintendente da Bradesco Asset Management, fosse nomeado.",
-    "Levy já havia sido secretário do Tesouro Nacional entre 2003 e 2006, período em que o governo, com Henrique Meirelles no Banco Central e Antonio Palocci na Fazenda, buscou superávit primário de 4,25 % no primeiro ano e 4,5 % nos seguintes.",
-    "Sua passagem pela Fazenda de Dilma durou 11 meses; ele pediu demissão em dezembro de 2015 após enfrentar derrotas no Congresso e no governo ao propor um ajuste fiscal mais ambicioso.",
-    "Nas redes, surgiram temores de um “efeito Levy” para Trabuco; o deputado PT Lindbergh Farias alertou que não quer repetir a história, enquanto o mercado financeiro questiona o apoio presidencial ao novo ministro.",
-    "Em live no sábado, 28/11, Lula, ao lado do deputado André Janones (Rede‑MG), afirmou confiar em Trabuco, chamando‑o de “amigo” e “companheiro”, e disse que não teria nomeado Levy.",
-    "Economistas citados (Luciano Sobral, Sergio Vale, Silvia Matos) apontam que, ao contrário de Dilma e Levy, Lula e Trabuco têm relação de longa data, o que pode reduzir a resistência interna que Levy enfrentou, embora ainda se espere oposição dentro do governo."
+    "Lula nomeou Luiz Carlos Trabuco, ex‑CEO do Bradesco, para ser ministro da Fazenda no seu quarto governo, gerando comparações com Joaquim Levy, que ocupou o cargo em 2015 no segundo governo de Dilma Rousseff.",
+    "Em 2015, Trabuco havia sido convidado pela então presidente para assumir a pasta, recusou e abriu caminho para Levy, então diretor‑superintendente da Bradesco Asset Management.",
+    "Levy já havia sido secretário do Tesouro Nacional entre 2003 e 2006, período em que o governo, com Henrique Meirelles no BC e Antonio Palocci na Fazenda, buscou superávit primário de 4,25 % no primeiro ano e 4,5 % nos seguintes.",
+    "No governo Dilma, Levy permaneceu 11 meses e pediu demissão em dezembro de 2015 após enfrentar derrotas no Congresso e no governo ao tentar um ajuste fiscal mais ambicioso.",
+    "A nomeação de Trabuco gerou reações: economistas temem um “efeito Levy”, enquanto o deputado Lindbergh Farias (PT) alertou que “não repita a história”; Lula, em live no sábado (28/11), elogiou Trabuco como “amigo” e “companheiro”.",
+    "Analistas apontam diferenças: Levy não tinha relação prévia com Dilma e era liberal (doutor na Escola de Chicago), enquanto Trabuco tem longa amizade com Lula, o que pode reduzir a “artilharia amiga” e facilitar sua agenda."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/2356fce3a47f.webp"
   },
   {
    "titulo": "Esquerda x direita na Europa: veja MAPA político do continente após derrota de Sánchez na Espanha",
    "topicos": [
-    "O governo do socialista Pedro Sánchez na Espanha foi derrotado nas urnas após oito anos no poder, em meio a uma crise interna e ao avanço da direita na Europa.",
-    "O Partido Popular (PP), liderado por Alberto Núñez Feijóo, venceu as eleições parlamentares realizadas no domingo e conquistou 132 deputados na Espanha.",
-    "O Partido Socialista (PSOE), de Sánchez, obteve 116 deputados, enquanto o partido de extrema direita Vox conseguiu 52 cadeiras após conquistar 19 assentos a mais.",
-    "O PP poderá formar um governo de coalizão com o Vox, somando 184 cadeiras, valor superior aos 176 assentos necessários para alcançar a maioria no Parlamento.",
-    "Um levantamento do Centro de Assuntos Internacionais de Barcelona (CIDOB) mapeou a orientação política dos governos nos 27 países da União Europeia e no Reino Unido."
+    "O governo do socialista Pedro Sánchez na Espanha foi derrotado nas urnas após oito anos no poder, em meio a uma crise interna e ao avanço da direita europeia.",
+    "O Partido Popular (PP), liderado por Alberto Núñez Feijóo, venceu as eleições parlamentares realizadas no domingo e poderá formar um governo de coalizão.",
+    "O PP conquistou 132 deputados, enquanto o Partido Socialista (PSOE) obteve 116 assentos e o partido de extrema direita Vox garantiu 52 cadeiras.",
+    "Uma eventual aliança entre o PP e o Vox alcançaria 184 cadeiras, superando as 176 necessárias para formar maioria absoluta no Parlamento espanhol.",
+    "O Vox expandiu sua bancada ao conquistar mais 19 cadeiras no Parlamento, fortalecendo sua influência para negociar a participação da direita radical no governo."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/esquerda-x-direita-europa-derrota-sanchez-espanha.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2026/11/67e2405e8393.webp"
   },
   {
    "titulo": "Quando decidimos que alguém “já deu o que tinha que dar”?",
    "topicos": [
-    "A cultura corporativa e social atual frequentemente impõe um limite de idade para a relevância, a criatividade e a ambição, ignorando a realidade da longevidade ativa.",
-    "Exemplos como Ney Matogrosso, aos 85 anos com turnê para 2027, Paul McCartney, aos 84 anos lotando estádios, e Ary Fontoura, aos 93 anos na TV e redes sociais, demonstram produtividade em idade avançada.",
-    "O mercado muitas vezes descarta profissionais aos 50 ou 60 anos devido a preconceitos, enquanto gerações experientes continuam a ditar o ritmo cultural e engajar o público.",
-    "Há uma reflexão sobre a necessidade de líderes e marcas criarem ambientes que permitam às pessoas viver e produzir ativamente por 90 ou 100 anos.",
-    "O setor comercial está desenvolvendo uma arena para influenciadores de varejo de 60 e 70 anos ou mais, além de criar produtos e serviços específicos que apresentam excelente desempenho."
+    "O consultor Luiz Paulo Foggetti criticou a cultura corporativa e social focada na juventude que impõe prazos de validade para a relevância humana.",
+    "Artistas veteranos demonstram longevidade ativa na ativa, como Ney Matogrosso (aos 85 anos com turnê em 2027), Paul McCartney (aos 84 anos) e Ary Fontoura (aos 93 anos).",
+    "O texto aponta que o mercado descarta talentos aos 50 ou 60 anos por viés, enquanto profissionais mais velhos continuam engajando audiências de todas as idades.",
+    "Há uma nova arena de influenciadores de varejo voltada para a faixa etária de 60 e 70 anos ou mais ganhando espaço e bons resultados.",
+    "Produtos e serviços específicos para a geração sênior estão sendo desenhados e apresentam excelente desempenho comercial atualmente."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/30/11/2026/artigos/quando-decidimos-que-alguem-ja-deu-o-que-tinha-que-dar/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2026/11/d9cc16d4c88d.webp"
   }
  ]
 }
