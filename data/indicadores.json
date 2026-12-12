@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T08:04:57-03:00",
+ "atualizado": "2026-12-12T12:04:16-03:00",
  "secoes": [
   {
    "nome": "Brasil",
@@ -47,7 +47,7 @@
        "ref": "2026-12-12",
        "ref_tipo": "consulta",
        "fontes_falharam": [
-        "sgs: HTTPError 503 Server Error: Service Unavailable for url: https://api.b"
+        "sgs: ReadTimeout HTTPSConnectionPool(host='api.bcb.gov.br', port=443): Read t"
        ]
       },
       {
@@ -1623,15 +1623,15 @@
        "casas": 0,
        "variacao": "pct",
        "unidade": "dia",
-       "valor": 47642.28,
-       "var": -0.0,
+       "valor": 48066.81,
+       "var": 0.0,
        "var_base": "2026-12-11",
-       "var12": -47.2392,
+       "var12": -46.7691,
        "base12": "2025-12-12",
        "seq": {
-        "dir": "queda",
-        "n": 1,
-        "desde": "2026-12-11"
+        "dir": "alta",
+        "n": 3,
+        "desde": "2026-12-09"
        },
        "hist": [
         90298.710938,
@@ -1693,12 +1693,12 @@
         59747.765625,
         59621.582031,
         47403.433594,
-        47642.28
+        48066.81
        ],
        "hist_ini": "2025-12-12",
        "hist_fim": "2026-12-12",
        "fonte": "yahoo",
-       "ref": "2026-12-12T08:04"
+       "ref": "2026-12-12T12:04"
       }
      ]
     }
