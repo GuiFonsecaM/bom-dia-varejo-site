@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T08:03:43-03:00",
+ "atualizado": "2026-12-13T12:04:44-03:00",
  "secoes": [
   {
    "nome": "Brasil",
@@ -47,7 +47,7 @@
        "ref": "2026-12-13",
        "ref_tipo": "consulta",
        "fontes_falharam": [
-        "sgs: HTTPError 503 Server Error: Service Unavailable for url: https://api.b"
+        "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b"
        ]
       },
       {
@@ -90,7 +90,7 @@
        "ref": "2026-12-13",
        "ref_tipo": "consulta",
        "fontes_falharam": [
-        "sgs: HTTPError 503 Server Error: Service Unavailable for url: https://api.b"
+        "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b"
        ]
       },
       {
@@ -1623,15 +1623,15 @@
        "casas": 0,
        "variacao": "pct",
        "unidade": "dia",
-       "valor": 47738.35,
-       "var": -0.0,
+       "valor": 47942.88,
+       "var": 0.0,
        "var_base": "2026-12-12",
-       "var12": -45.8597,
+       "var12": -45.6277,
        "base12": "2025-12-13",
        "seq": {
-        "dir": "queda",
-        "n": 1,
-        "desde": "2026-12-12"
+        "dir": "alta",
+        "n": 4,
+        "desde": "2026-12-09"
        },
        "hist": [
         88175.179688,
@@ -1693,12 +1693,12 @@
         60378.199219,
         58867.992188,
         47297.519531,
-        47738.35
+        47942.88
        ],
        "hist_ini": "2025-12-13",
        "hist_fim": "2026-12-13",
        "fonte": "yahoo",
-       "ref": "2026-12-13T08:03"
+       "ref": "2026-12-13T12:04"
       }
      ]
     }
