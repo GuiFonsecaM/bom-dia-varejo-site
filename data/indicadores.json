@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T12:09:23-03:00",
+ "atualizado": "2026-12-21T18:09:28-03:00",
  "secoes": [
   {
    "nome": "Brasil",
@@ -96,40 +96,26 @@
       {
        "id": "ipca12",
        "nome": "IPCA 12 meses",
-       "tipo": "mensal",
+       "tipo": "consulta",
        "formato": "pct",
        "casas": 2,
        "variacao": "pp",
        "info": "acumulado",
        "valor": 4.82,
-       "var": 0.19,
-       "var_base": "2026-10-01",
-       "var12": 0.36,
-       "base12": "2025-11-01",
-       "seq": {
-        "dir": "alta",
-        "n": 3,
-        "desde": "2026-08-01"
-       },
        "hist": [
-        4.46,
-        4.26,
-        4.44,
-        3.81,
-        4.14,
-        4.39,
-        4.72,
-        4.64,
-        4.44,
-        4.22,
-        4.58,
-        4.63,
         4.82
        ],
-       "hist_ini": "2025-11-01",
-       "hist_fim": "2026-11-01",
-       "fonte": "ibge",
-       "ref": "2026-11"
+       "hist_ini": "2026-12-20",
+       "hist_fim": "2026-12-20",
+       "fonte": "brasilapi",
+       "ref": "2026-12-21",
+       "ref_tipo": "consulta",
+       "fontes_falharam": [
+        "ibge: HTTPError 403 Client Error: Forbidden for url: https://servicodados.ib",
+        "ibge: HTTPError 403 Client Error: Forbidden for url: https://servicodados.ib",
+        "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b",
+        "ipea_indice: ConnectTimeout HTTPConnectionPool(host='www.ipeadata.gov.br', port=80): Max"
+       ]
       },
       {
        "id": "ipca",
@@ -167,7 +153,9 @@
        "hist_ini": "2025-11-01",
        "hist_fim": "2026-11-01",
        "fonte": "ibge",
-       "ref": "2026-11"
+       "ref": "2026-11",
+       "desatualizado": true,
+       "erro": "ibge: HTTPError 403 Client Error: Forbidden for url: https://servicodados.ib | ibge: HTTPError 403 Client Error: Forbidden for url: https://servicodados.ib | sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b | ipea_indice: ConnectTimeout HTTPConnectionPool(host='www.ipeadat"
       },
       {
        "id": "igpm",
@@ -208,7 +196,9 @@
        "ref": "2026-11",
        "fontes_falharam": [
         "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b"
-       ]
+       ],
+       "desatualizado": true,
+       "erro": "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b | ipea: ConnectTimeout HTTPConnectionPool(host='www.ipeadata.gov.br', port=80): Max"
       },
       {
        "id": "desemprego",
@@ -246,7 +236,9 @@
        "hist_ini": "2025-10-01",
        "hist_fim": "2026-10-01",
        "fonte": "ibge",
-       "ref": "2026-10"
+       "ref": "2026-10",
+       "desatualizado": true,
+       "erro": "ibge: HTTPError 403 Client Error: Forbidden for url: https://servicodados.ib | sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b | ipea: ConnectTimeout HTTPConnectionPool(host='www.ipeadata.gov.br', port=80): Max"
       }
      ]
     },
@@ -261,15 +253,15 @@
        "casas": 4,
        "variacao": "pct",
        "unidade": "dia",
-       "valor": 5.6772,
-       "var": 0.2366,
+       "valor": 5.6511,
+       "var": -0.2242,
        "var_base": "2026-12-17",
-       "var12": 2.4802,
+       "var12": 2.0091,
        "base12": "2025-12-21",
        "seq": {
-        "dir": "alta",
-        "n": 1,
-        "desde": "2026-12-17"
+        "dir": "queda",
+        "n": 3,
+        "desde": "2026-12-15"
        },
        "hist": [
         5.5398,
@@ -331,12 +323,12 @@
         5.5907,
         5.6884,
         5.7694,
-        5.6772
+        5.6511
        ],
        "hist_ini": "2025-12-21",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T12:09"
+       "ref": "2026-12-21T18:09"
       },
       {
        "id": "euro",
@@ -346,15 +338,15 @@
        "casas": 4,
        "variacao": "pct",
        "unidade": "dia",
-       "valor": 6.0818,
-       "var": 0.1673,
+       "valor": 6.0397,
+       "var": -0.5261,
        "var_base": "2026-12-17",
-       "var12": -5.6061,
+       "var12": -6.2595,
        "base12": "2025-12-21",
        "seq": {
-        "dir": "alta",
-        "n": 1,
-        "desde": "2026-12-17"
+        "dir": "queda",
+        "n": 3,
+        "desde": "2026-12-15"
        },
        "hist": [
         6.443,
@@ -416,12 +408,12 @@
         6.064281,
         6.18047,
         6.19195,
-        6.0818
+        6.0397
        ],
        "hist_ini": "2025-12-21",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T12:08"
+       "ref": "2026-12-21T18:08"
       },
       {
        "id": "ibov",
@@ -430,8 +422,8 @@
        "formato": "pts",
        "casas": 0,
        "variacao": "pct",
-       "valor": 166143.66,
-       "var": 0.6559,
+       "valor": 167431.39,
+       "var": 1.4361,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "alta",
@@ -498,12 +490,12 @@
         172625.0,
         168112.0,
         162466.0,
-        166143.66
+        167431.39
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:54"
+       "ref": "2026-12-21T17:54"
       }
      ]
     }
@@ -523,8 +515,8 @@
        "casas": 0,
        "variacao": "pct",
        "info": "EUA",
-       "valor": 7323.47,
-       "var": 0.3032,
+       "valor": 7349.16,
+       "var": 0.6551,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "alta",
@@ -591,12 +583,12 @@
         7401.259766,
         7258.069824,
         6893.459961,
-        7323.47
+        7349.16
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T12:09"
+       "ref": "2026-12-21T18:09"
       },
       {
        "id": "nasdaq",
@@ -606,8 +598,8 @@
        "casas": 0,
        "variacao": "pct",
        "info": "EUA",
-       "valor": 24906.844,
-       "var": 0.075,
+       "valor": 25017.283,
+       "var": 0.5187,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "alta",
@@ -674,12 +666,12 @@
         24689.009766,
         24063.380859,
         23106.429688,
-        24906.844
+        25017.283
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T12:09"
+       "ref": "2026-12-21T18:09"
       },
       {
        "id": "dow",
@@ -689,8 +681,8 @@
        "casas": 0,
        "variacao": "pct",
        "info": "EUA",
-       "valor": 49684.27,
-       "var": 0.2212,
+       "valor": 49799.83,
+       "var": 0.4543,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "alta",
@@ -757,12 +749,12 @@
         51257.320312,
         50735.171875,
         47713.511719,
-        49684.27
+        49799.83
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T12:09"
+       "ref": "2026-12-21T18:09"
       }
      ]
     },
@@ -777,8 +769,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "barril",
-       "valor": 88.6,
-       "var": -1.5774,
+       "valor": 88.64,
+       "var": -1.533,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "queda",
@@ -845,12 +837,12 @@
         95.330002,
         89.699997,
         83.169998,
-        88.6
+        88.64
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:59"
+       "ref": "2026-12-21T17:59"
       },
       {
        "id": "wti",
@@ -860,8 +852,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "barril",
-       "valor": 81.63,
-       "var": 0.4677,
+       "valor": 81.72,
+       "var": 0.5785,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "alta",
@@ -928,12 +920,12 @@
         86.989998,
         82.010002,
         76.080002,
-        81.63
+        81.72
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:59"
+       "ref": "2026-12-21T17:59"
       },
       {
        "id": "ouro",
@@ -943,8 +935,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "onça",
-       "valor": 3644.6,
-       "var": -0.9054,
+       "valor": 3634.7,
+       "var": -1.1746,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "queda",
@@ -1011,12 +1003,12 @@
         3679.5,
         3801.800049,
         3738.100098,
-        3644.6
+        3634.7
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:59"
+       "ref": "2026-12-21T17:59"
       }
      ]
     },
@@ -1031,8 +1023,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "US¢/bushel · Chicago",
-       "valor": 1294.25,
-       "var": 1.8092,
+       "valor": 1292.75,
+       "var": 1.6912,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "alta",
@@ -1099,12 +1091,12 @@
         1273.25,
         1269.5,
         1240.5,
-        1294.25
+        1292.75
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:59"
+       "ref": "2026-12-21T16:19"
       },
       {
        "id": "milho",
@@ -1114,8 +1106,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "US¢/bushel · Chicago",
-       "valor": 449.75,
-       "var": 1.9263,
+       "valor": 448.25,
+       "var": 1.5864,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "alta",
@@ -1182,12 +1174,12 @@
         449.0,
         439.25,
         443.75,
-        449.75
+        448.25
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:59"
+       "ref": "2026-12-21T16:19"
       },
       {
        "id": "trigo",
@@ -1197,8 +1189,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "US¢/bushel · Chicago",
-       "valor": 559.75,
-       "var": 1.6803,
+       "valor": 557.25,
+       "var": 1.2262,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "alta",
@@ -1265,12 +1257,12 @@
         564.5,
         539.5,
         562.75,
-        559.75
+        557.25
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:59"
+       "ref": "2026-12-21T16:19"
       },
       {
        "id": "cafe",
@@ -1280,8 +1272,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "US¢/libra · Nova York",
-       "valor": 283.95,
-       "var": -3.5168,
+       "valor": 287.8,
+       "var": -2.2086,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "queda",
@@ -1348,12 +1340,12 @@
         270.350006,
         278.75,
         280.700012,
-        283.95
+        287.8
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:48"
+       "ref": "2026-12-21T15:29"
       },
       {
        "id": "acucar",
@@ -1363,8 +1355,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "US¢/libra · Nova York",
-       "valor": 17.58,
-       "var": -0.9577,
+       "valor": 17.55,
+       "var": -1.1268,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "queda",
@@ -1431,12 +1423,12 @@
         18.120001,
         17.700001,
         17.450001,
-        17.58
+        17.55
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:49"
+       "ref": "2026-12-21T14:59"
       }
      ]
     },
@@ -1451,10 +1443,10 @@
        "casas": 4,
        "variacao": "pct",
        "unidade": "dia",
-       "valor": 1.0712,
-       "var": -0.1738,
+       "valor": 1.0699,
+       "var": -0.295,
        "var_base": "2026-12-17",
-       "var12": -8.5077,
+       "var12": -8.6188,
        "base12": "2025-12-21",
        "seq": {
         "dir": "queda",
@@ -1521,12 +1513,12 @@
         1.085847,
         1.087146,
         1.074322,
-        1.0712
+        1.0699
        ],
        "hist_ini": "2025-12-21",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T12:09"
+       "ref": "2026-12-21T18:09"
       },
       {
        "id": "tnx",
@@ -1536,8 +1528,8 @@
        "casas": 2,
        "variacao": "pp",
        "info": "Treasury",
-       "valor": 5.011,
-       "var": 0.032,
+       "valor": 5.01,
+       "var": 0.031,
        "var_base": "2026-12-18",
        "seq": {
         "dir": "alta",
@@ -1604,12 +1596,12 @@
         5.076,
         4.937,
         4.839,
-        5.011
+        5.01
        ],
        "hist_ini": "2025-12-22",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T11:54"
+       "ref": "2026-12-21T16:59"
       },
       {
        "id": "btc",
@@ -1619,10 +1611,10 @@
        "casas": 0,
        "variacao": "pct",
        "unidade": "dia",
-       "valor": 45054.66,
+       "valor": 44857.73,
        "var": -0.0,
        "var_base": "2026-12-20",
-       "var12": -49.085,
+       "var12": -49.3076,
        "base12": "2025-12-21",
        "seq": {
         "dir": "queda",
@@ -1689,12 +1681,12 @@
         52760.890625,
         46876.628906,
         43988.539062,
-        45054.66
+        44857.73
        ],
        "hist_ini": "2025-12-21",
        "hist_fim": "2026-12-21",
        "fonte": "yahoo",
-       "ref": "2026-12-21T12:09"
+       "ref": "2026-12-21T18:09"
       }
      ]
     }
