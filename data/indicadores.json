@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T12:04:53-03:00",
+ "atualizado": "2026-12-26T18:04:37-03:00",
  "secoes": [
   {
    "nome": "Brasil",
@@ -128,8 +128,13 @@
        ],
        "hist_ini": "2025-11-01",
        "hist_fim": "2026-11-01",
-       "fonte": "ibge",
-       "ref": "2026-11"
+       "fonte": "ipea_indice",
+       "ref": "2026-11",
+       "fontes_falharam": [
+        "ibge: ReadTimeout HTTPSConnectionPool(host='servicodados.ibge.gov.br', port=44",
+        "ibge: ReadTimeout HTTPSConnectionPool(host='servicodados.ibge.gov.br', port=44",
+        "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b"
+       ]
       },
       {
        "id": "ipca",
@@ -208,9 +213,7 @@
        "ref": "2026-11",
        "fontes_falharam": [
         "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b"
-       ],
-       "desatualizado": true,
-       "erro": "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b | ipea: ConnectTimeout HTTPConnectionPool(host='www.ipeadata.gov.br', port=80): Max"
+       ]
       },
       {
        "id": "desemprego",
@@ -423,7 +426,7 @@
        "hist_ini": "2025-12-25",
        "hist_fim": "2026-12-25",
        "fonte": "yahoo",
-       "ref": "2026-12-25T19:28"
+       "ref": "2026-12-25T19:25"
       },
       {
        "id": "ibov",
@@ -781,8 +784,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "barril",
-       "valor": 88.22,
-       "var": -2.6806,
+       "valor": 87.94,
+       "var": -2.9895,
        "var_base": "2026-12-23",
        "seq": {
         "dir": "queda",
@@ -849,7 +852,7 @@
         89.889999,
         84.779999,
         90.019997,
-        88.22
+        87.94
        ],
        "hist_ini": "2025-12-26",
        "hist_fim": "2026-12-24",
@@ -864,8 +867,8 @@
        "casas": 2,
        "variacao": "pct",
        "info": "barril",
-       "valor": 80.93,
-       "var": -0.4429,
+       "valor": 80.63,
+       "var": -0.8119,
        "var_base": "2026-12-23",
        "seq": {
         "dir": "queda",
@@ -932,7 +935,7 @@
         81.589996,
         77.519997,
         81.25,
-        80.93
+        80.63
        ],
        "hist_ini": "2025-12-26",
        "hist_fim": "2026-12-24",
@@ -1620,15 +1623,15 @@
        "casas": 0,
        "variacao": "pct",
        "unidade": "dia",
-       "valor": 49290.27,
-       "var": 0.0,
+       "valor": 49371.78,
+       "var": -0.0,
        "var_base": "2026-12-25",
-       "var12": -43.8621,
+       "var12": -43.7693,
        "base12": "2025-12-26",
        "seq": {
-        "dir": "alta",
-        "n": 1,
-        "desde": "2026-12-25"
+        "dir": "queda",
+        "n": 2,
+        "desde": "2026-12-24"
        },
        "hist": [
         87802.15625,
@@ -1690,12 +1693,12 @@
         47297.519531,
         44234.394531,
         44984.320312,
-        49290.27
+        49371.78
        ],
        "hist_ini": "2025-12-26",
        "hist_fim": "2026-12-26",
        "fonte": "yahoo",
-       "ref": "2026-12-26T12:04"
+       "ref": "2026-12-26T18:04"
       }
      ]
     }
