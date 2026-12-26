@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T08:04:30-03:00",
+ "atualizado": "2026-12-26T12:04:53-03:00",
  "secoes": [
   {
    "nome": "Brasil",
@@ -129,10 +129,7 @@
        "hist_ini": "2025-11-01",
        "hist_fim": "2026-11-01",
        "fonte": "ibge",
-       "ref": "2026-11",
-       "fontes_falharam": [
-        "ibge: ReadTimeout HTTPSConnectionPool(host='servicodados.ibge.gov.br', port=44"
-       ]
+       "ref": "2026-11"
       },
       {
        "id": "ipca",
@@ -211,7 +208,9 @@
        "ref": "2026-11",
        "fontes_falharam": [
         "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b"
-       ]
+       ],
+       "desatualizado": true,
+       "erro": "sgs: HTTPError 400 Client Error: Bad Request for url: https://api.bcb.gov.b | ipea: ConnectTimeout HTTPConnectionPool(host='www.ipeadata.gov.br', port=80): Max"
       },
       {
        "id": "desemprego",
@@ -1621,15 +1620,15 @@
        "casas": 0,
        "variacao": "pct",
        "unidade": "dia",
-       "valor": 49329.19,
-       "var": -0.0,
+       "valor": 49290.27,
+       "var": 0.0,
        "var_base": "2026-12-25",
-       "var12": -43.8178,
+       "var12": -43.8621,
        "base12": "2025-12-26",
        "seq": {
-        "dir": "queda",
-        "n": 2,
-        "desde": "2026-12-24"
+        "dir": "alta",
+        "n": 1,
+        "desde": "2026-12-25"
        },
        "hist": [
         87802.15625,
@@ -1691,12 +1690,12 @@
         47297.519531,
         44234.394531,
         44984.320312,
-        49329.19
+        49290.27
        ],
        "hist_ini": "2025-12-26",
        "hist_fim": "2026-12-26",
        "fonte": "yahoo",
-       "ref": "2026-12-26T08:04"
+       "ref": "2026-12-26T12:04"
       }
      ]
     }
