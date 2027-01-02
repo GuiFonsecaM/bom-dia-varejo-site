@@ -396,359 +396,412 @@
   {
    "titulo": "GPA conclui recuperação extrajudicial e reduz dívida líquida em R$ 2,1 bilhões",
    "topicos": [
-    "O Grupo Pão de Açúcar (GPA) finalizou sua recuperação extrajudicial na virada do ano, renegociando R$ 4,6 bilhões em dívidas financeiras sem garantias reais e reduzindo sua dívida líquida em R$ 2,1 bilhões.",
-    "Com os impactos no primeiro trimestre de 2026, a dívida líquida caiu de R$ 3,4 bilhões para R$ 1,3 bilhão e a alavancagem recuou de 3,4 para 1,3 vez, enquanto o prazo médio de pagamento subiu de 2,1 para 6,4 anos.",
-    "O plano teve homologação da Justiça de São Paulo em outubro e contou com adesão de credores detentores de 62,61% dos débitos, sendo que mais de 90% escolheram a modalidade que permitiu captar novos recursos.",
-    "A companhia captou R$ 200 milhões em novas verbas por debêntures, risco sacado e linhas de crédito, com prazo de dois anos e pagamento de taxa DI mais 2,5% ao ano.",
-    "O GPA distribuiu R$ 2,63 bilhões em debêntures (R$ 1,5 bilhão não conversíveis e R$ 1,13 bilhão conversíveis em ações), além de uma terceira emissão de R$ 574,8 milhões em debêntures não conversíveis.",
-    "Até setembro de 2026, a empresa alcançou R$ 400 milhões em ganhos de eficiência, alta de 12% no Ebitda ajustado acumulado e avanço de 2,7 pontos porcentuais na margem do indicador no terceiro trimestre."
+    "O Grupo Pão de Açúcar (GPA) finalizou sua recuperação extrajudicial na virada do ano, renegociando R$ 4,6 bilhões em dívidas financeiras sem garantias reais e aliviando seu caixa.",
+    "Com a reestruturação refletida no primeiro trimestre de 2026, a dívida líquida caiu de R$ 3,4 bilhões para R$ 1,3 bilhão, e a alavancagem foi de 3,4 para 1,3 vez.",
+    "O prazo médio de pagamento das obrigações mais que triplicou, saltando de 2,1 anos para 6,4 anos, segundo informou a varejista.",
+    "O plano de reestruturação, homologado pela Justiça de São Paulo em outubro, teve adesão de credores detentores de 62,61% dos débitos, com mais de 90% escolhendo a opção que permitiu novos recursos.",
+    "A empresa captou R$ 200 milhões em novas linhas por meio de debêntures, risco sacado e crédito, com prazo de dois anos e juros equivalentes à taxa DI mais 2,5% ao ano.",
+    "O GPA emitiu R$ 2,63 bilhões em debêntures (sendo R$ 1,5 bilhão não conversíveis e R$ 1,13 bilhão conversíveis), além de uma terceira emissão de R$ 574,8 milhões em títulos não conversíveis."
    ],
    "fonte": "Money Times",
    "link": "https://www.moneytimes.com.br/gpa-conclui-recuperacao-extrajudicial-re-e-reduz-divida-liquida-em-r-21-bi/",
-   "categoria": "Varejo"
+   "categoria": "Varejo",
+   "detalhada": true,
+   "imagem": "img/2027/01/0bfdd3262678.webp"
   },
   {
    "titulo": "Reforma tributária: veja as regras para nano, microempreendedores, empresas do Simples e saiba quem precisa de CNPJ técnico",
    "topicos": [
-    "A cobrança da Contribuição sobre Bens e Serviços (CBS) com alíquota de 10,5% e do Imposto sobre Bens e Serviços (IBS) com alíquota marginal começa em março de 2024, após adiamento da reforma tributária sobre o consumo.",
-    "Nanoempreendedores, pessoa física autônoma com faturamento de até R$ 55 mil (ou até R$ 220 mil – R$ 18,3 mil/mês – para entregadores e motoristas), ficam isentos de nota fiscal eletrônica e de CNPJ, mas podem se cadastrar para gerar crédito ao cliente, obrigando a inscrição no CNPJ.",
-    "A partir de 2028, o limite de faturamento do nanoempreendedor sobe para R$ 70 mil (ou R$ 280 mil para transporte/entregas). Profissões regulamentadas como advogados, contadores, médicos e dentistas não podem ser nano e devem usar CNPJ técnico.",
-    "MEIs têm limite de faturamento ampliado para R$ 110 mil em 2027 e R$ 140 mil em 2028, podem contratar até dois funcionários, não precisam emitir nota fiscal eletrônica para pessoa física (exceto se solicitada) e pagam CBS e IBS a partir de março com contribuição reduzida de R$ 1,00 na DAS.",
-    "Profissionais liberais que não se enquadram no MEI precisam de CNPJ técnico, devendo se inscrever até 28 fev. 2024 para emitir notas fiscais eletrônicas; inclui advogados, contadores, médicos, dentistas, psicólogos, quem aluga ≥4 imóveis e recebe >R$ 261,2 mil/ano, ou produtor rural com faturamento ≥R$ 3,91 milhões.",
-    "Empresas optantes pelo Simples Nacional (excluindo MEIs e nano) podem escolher entre o regime híbrido de recolhimento dos novos tributos ou permanecer no Simples “puro”; ao fim de 2025, eram 7,35 milhões de empresas, representando 28,6 % do total do setor."
+    "A reforma tributária sobre o consumo teve seu início adiado para março, mês em que se inicia a cobrança efetiva da CBS, do governo federal, com alíquota de 10,5%, e do IBS, dos estados e municípios.",
+    "O nanoempreendedor, criado pela reforma, é pessoa física com faturamento de até R$ 55 mil em 2025, limite que sobe para R$ 70 mil em 2028. Entregadores e motoristas têm limites de R$ 220 mil neste ano e R$ 280 mil a partir de 2028.",
+    "Nanoempreendedores estão dispensados de emitir nota fiscal eletrônica e de ter CNPJ, mas podem optar pelo regime regular caso o cliente precise de crédito tributário. Profissões regulamentadas não podem ser nanoempreendedores.",
+    "O limite de faturamento do MEI foi ampliado para R$ 110 mil em 2027 e R$ 140 mil em 2028, sendo permitidos até dois funcionários. A partir de março, os MEIs passam a pagar CBS e IBS reduzidos a R$ 1,00 por mês, incluídos na guia DAS.",
+    "Profissionais liberais regulamentados, locadores de quatro ou mais imóveis com renda anual acima de R$ 261,2 mil e produtores rurais com faturamento de R$ 3,91 milhões ou mais devem obter o CNPJ técnico até 28 de fevereiro.",
+    "Empresas do Simples Nacional puderam escolher entre o sistema híbrido, que permite aproveitar e transferir créditos da CBS e do IBS, e o modelo tradicional do Simples puro, sem aproveitamento de créditos.",
+    "Empresas do lucro real e presumido, que já indicam valores de CBS e IBS nas notas fiscais, iniciarão o pagamento normal dos tributos a partir de março."
    ],
    "fonte": "g1 Política",
    "link": "https://g1.globo.com/economia/noticia/2027/01/02/reforma-tributaria-veja-as-regras-para-nano-microempreendedores-empresas-do-simples-e-saiba-quem-precisa-de-cnpj-tecnico.ghtml",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/0ba032f92bdb.webp"
   },
   {
    "titulo": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
    "topicos": [
-    "Estados Unidos e Israel realizaram novos ataques contra o Irã, incluindo uma ação direcionada ao líder supremo iraniano, no dia 2 de janeiro de 2027.",
-    "A ofensiva deve fazer os mercados de petróleo abrirem em forte alta na segunda-feira, dia 4 de janeiro de 2027, com o Brent podendo se aproximar de US$ 100, equivalente a R$ 572,98.",
-    "A Guarda Revolucionária do Irã proibiu a atracação de petroleiros no Golfo e no Golfo de Omã a partir das 17h de sábado, no horário de Teerã, correspondente às 13h30 GMT.",
-    "No último pregão de 2026, em 31 de dezembro, o contrato futuro do Brent subiu 7,1% para US$ 90,33 (R$ 517,57), e o WTI avançou 5,9% para US$ 80,87 (R$ 463,37).",
-    "Ao longo de 2026, o Brent acumulou alta de cerca de 48% e o WTI subiu 41%, registrando os maiores ganhos anuais desde 2021.",
-    "Em novembro, a Agência Internacional de Energia estimou perdas acumuladas de 2,8 bilhões de barris de petróleo no Golfo e 60 bilhões de metros cúbicos de gás natural."
+    "Estados Unidos e Israel realizaram novos ataques contra o Irã em 2 de janeiro de 2027, incluindo uma ação direcionada ao líder supremo iraniano, encerrando um período de trégua.",
+    "Analistas projetam que a ofensiva fará os mercados de petróleo abrirem em forte alta na segunda-feira, 4 de janeiro de 2027, com o barril do Brent podendo se aproximar de US$ 100, equivalente a R$ 572,98.",
+    "A Guarda Revolucionária do Irã determinou a proibição de atracação de petroleiros no Golfo e no Golfo de Omã a partir das 17h de sábado, no horário de Teerã, considerando alvos legítimos os terminais que descumprirem a ordem.",
+    "No último pregão de 2026, em 31 de dezembro, o contrato futuro do Brent subiu 7,1% para US$ 90,33 (R$ 517,57) por barril, enquanto o WTI avançou 5,9% para US$ 80,87 (R$ 463,37).",
+    "Ao longo de 2026, o Brent acumula alta de cerca de 48% e o WTI subiu 41%, registrando os maiores ganhos anuais desde 2021 em meio ao conflito iniciado em 28 de fevereiro.",
+    "Em novembro, a Agência Internacional de Energia estimou perdas acumuladas de 2,8 bilhões de barris de petróleo no Golfo e 60 bilhões de metros cúbicos de gás natural.",
+    "No Brasil, o encarecimento do petróleo pode elevar os preços dos combustíveis, como gasolina e diesel, além de impactar o transporte, a produção industrial e a inflação devido à necessidade de importação de derivados."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/905792628ecd.webp"
   },
   {
    "titulo": "O que sabemos sobre os mais recentes ataques dos EUA e de Israel ao Irã",
    "topicos": [
-    "Explosões foram ouvidas em Teerã, Mashhad e Isfahan por volta das 19h15 (horário de Brasília) nesta sexta-feira, enquanto o presidente dos EUA, Donald Trump, confirmou em sua conta da Truth Social um ataque conjunto com mísseis, aeronaves e drones contra o Irã.",
-    "As Forças de Defesa de Israel (IDF) declararam que os alvos incluíram comandantes militares, locais de lançamento de mísseis e sistemas de defesa aérea no centro e oeste do Irã, e que mais de 200 aeronaves israelenses participaram das operações.",
-    "O Comando Central dos EUA (Centcom) informou que iniciou \"grandes operações de combate\" contra a Guarda Revolucionária Islâmica (IRGC) e que uma bomba GBU‑43 Massive Ordnance Air Blast (MOAB) foi lançada sobre a ilha de Farsi, que abriga uma instalação naval estratégica.",
-    "Trump acusou o Irã de planejar assassinatos de autoridades americanas, dispersão de fentanil em aerossol sobre grandes centros populacionais e de buscar uma arma nuclear, justificando o ataque como forma de impedir esse desenvolvimento.",
-    "Autoridades militares e de inteligência dos EUA disseram à CBS que Mojtaba Khamenei, filho do líder supremo, era um dos alvos; Trump, em entrevista ao New York Times, estimou uma probabilidade de 50‑50 a 70‑30 de que o líder supremo e o chefe da IRGC tenham sido mortos.",
-    "A imprensa estatal iraniana informou a morte de Saeed Jalili e sua família, bem como de Ali Bagheri Kani, vice‑secretário do Conselho Supremo de Segurança Nacional; duas pontes próximas a Tabriz foram danificadas e a refinaria de Abadan sofreu ataque.",
-    "O IRIB divulgou números de vítimas no ataque a Mashhad – oito mortos e 68 feridos – e os balanços oficiais desde fevereiro estimam milhares de mortos no Irã e em outras partes do Oriente Médio, embora especialistas acreditem que o total ainda esteja subestimado."
+    "Explosões foram ouvidas em Teerã e em várias cidades iranianas na noite de sexta‑feira (19h15, horário de Brasília) após o presidente dos EUA, Donald Trump, confirmar um ataque conjunto de mísseis, aeronaves e drones realizado pelos EUA e por Israel.",
+    "As Forças de Defesa de Israel (IDF) afirmaram que os alvos incluíram comandantes militares, bases de lançamento de mísseis e sistemas de defesa aérea no centro e oeste do Irã, além da instalação nuclear de Natanz, duas pontes próximas a Tabriz e a refinaria de Abadan.",
+    "A emissora estatal IRIB informou oito mortos e 68 feridos em Mashhad; autoridades iranianas relataram a morte de Saeed Jalili e de sua família, de Ali Bagheri Kani e de danos a duas pontes e à refinaria de Abadan, enquanto estimativas oficiais apontam milhares de vítimas desde fevereiro.",
+    "Trump, em publicação na Truth Social, divulgou inteligência antes sigilosa, acusando o Irã de planejar assassinatos contra autoridades americanas e de dispersar fentanil em aerossol, e afirmou que o objetivo dos ataques era impedir que Teerã desenvolva arma nuclear, citando ainda uma probabilidade de 50‑50 a 70‑30 de que Khamenei e o chefe da Guarda Revolucionária tenham sido mortos.",
+    "O Centcom revelou que uma bomba GBU‑43 “Mother of All Bombs” (9 m, 9.800 kg, 8.200 kg de explosivo TNT) foi lançada sobre a ilha de Farsi na primeira hora do ataque, e a IDF informou que mais de 200 aeronaves israelenses participaram, visando centros de comando de lançamento de mísseis.",
+    "Líderes iranianos prometeram uma resposta “esmagadora”; sirenes de ataque aéreo soaram em todo o território israelense e explosões e ameaças de mísseis foram registradas na Jordânia e em Dubai, indicando a expansão das hostilidades na região."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2027/01/02/o-que-sabemos-sobre-os-mais-recentes-ataques-dos-eua-e-de-israel-ao-ira.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/84c29d495fef.webp"
   },
   {
    "titulo": "Rússia diz que ataques dos EUA e de Israel ao Irã arruinaram esforços de paz",
    "topicos": [
-    "No sábado, dia 2 de janeiro, o Ministério das Relações Exteriores da Rússia declarou que os ataques de Estados Unidos e Israel contra o Irã careciam de base legítima.",
-    "A chancelaria russa afirmou que a ofensiva destruiu as iniciativas internacionais lideradas por diversos atores, incluindo a própria Rússia, para alcançar uma solução negociada para o conflito.",
-    "Segundo o governo russo, os alvos atingidos pelos bombardeios e mísseis incluíram de forma deliberada a infraestrutura de energia nuclear iraniana.",
-    "O ministério classificou as justificativas apresentadas para os ataques como forjadas e incapazes de enganar a opinião pública."
+    "No sábado, 2 Jan, o Ministério das Relações Exteriores da Rússia declarou que faltava uma base legítima para as ações militares dos Estados Unidos e de Israel contra o Irã.",
+    "A chancelaria russa afirmou em comunicado oficial que os ataques destruíram as iniciativas internacionais voltadas a uma resolução negociada e pacífica do conflito.",
+    "O governo da Rússia acusou norte-americanos e israelenses de terem alvejado propositalmente as instalações de energia nuclear iranianas.",
+    "Para Moscou, as justificativas apresentadas para embasar os bombardeios e disparos de mísseis são fabricadas e não enganam a opinião pública."
    ],
    "fonte": "InfoMoney",
    "link": "https://www.infomoney.com.br/mundo/russia-diz-que-ataques-dos-eua-e-de-israel-ao-ira-arruinaram-esforcos-de-paz/",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/c21dcaa960a0.webp"
   },
   {
    "titulo": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista",
    "topicos": [
-    "O economista Mohamed El-Erian alertou à BBC que a nova escalada de conflitos entre EUA, Israel e Irã pode aproximar a economia global de uma recessão e encarecer o custo de vida.",
-    "Segundo El-Erian, a crise representa o terceiro choque energético em um período de seis anos, somando-se a tarifas e taxas de juros elevadas.",
-    "Os ataques começaram na madrugada de sexta-feira (1º/1), quando EUA e Israel investiram contra o Irã, gerando retaliações iranianas e explosões em Dubai, Catar, Bahrein e Arábia Saudita.",
-    "O presidente norte-americano, Donald Trump, culpou o Irã por conduta descarada com base em inteligência, enquanto Israel indicou que a operação militar pode ser prolongada.",
-    "A continuidade dos combates tornará quase certos o encarecimento da energia, a alta nos juros de financiamentos imobiliários e o aumento da inflação, conforme o economista.",
-    "O impacto econômico para as famílias é desigual e afeta principalmente as parcelas mais vulneráveis, agravando pressões financeiras de anos anteriores."
+    "O economista Mohamed El-Erian alertou à BBC que a escalada de tensões entre EUA, Israel e Irã pode aproximar a economia global de uma recessão e elevar o custo de vida.",
+    "Segundo El-Erian, a continuidade dos ataques deve gerar o terceiro choque energético em seis anos, elevando preços de energia, juros imobiliários e inflação.",
+    "Na madrugada de sexta-feira (01/01), Estados Unidos e Israel iniciaram novos ataques contra o Irã, provocando retaliações iranianas com explosões em Dubai, Catar, Bahrein e Arábia Saudita.",
+    "O conflito provocou uma disparada nos preços do gás em 2026, gerando forte preocupação sobre o impacto na economia mundial e na acessibilidade financeira das famílias."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/economia/noticia/2027/01/02/conflito-no-oriente-medio-pode-deixar-mundo-mais-perto-de-recessao-alerta-economista.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/0d47dec6878d.webp"
   },
   {
    "titulo": "EUA atacam o Irã: Trump diz que novos bombardeios foram colossais e acusa Democratas de 'dar esperança' a Teerã",
    "topicos": [
-    "Os Estados Unidos e Israel retomaram na sexta-feira (1º) ataques aéreos de larga escala contra cerca de 30 cidades em diferentes províncias do Irã. A ofensiva militar ocorreu após meses sem avanço nas negociações sobre o Estreito de Ormuz e o programa nuclear iraniano.",
-    "O presidente dos Estados Unidos, Donald Trump, afirmou no sábado (2) que os bombardeios continuarão até uma vitória total para garantir que o Irã nunca tenha armas nucleares. Ele declarou que a operação utilizou um arsenal colossal de aeronaves, mísseis, drones e recursos espaciais e navais.",
-    "O Irã reagiu lançando mísseis contra Israel e atacando países aliados dos EUA, atingindo 30 instalações estratégicas em nove frentes regionais. O regime iraniano também pediu uma reunião de emergência no Conselho de Segurança da ONU e disparou drones contra embaixadas norte-americanas no Iraque e na Arábia Saudita.",
-    "Os ataques deixaram quase 100 mortos no Irã e dezenas em outros países da região. Entre as autoridades iranianas mortas estão Saeed Jalili, Kamran Daneshjoo e Ali Bagheri Kani, além de familiares.",
-    "O novo líder supremo do Irã, Mojtaba Khamenei, era um dos alvos e seu bunker foi atingido. Trump estimou uma chance de 50% a 70% de morte, o canal israelense N12 indicou seu falecimento, mas autoridades iranianas negaram e afirmam que ele está vivo.",
-    "A ofensiva americana incluiu o lançamento da bomba GBU-43, conhecida como \"mãe de todas as bombas\", contra a ilha de Farsi. O conflito ocorre a dois dias da posse do novo Congresso dos EUA, dominado pelos democratas, cujo partido foi acusado por Trump de dar esperança a Teerã."
+    "Os Estados Unidos e Israel retomaram na sexta-feira (1º) ataques aéreos de grande escala contra cerca de 30 cidades em províncias do Irã, utilizando um arsenal colossal com aeronaves, mísseis, drones e a bomba GBU-43.",
+    "O presidente Donald Trump declarou que os bombardeios conjuntos continuarão até que haja uma vitória total, definida por ele como a garantia de que o Irã nunca terá armas nucleares.",
+    "Os ataques no Irã deixaram quase 100 mortos e dezenas em outros países, incluindo três autoridades iranianas: Saeed Jalili, Kamran Daneshjoo e Ali Bagheri Kani.",
+    "O novo líder supremo do Irã, Mojtaba Khamenei, era alvo dos bombardeios em um bunker. Trump estimou uma chance de 50% a 70% de morte, mas autoridades iranianas negaram e afirmaram que ele está vivo.",
+    "Em resposta aos bombardeios, o Irã lançou mísseis contra Israel e atacou instalações e embaixadas aliadas dos EUA no Oriente Médio, além de pedir uma reunião de emergência no Conselho de Segurança da ONU.",
+    "A nova ofensiva militar ocorre a dois dias da posse do novo Congresso dos EUA com maioria democrata. Trump criticou a oposição, enquanto os democratas prometeram agir para tentar encerrar a guerra."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2027/01/02/trump-coletiva-retomada-ataques-ira.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/a5d77aa9d7e3.webp"
   },
   {
    "titulo": "Salário mínimo de R$ 1.743 passa a valer; reajuste eleva valor em 7,53%",
    "topicos": [
-    "O novo salário mínimo de R$ 1.743 entrou em vigor nesta sexta-feira (1º), representando um reajuste de 7,53% ou R$ 122 em relação ao patamar de 2026.",
-    "Apesar da vigência imediata, o pagamento efetivo do valor ampliado aos trabalhadores ocorrerá apenas em fevereiro, pois a folha de janeiro ainda refletirá o antigo piso de R$ 1.621.",
-    "Com a atualização, o valor diário do trabalho passa a ser de R$ 58,10, enquanto a hora trabalhada corresponderá a R$ 8,30 para jornadas semanais de 42 horas.",
-    "Para a carga semanal de 40 horas, que se torna o limite máximo de trabalho ordinário a partir de 16 de dezembro de 2027, o valor por hora será de R$ 8,72.",
-    "O reajuste do piso nacional também impacta diretamente o valor de benefícios e programas sociais atrelados ao salário mínimo.",
-    "Entre os pagamentos atualizados estão os benefícios do INSS, o Benefício de Prestação Continuada (BPC), o abono salarial PIS/Pasep e o seguro-desemprego.",
-    "Também passam por atualização o seguro-defeso e a remuneração do trabalho intermitente."
+    "O novo salário mínimo de R$ 1.743 entrou em vigor nesta sexta-feira (1º), representando um reajuste de 7,53% ou R$ 122 em comparação ao valor de 2026.",
+    "Embora o novo piso já esteja valendo, os trabalhadores apenas receberão o montante atualizado em fevereiro, pois o pagamento de janeiro ainda utiliza o valor antigo de R$ 1.621.",
+    "O valor da diária de trabalho passou a ser de R$ 58,10, enquanto a hora de trabalho ficou definida em R$ 8,30 para jornadas semanais de 42 horas.",
+    "Para a carga semanal de 40 horas, estabelecida como limite máximo ordinário a partir de 16 de dezembro de 2027, o valor da hora será de R$ 8,72.",
+    "Diversos benefícios e programas sociais vinculados ao piso nacional também passam a ter seus valores reajustados a partir de agora."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/02/01/2027/noticias/salario-minimo-de-r-1-743-passa-a-valer-reajuste-eleva-valor-em-753/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2027/01/b9be4709d299.webp"
   },
   {
    "titulo": "Após impasse diplomático, novo embaixador dos EUA embarca com a família para o Brasil",
    "topicos": [
-    "O novo embaixador dos Estados Unidos em Brasília, Daniel Perez, embarcou para o Brasil acompanhado de sua família após um período de impasse diplomático entre os dois países.",
-    "A previsão é de que Perez participe da cerimônia de posse do quarto mandato do presidente Luiz Inácio Lula da Silva no Palácio do Planalto, agendada para a próxima terça-feira (5), em Brasília.",
-    "O cargo de embaixador norte-americano na capital brasileira estava desocupado desde janeiro de 2025, marco que coincidiu com o início do segundo mandato de Trump.",
-    "Em troca da aceitação de Perez, os Estados Unidos restabeleceram o visto diplomático da representante do Brasil em Washington, Maria Luiza Ribeiro Viotti.",
-    "A chegada do novo diplomata viabilizará a normalização de pendências consulares, a regularização de vistos de outras autoridades e a retomada de acordos comerciais e de segurança.",
-    "O Itamaraty e o Departamento de Estado americano confirmaram a intenção conjunta de fortalecer os laços econômicos e a cooperação mútua no combate ao crime organizado transnacional."
+    "O novo embaixador dos Estados Unidos em Brasília, Daniel Perez, embarcou para o Brasil acompanhado de sua família após um período de impasse diplomático.",
+    "A expectativa é de que o diplomata participe da cerimônia de posse do presidente Luiz Inácio Lula da Silva para o seu quarto mandato no Palácio do Planalto, agendada para a próxima terça-feira (5), na capital federal.",
+    "O cargo de embaixador norte-americano em Brasília estava desocupado desde janeiro de 2025, período que marcou o início do segundo mandato de Donald Trump.",
+    "Como parte do entendimento bilateral, os Estados Unidos aceitaram restabelecer o visto diplomático da representante brasileira em Washington, Maria Luiza Ribeiro Viotti.",
+    "A chegada do novo representante dos EUA viabilizará a normalização de pendências consulares, a regularização de vistos de outras autoridades e a retomada de negociações em comércio e combate ao crime organizado, conforme o Itamaraty e o Departamento de Estado."
    ],
    "fonte": "g1 Política",
    "link": "https://g1.globo.com/politica/noticia/2027/01/02/apos-impasse-diplomatico-novo-embaixador-dos-eua-embarca-com-a-familia-para-o-brasil.ghtml",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/855290863b20.webp"
   },
   {
    "titulo": "Ministério lança guia tarifário para orientar exportadores em 34 mercados",
    "topicos": [
-    "A Secretaria de Comércio e Relações Internacionais do Ministério da Agricultura e Pecuária lançou o Guia Tarifário 2027 para orientar exportadores sobre regras de acesso a mercados internacionais.",
-    "A ferramenta abrange 34 mercados ao todo, contemplando 33 países e a União Europeia com destinos distribuídos pela Ásia, África, Europa, Oceania e Américas.",
-    "O material detalha tarifas de importação, preferências tarifárias, cotas, acordos comerciais, medidas de defesa comercial e barreiras não tarifárias aplicadas aos produtos agropecuários brasileiros.",
-    "Produtores e empresas podem utilizar o conteúdo para consultar tributos, identificar vantagens de acordos comerciais e avaliar as condições enfrentadas por concorrentes em cada destino.",
-    "O desenvolvimento da ferramenta contou com o apoio da Coordenação-Geral de Gestão dos Adidos Agrícolas, da rede de adidos agrícolas brasileiros e do Departamento de Negociações e Análises Comerciais."
+    "A Secretaria de Comércio e Relações Internacionais do Ministério da Agricultura e Pecuária lançou o Guia Tarifário 2027 para auxiliar exportadores brasileiros do setor agropecuário.",
+    "A ferramenta digital reúne dados detalhados sobre as regras de acesso de produtos do Brasil a 34 mercados internacionais, abrangendo 33 países e a União Europeia.",
+    "O material disponibiliza informações essenciais sobre tarifas de importação, preferências tarifárias, cotas comerciais, acordos vigentes, medidas de defesa e barreiras não tarifárias.",
+    "Com a iniciativa, produtores e empresas nacionais podem consultar os tributos aplicados, identificar vantagens de acordos e avaliar as condições enfrentadas por concorrentes nos destinos.",
+    "O projeto foi elaborado com a colaboração da Coordenação-Geral de Gestão dos Adidos Agrícolas, da rede de adidos do Brasil e do Departamento de Negociações e Análises Comerciais."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/02/01/2027/economia/ministerio-lanca-guia-tarifario-para-orientar-exportadores-em-34-mercados-internacionais/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2027/01/d44859552e43.webp"
   },
   {
    "titulo": "Ataques dos EUA e Israel ao Irã provocam reações pelo mundo; países pedem fim da escalada",
    "topicos": [
-    "A guerra na região atingiu a marca de 10 meses de duração, provocando mais de 150 mortes — sendo 97 delas registradas apenas no Irã — e deixando quase 700 feridos em ao menos seis países.",
-    "Líderes de diversas nações manifestaram preocupação neste sábado (2) e cobraram uma redução imediata das tensões militares, defendendo o retorno das negociações diplomáticas e a proteção de civis.",
-    "A China e a Rússia condenaram formalmente os recentes ataques realizados por Estados Unidos e Israel contra o Irã, classificando a ofensiva conjunta como ilegal e contrária aos esforços internacionais de paz.",
-    "O Reino Unido declarou que não participou nem apoia os ataques e informou que defende a aplicação de sanções econômicas sobre o Irã em vez de novas ações militares que coloquem vidas em risco.",
-    "Os Emirados Árabes Unidos denunciaram uma violação de sua soberania após sofrerem ataques iranianos com mísseis balísticos que foram interceptados pelos sistemas de defesa aérea locais.",
-    "A Austrália cobrou que o Irã encerre as agressões contra embarcações comerciais e infraestruturas, exigindo a manutenção da liberdade de navegação e a reabertura do Estreito de Ormuz para o comércio internacional."
+    "A guerra na região atingiu a marca de 10 meses de duração, resultando em mais de 150 mortes, sendo 97 apenas no Irã, além de quase 700 feridos em pelo menos seis países.",
+    "Líderes de diversas nações manifestaram preocupação neste sábado (2) e exigiram a desescalada do conflito após recentes ataques coordenados por Estados Unidos e Israel contra o Irã.",
+    "A China e a Rússia criticaram duramente a ofensiva, classificando os ataques como ilegais e acusando os envolvidos de ignorarem os esforços internacionais pela paz.",
+    "O Reino Unido declarou que não participou nem apoia a ofensiva, com o primeiro-ministro Andy Burnham defendendo sanções econômicas contínuas em vez de ações militares em conversa com Donald Trump.",
+    "União Europeia, Alemanha e Itália alertaram para os riscos à estabilidade global e à segurança energética, apelando pela contenção de todas as partes e pelo retorno imediato às negociações diplomáticas.",
+    "Nações da Ásia e do Oriente Médio, como Índia, Omã, Paquistão, Indonésia e Tailândia, reforçaram a necessidade de proteger civis, respeitar o direito internacional e buscar soluções pacíficas."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2027/01/02/ataques-dos-eua-e-israel-ao-ira-paises-pedem-fim-da-escalada.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/b7b3d4f70831.webp"
   },
   {
    "titulo": "O que o cão dado ao papa Leão 14 revela sobre a relação do Vaticano com animais de estimação",
    "topicos": [
-    "O papa Leão 14 recebeu um filhote de chow‑chow chamado Max, nascido em 19 de junho, como presente de um doador anônimo; o cão agora reside no Palácio Apostólico.",
-    "A presença de Max rompe uma norma criada em 1976 pelo papa Paulo VI, que restringe animais de estimação nos bens móveis do Vaticano, regulada pela Administração do Patrimônio da Sé Apostólica (APSA).",
-    "Segundo o Vatican News, Max não é considerado animal de estimação do papa; sua permanência foi autorizada após avaliação específica da Casa Pontifícia, composta por dois secretários pessoais e cinco freiras do instituto Pro Ecclesia Sancta.",
-    "Leão 14 concordou que os integrantes da Casa compartilhem a responsabilidade pelos cuidados do filhote, promovendo um clima de união familiar, sem que a tarefa recaia exclusivamente sobre as religiosas.",
-    "Os responsáveis ressaltam que a exceção de Max não altera as restrições vigentes sobre animais nas propriedades do Vaticano, que permanecem em vigor e exigem avaliação caso a caso.",
-    "Especialistas apontam que não há lei canônica que proíba o papa de ter um pet; a norma da APSA funciona como regras de condomínio e já foram concedidas outras exceções, como ao cardeal Domenico Calcagno, que manteve cães em seus aposentos."
+    "O Vaticano recebeu um filhote de chow‑chow chamado Max, presenteado ao papa Leão 14 por doador anônimo; o cão nasceu em 19 de junho, data que coincide com o aniversário da ordenação sacerdotal de Robert Prevost (Leão 14) em 1982, e passou a viver no Palácio Apostólico.",
+    "A presença de Max rompe exceção a uma norma de 1976, criada pelo papa Paulo VI, que restringe a permanência de animais de estimação nos bens móveis do Vaticano, regra administrada pela APSA (Administração do Patrimônio da Sé Apostólica).",
+    "O Vatican News esclareceu que Max não é “animal de estimação do papa”, e que sua permanência foi autorizada após avaliação específica da Casa Pontifícia, composta por dois secretários pessoais do pontífice e cinco freiras do instituto Pro Ecclesia Sancta.",
+    "A responsabilidade pelos cuidados de Max foi distribuída entre os membros da Casa Pontifícia, não ficando exclusiva às religiosas, reforçando a intenção de promover um sentimento de união familiar entre o pontífice e sua equipe.",
+    "O Vaticano ressaltou que a exceção de Max não altera as restrições vigentes para animais nas propriedades da Santa Sé, mantendo a regra de 1976 como norma geral, embora o papa, como legislador supremo, possa abrir outras exceções.",
+    "Especialistas citados – o padre José Inácio de Medeiros, o vaticanista Filipe Domingues e a historiadora Lidice Meyer – apontam que não há lei canônica que proíba o papa de ter pets, mas que a norma de 1976 funciona como regulamento interno semelhante a regras de condomínio, podendo ser flexibilizada."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cxp88v3pj4zjo?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/f37d106ae46b.webp"
   },
   {
    "titulo": "Espaço aéreo registra apagão de voos no Irã e em países árabes",
    "topicos": [
-    "Ataques dos Estados Unidos e de Israel contra o Irã, iniciados na noite de sexta‑feira (1 jan 2027) no horário de Brasília, provocaram apagão de voos internacionais neste sábado (2 jan 2027).",
-    "A Qatar Airways suspendeu voos até terça‑feira (5 jan 2027), incluindo partidas de São Paulo, do Reino Unido e de Dallas (EUA) com destino a Doha.",
-    "A Emirates cancelou todas as operações com origem em Dubai no sábado (2 jan 2027).",
-    "A Air France suspendeu rotas de ida e volta com Dubai, Tel Aviv e Beirute até segunda‑feira (4 jan 2027) e manteve corte para Riade até 28 fevereiro 2027.",
-    "A Lufthansa interrompeu voos para Tel Aviv, Beirute, Dubai, Amã, Erbil e Bagdá, inicialmente até segunda‑feira (4 jan 2027).",
-    "A British Airways cancelou ligações de sábado (2 jan) entre Londres e Tel Aviv, Amã, Dubai e Doha, além de retornos previstos para domingo (3 jan). Na Índia, a Air India cancelou 18 voos e desviou 19; a IndiGo suspendeu até domingo (3 jan) rotas para Kuwait, Bahrein, Doha e Emirados Árabes Unidos; a Akasa Air cancelou voos para o Oriente Médio."
+    "Ataques militares realizados por Estados Unidos e Israel contra o Irã, iniciados na noite de sexta-feira (1º.jan.2027) no horário de Brasília, provocaram um apagão de voos e desvios de rotas no Oriente Médio neste sábado (2.jan).",
+    "No Brasil, a Qatar Airways suspendeu uma operação que fazia o trajeto de São Paulo para Doha, no Catar, como parte das paralisações gerais da companhia até terça-feira (5.jan).",
+    "A Qatar Airways também interrompeu rotas com saídas do Reino Unido e de Dallas (EUA) para Doha, enquanto a Emirates cancelou todas as operações do sábado (2.jan) com origem em Dubai.",
+    "A Air France suspendeu voos de e para Dubai, Tel Aviv e Beirute até segunda-feira (4.jan), e estendeu o corte para Riade até o dia 28 de fevereiro.",
+    "A Lufthansa interrompeu rotas para Tel Aviv, Beirute, Dubai, Amã, Erbil e Bagdá inicialmente até segunda-feira (4.jan), mesmo prazo adotado pela IndiGo para Kuwait, Bahrein, Doha e Emirados Árabes Unidos.",
+    "A British Airways cancelou ligações de sábado (2.jan) entre Londres e Tel Aviv, Amã, Dubai e Doha, além dos voos de retorno previstos para domingo (3.jan).",
+    "Empresas aéreas da Índia também foram afetadas: a Air India cancelou 18 voos e desviou 19, e a Akasa Air cancelou suas rotas com destino ao Oriente Médio."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/espaco-aereo-registra-apagao-de-voos-no-ira-e-em-paises-arabes/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/4908ce9e1a78.webp"
   },
   {
    "titulo": "Quem assume o poder no Irã em caso de morte do líder supremo?",
    "topicos": [
-    "Segundo autoridades de defesa de Israel ouvidas pelo jornal \"The New York Times\" neste sábado (2), o líder supremo do Irã, Mojtaba Khamenei, teria morrido em uma ofensiva realizada por Estados Unidos e Israel na última sexta-feira.",
-    "Fontes iranianas de alto escalão ouvidas pela agência Reuters indicam que, caso o óbito seja confirmado, o poder real no país será assumido por membros veteranos do Conselho Supremo de Segurança Nacional."
+    "Segundo três autoridades israelenses de defesa ouvidas pelo jornal \"The New York Times\" neste sábado (2), Israel acredita na morte do líder supremo do Irã, Mojtaba Khamenei, após ofensiva dos EUA e de Israel realizada na última sexta-feira.",
+    "Donald Trump declarou que o bunker do líder iraniano foi atingido nos ataques e estimou uma chance de 50% a 70% de que Mojtaba tenha falecido, enquanto o canal israelense N12 também apontou sua morte com base em fontes.",
+    "Caso a morte de Mojtaba Khamenei seja oficialmente confirmada, três fontes iranianas de alto escalão consultadas pela agência Reuters indicam que o poder real no país passará a ser exercido por membros veteranos do Conselho Supremo de Segurança Nacional.",
+    "Agências de notícias confirmaram que a ofensiva resultou na morte de três autoridades do Irã: Saeed Jalili, ex-negociador nuclear; Kamran Daneshjoo, ex-ministro da Ciência; e Ali Bagheri Kani, integrante do Conselho de Segurança do país."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2027/01/02/quem-assume-o-poder-no-ira-em-caso-de-morte-do-lider-supremo.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/e48ff931177a.webp"
   },
   {
    "titulo": "Brasil condena retomada de ataques dos EUA ao Irã: 'Violação ao direito internacional'",
    "topicos": [
-    "O governo brasileiro condenou neste sábado (2) a retomada dos ataques realizados pelos Estados Unidos e por Israel contra o Irã, iniciada na sexta-feira (1º).",
-    "Em nota oficial do Ministério das Relações Exteriores, a ofensiva em larga escala no Golfo Pérsico foi classificada como uma flagrante violação ao direito internacional.",
-    "O Itamaraty alertou que o uso da força traz riscos de novas hostilidades, prejudica a paz e a segurança, gera impactos humanitários e afeta os setores de combustíveis e fertilizantes.",
-    "O governo defendeu que não há solução militar e que o diálogo é o único caminho para resolver as divergências, cobrando a suspensão imediata das ações armadas e a proteção de civis.",
-    "O Brasil pediu a retomada de negociações diplomáticas com apoio de mediadores e uma atuação efetiva do Conselho de Segurança da ONU, especialmente de seus membros permanentes.",
-    "As embaixadas brasileiras na região estão monitorando a situação militar, com atenção voltada às necessidades dos cidadãos do Brasil e pessoas em trânsito nos países afetados."
+    "O governo brasileiro condenou publicamente a nova ofensiva militar de Estados Unidos e Israel contra o Irã, iniciada na sexta-feira (1º) e criticada no sábado (2) pelo Ministério das Relações Exteriores como uma violação do direito internacional.",
+    "A nota oficial do Itamaraty alerta que o uso ampliado da força no Golfo Pérsico ameaça a paz global e pode causar graves impactos econômicos, com menção específica aos mercados de combustíveis e fertilizantes.",
+    "O Brasil exigiu a suspensão imediata dos ataques armados, a proteção de civis, o retorno à diplomacia com mediadores e uma ação efetiva do Conselho de Segurança da ONU.",
+    "As embaixadas brasileiras monitoram a situação geopolítica para prestar assistência a cidadãos do país e pessoas em trânsito nas nações afetadas pelos recentes bombardeios.",
+    "A escalada militar ocorre após dez meses de impasse em negociações sobre o Estreito de Ormuz e o programa nuclear de Teerã, marcando a retomada em larga escala de hostilidades conjuntas entre Washington e Israel.",
+    "O presidente americano Donald Trump informou que 159 locais em 27 províncias iranianas foram atingidos, enquanto o Exército israelense relatou cerca de 500 alvos atacados com 200 jatos, tendo como alvo o líder supremo Mojtaba Khamenei.",
+    "Os bombardeios de sexta-feira (1º) mataram três autoridades iranianas (Saeed Jalili, Kamran Daneshjoo e Ali Bagheri Kani), e as forças dos EUA usaram uma bomba MOAB na ilha de Farsi, levando o Irã a prometer retaliação."
    ],
    "fonte": "g1 Política",
    "link": "https://g1.globo.com/politica/noticia/2027/01/02/brasil-condena-retomada-de-ataques-dos-eua-ao-ira-violacao-ao-direito-internacional.ghtml",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/096fe6f093c7.webp"
   },
   {
    "titulo": "O que é a 'Mãe de Todas as Bombas' e qual o poder da arma dos EUA usada em ataques ao Irã",
    "topicos": [
-    "Estados Unidos e Israel realizaram, neste fim de semana, uma série de ataques contra o Irã, reativando o conflito iniciado em fevereiro de 2023, com o uso da bomba MOAB pelos EUA na ilha iraniana de Farsi, no Golfo Pérsico, na noite de 1º de janeiro.",
-    "A MOAB, oficialmente GBU‑43 Massive Ordnance Air Blast, é uma munição guiada por GPS de 9 m de comprimento, pesando 9.800 kg e contendo 8.165 kg de explosivo TNT, que gera uma onda de choque de cerca de 1,6 km em todas as direções ao detonar próximo ao solo.",
-    "Desenvolvida no início dos anos 2000 durante a guerra do Iraque, a bomba foi testada em 2003, produzindo uma nuvem em forma de cogumelo visível a 32 km de distância; antes deste ataque, havia sido usada apenas uma vez, em 2017, contra um complexo de túneis do ISIS em Nangarhar, Afeganistão, matando cerca de 90 militantes.",
-    "O Comando Central dos EUA (CENTCOM) confirmou o lançamento da MOAB via postagem no Facebook, afirmando que o alvo era a presença da Guarda Revolucionária Islâmica (IRGC) na ilha de Farsi, utilizada para ameaçar países vizinhos e navios no Estreito de Ormuz.",
-    "A ilha de Farsi é remota, sem população nativa ou residentes permanentes, mas serve como base fundamental da IRGC no Golfo desde meados da década de 1980, com acesso restrito e necessidade de autorização especial devido ao uso militar.",
-    "A Rússia possui uma bomba similar, apelidada de \"Pai de Todas as Bombas\", testada pela primeira vez em 2007, considerada a arma não nuclear mais poderosa do mundo, mas nunca foi empregada em conflito."
+    "Os Estados Unidos e Israel lançaram uma série de ataques contra o Irã neste fim de semana, incluindo o uso inédito da mega-arma MOAB, conhecida como a \"Mãe de Todas as Bombas\", na ilha iraniana de Farsi, no Golfo Pérsico.",
+    "O Comando Central dos EUA confirmou que a munição de grande porte foi lançada durante a primeira hora da Operação Epic Fury na noite de sexta-feira (1º/1), visando instalações da Guarda Revolucionária Islâmica na ilha remota.",
+    "A GBU-43 Massive Ordnance Air Blast é uma munição guiada por GPS com 9 metros de comprimento e 9.800 kg de peso, equivalente a um caça F-16 sem combustível, que detona pouco antes de atingir o solo gerando uma onda de choque de 1,6 km.",
+    "A arma não nuclear carrega 8.165 kg de explosivo TNT e foi desenvolvida no início dos anos 2000 na guerra do Iraque, tendo sido usada apenas uma vez anteriormente em 2017 contra um complexo no Afeganistão, matando cerca de 90 militantes.",
+    "A ilha de Farsi, alvo da operação, não possui população nativa ou residentes permanentes, mas serve como base militar fundamental para a Guarda Revolucionária Islâmica desde meados da década de 1980."
    ],
    "fonte": "BBC News Brasil",
    "link": "https://www.bbc.com/portuguese/articles/cq9vvg24p4d7o?at_medium=RSS&at_campaign=rss",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/50a7bf42b2ad.webp"
   },
   {
    "titulo": "Mojtaba Khamenei: o que faz um líder supremo do Irã?",
    "topicos": [
-    "O líder supremo do Irã, Mojtaba Khamenei, estava em um bunker atingido por ataques dos EUA e de Israel nesta sexta-feira (1º), segundo o presidente Donald Trump. Três autoridades de defesa israelenses acreditam que ele foi morto, mas o comandante Ahmad Vahidi negou.",
-    "Mojtaba assumiu o cargo após a morte de seu pai, Ali Khamenei, ocorrida em 28 de fevereiro de 2026 em bombardeios em Teerã. Desde a Revolução de 1979, o país teve apenas dois líderes supremos: Ali e Ruhollah Khomeini.",
-    "O líder supremo é escolhido pela Assembleia dos Peritos, formada por 88 clérigos eleitos que precisam ser aprovados pelo Conselho dos Guardiães. O Conselho tem 12 membros, sendo seis clérigos nomeados pelo líder supremo e seis juristas indicados pelo chefe do Judiciário.",
-    "Conforme o artigo 110 da Constituição iraniana, o líder supremo é a autoridade máxima com poder de veto sobre todos os poderes, comandando as Forças Armadas, declarando guerra ou paz e definindo a política externa por tempo indeterminado.",
-    "O país também possui um presidente eleito pelo voto popular, cargo ocupado por Masoud Pezeshkian, responsável pela administração cotidiana, economia e gestão do governo, mas sem poder para contrariar o líder supremo em questões estratégicas."
+    "O líder supremo do Irã, Mojtaba Khamenei, estava em um bunker atingido por ataques de Estados Unidos e Israel na sexta-feira (1º), segundo o presidente americano Donald Trump.",
+    "Autoridades de defesa israelenses acreditam que o líder supremo iraniano foi morto nos bombardeios, mas o comandante da Guarda Revolucionária, Ahmad Vahidi, negou a morte à TV estatal.",
+    "Mojtaba assumiu o cargo após a morte de seu pai, Ali Khamenei, ocorrida em 28 de fevereiro de 2026 em bombardeios de Estados Unidos e Israel em Teerã.",
+    "O sistema político iraniano, estabelecido pela Revolução de 1979, centraliza o poder político em um líder supremo escolhido pela Assembleia dos Peritos, formada por 88 membros.",
+    "O artigo 110 da Constituição iraniana garante ao líder supremo a autoridade máxima, incluindo comando das Forças Armadas, declaração de guerra e definição de política externa.",
+    "O presidente da República, Masoud Pezeshkian, é eleito pelo voto popular para administrar a economia e políticas públicas, mas não pode contrariar o líder supremo em temas estratégicos."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2027/01/02/mojtaba-khamenei-o-que-faz-um-lider-supremo-do-ira.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/bd174537d586.webp"
   },
   {
    "titulo": "Ataque americano dificilmente derrubará regime iraniano, avalia especialista",
    "topicos": [
-    "A guerra no Oriente Médio intensificou-se após novos ataques dos Estados Unidos e de Israel contra o Irã e a reação de Teerã no Golfo, ocorridos na noite de sexta-feira (1º) para sábado (2).",
-    "Segundo o especialista Sébastien Boussois, a ofensiva de Donald Trump busca agir em um intervalo de 48 horas, antes da posse do novo Congresso americano, de maioria democrata.",
-    "O provável futuro líder dos democratas na Câmara prometeu um projeto de lei na próxima semana para encerrar a guerra e bloquear o repasse de verbas federais para financiá-la.",
-    "A medida democrata pode contar com o apoio de republicanos dissidentes, contrariando a promessa inicial de Trump de não iniciar novos conflitos armados no exterior.",
-    "Boussois aponta que os bombardeios são insuficientes para derrubar o regime iraniano, que mantém capacidade de resistência, fabricação de drones e ataques com mísseis.",
-    "Os objetivos atuais da ação militar incluem enfraquecer e retardar de forma duradoura o programa nuclear iraniano, visto que forças terreststes não foram empregadas."
+    "A guerra no Oriente Médio recomeçou na noite de sexta-feira (1º) para sábado (2) após novos ataques dos Estados Unidos e de Israel contra o Irã, além de uma reação de Teerã em direção a alvos no Golfo.",
+    "Segundo o especialista Sébastien Boussois, a decisão de Donald Trump de retomar o confronto ocorreu na tentativa de agir antes da posse do novo Congresso americano, de maioria democrata.",
+    "O provável futuro líder dos democratas na Câmara prometeu apresentar na próxima semana um projeto de lei para encerrar a guerra e bloquear o repasse de verbas federais para financiá-la.",
+    "O especialista aponta que os bombardeios atuais dificilmente conseguirão derrubar o regime iraniano, que resiste há dez meses e mantém capacidade de atacar interesses americanos e aliados.",
+    "O Irã mantém fábricas de drones operando em capacidade máxima desde junho e possui mísseis de longo alcance, demonstrando forte capacidade de resistência e de atacar bases dos EUA na região."
    ],
    "fonte": "g1 Mundo",
    "link": "https://g1.globo.com/mundo/noticia/2027/01/02/ataque-americano-dificilmente-derrubara-regime-iraniano-avalia-especialista.ghtml",
-   "categoria": "Mundo"
+   "categoria": "Mundo",
+   "detalhada": true,
+   "imagem": "img/2027/01/f1a0d0c8bfb7.webp"
   },
   {
    "titulo": "Macron convoca conselho de defesa após ataque de Israel e EUA",
    "topicos": [
     "O presidente da França, Emmanuel Macron, convocou uma reunião do Conselho de Defesa e Segurança Nacional para este domingo (3.jan.2027) para tratar da situação no Oriente Médio.",
-    "No sábado (2.jan.2027), Macron utilizou a rede social X para exigir que Estados Unidos e Israel interrompam prontamente a ofensiva militar contra o Irã.",
-    "O mandatário francês alertou que as operações militares conjuntas contra o Irã elevam a instabilidade regional e pediu que Teerã evite escalar o conflito, retornando às negociações.",
-    "O conflito teve início em fevereiro de 2026 com ataques de EUA e Israel ao Irã que causaram a morte do então líder supremo iraniano, o aiatolá Ali Khamenei.",
-    "Um cessar-fogo entre Washington e Teerã foi estabelecido em abril de 2026, seguido por um novo acordo em junho para liberar o estreito de Ormuz e os portos, que falhou em trazer paz definitiva.",
-    "A ameaça de uma nova ofensiva contra o território iraniano provocou alta de 6,6% no preço do petróleo durante o último pregão do ano de 2026."
+    "No sábado (2.jan.2027), Macron utilizou a rede social X para exigir que Estados Unidos e Israel interrompam prontamente a ofensiva militar realizada contra o Irã.",
+    "O chefe de Estado francês também apelou para que o governo iraniano evite a intensificação do conflito e retorne às mesas de negociação diplomática.",
+    "A escalada de tensões e a ameaça de novos ataques fizeram o preço do petróleo registrar alta de 6,6% no último pregão do ano de 2026.",
+    "O conflito atual tem origem em fevereiro de 2026, quando uma ofensiva conjunta de EUA e Israel resultou na morte do aiatolá Ali Khamenei, então líder supremo iraniano.",
+    "Acordos parciais de cessar-fogo e navegação firmados em abril e junho de 2026 não avançaram para um tratado de paz definitivo, mantendo os portos bloqueados."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/macron-convoca-conselho-de-defesa-apos-ataque-de-israel-e-eua/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/9fb211d29195.webp"
   },
   {
    "titulo": "Irã pede que vizinhos não apoiem ofensiva de EUA e Israel",
    "topicos": [
-    "O Ministério das Relações Exteriores do Irã solicitou neste sábado (2.jan.2027) que os países vizinhos evitem prestar qualquer tipo de apoio a Estados Unidos e Israel.",
-    "A cobrança ocorre após o ataque conjunto realizado por norte-americanos e israelenses na sexta-feira (1º.jan), que teve a retomada confirmada por Donald Trump e por Israel.",
-    "Teerã exigiu que as nações vizinhas proíbam o uso de seus territórios e instalações em operações militares, citando obrigações internacionais e a boa vizinhança.",
-    "A Casa Branca divulgou dois documentos na sexta-feira (1º.jan) com dados de inteligência que indicariam planos iranianos para assassinar autoridades dos EUA.",
-    "O presidente Donald Trump classificou a investida como sem precedentes na era militar moderna em postagem na rede social Truth Social e mencionou a região da Montanha da Picareta como possível alvo.",
-    "A ofensiva conjunta resultou na morte de ao menos três líderes iranianos: o conselheiro Saeed Jalili, o secretário-adjunto Ali Bagheri Kani e o ex-ministro Kamran Daneshjoo."
+    "O Ministério das Relações Exteriores do Irã, em 2 de janeiro de 2027, pediu aos países vizinhos que não permitam apoio logístico ou de qualquer tipo aos Estados Unidos e a Israel na ofensiva militar iniciada em 1 de janeiro contra território iraniano.",
+    "A ofensiva foi realizada conjuntamente pelos EUA e Israel, que retomaram bombardeios contra o Irã após a Casa Branca divulgar documentos de inteligência alegando planos iranianos de assassinar autoridades americanas.",
+    "O presidente dos EUA, Donald Trump, descreveu a operação como “uma ofensiva rara na era militar moderna” em publicação na rede Truth Social e, em entrevista à Fox News, indicou que a área conhecida como Montanha da Picareta, onde ficam os principais bunkers nucleares iranianos, seria alvo provável.",
+    "As Forças Armadas de Israel confirmaram a continuação das ações militares contra o Irã, reforçando a cooperação entre os dois países na campanha.",
+    "O ataque resultou na morte de, pelo menos, três dirigentes iranianos: Saeed Jalili, conselheiro sênior do líder supremo; Ali Bagheri Kani, secretário‑adjunto do Conselho Supremo de Segurança Nacional; e Kamran Daneshjoo, ex‑ministro da Ciência.",
+    "O Irã enfatizou que os vizinhos devem cumprir obrigações internacionais e observar o princípio da boa vizinhança, impedindo que seus territórios sejam usados para operações militares contra Teerã.",
+    "Não há menção de prazos ou condições adicionais; a mensagem iraniana visa isolar diplomaticamente a ofensiva e prevenir apoio logístico futuro."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/ira-pede-que-vizinhos-nao-apoiem-ofensiva-de-eua-e-israel/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/a491f6860559.webp"
   },
   {
    "titulo": "Ataques dos EUA e de Israel deixam 97 mortos e 389 feridos, diz Irã",
    "topicos": [
-    "No sábado (2.jan.2027), o Ministério da Saúde do Irã informou que ataques conjuntos dos Estados Unidos e de Israel deixaram 97 mortos e 389 feridos no território iraniano.",
-    "O porta-voz da pasta, Hossein Kermanpour, detalhou que 215 feridos continuam hospitalizados, 163 receberam alta e 11 receberam atendimento no local da ocorrência.",
-    "Entre as vítimas feridas, o governo registrou 91 mulheres e 25 menores de 18 anos, sendo a vítima mais jovem uma criança de 1 ano e 6 meses da província de Hormozgan.",
-    "A nova ofensiva militar intensifica o conflito que teve início em fevereiro de 2026, precedido por meses de impasse sobre o programa nuclear iraniano e a navegação no estreito de Ormuz.",
-    "O presidente americano, Donald Trump, justificou a ação alegando um possível desenvolvimento de armas químicas pelo Irã e planos para eliminar autoridades dos Estados Unidos.",
-    "A Guarda Revolucionária do Irã negou as acusações norte-americanas, enquanto o presidente iraniano, Masoud Pezeshkian, prometeu uma reação esmagadora contra a agressão."
+    "Ataques conjuntos realizados pelos Estados Unidos e por Israel contra o território iraniano deixaram 97 mortos e 389 feridos, conforme balanço do Ministério da Saúde do Irã divulgado no sábado (2.jan.2027).",
+    "O porta-voz da pasta, Hossein Kermanpour, informou que 215 feridos continuam hospitalizados, 163 já receberam alta e 11 receberam atendimento no local da ocorrência.",
+    "Entre as pessoas feridas na ofensiva estão 91 mulheres e 25 menores de 18 anos, sendo a vítima mais jovem uma criança de 1 ano e 6 meses da província de Hormozgan.",
+    "A nova ofensiva militar amplia o conflito que teve início em fevereiro de 2026, após meses de impasse sobre o programa nuclear iraniano e o tráfego de embarcações no estreito de Ormuz.",
+    "O presidente dos Estados Unidos, Donald Trump, justificou a ação alegando o possível desenvolvimento de armas químicas pelo Irã e planos para eliminar autoridades norte-americanas, o que foi negado pela Guarda Revolucionária.",
+    "O presidente iraniano, Masoud Pezeshkian, declarou no mesmo sábado (2.jan) que o país dará uma resposta \"esmagadora\" a qualquer agressão e que a nação se manterá firme diante de sanções e ofensivas."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/ataques-dos-eua-e-de-israel-deixam-97-mortos-e-389-feridos-diz-ira/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/2ff8d4e81f56.webp"
   },
   {
    "titulo": "Demanda global sustenta alta das exportações do Brasil atingidas pelo tarifaço de Trump",
    "topicos": [
-    "As exportações brasileiras de produtos sujeitos às tarifas americanas caíram 12% para os EUA nos quase dois anos de governo de Donald Trump, enquanto os embarques para o resto do mundo subiram 8%, mantendo o total 5% acima do nível pré‑Trump.",
-    "O levantamento da CNI inclui itens da Seção 301 (práticas comerciais e trabalho forçado) e da Seção 232 (aço e alumínio), classificados como “potencialmente afetados” porque a aplicação das sobretaxas depende da declaração dos importadores e da análise aduaneira dos EUA.",
-    "Setores como madeira, produtos químicos e rochas ornamentais viram queda nas vendas para os EUA, mas compensaram com aumento de exportações para México, Vietnã, Reino Unido e União Europeia; 8 em cada 10 empresas apoiadas pela ApexBrasil que vendiam ao mercado americano passaram a atender ao menos um novo destino desde julho de 2025.",
-    "Em fevereiro, a Suprema Corte dos EUA anulou tarifas de até 50%, criando janela até julho para que exportadores acelerassem envios com tarifas menores; depois, as tarifas foram restabelecidas em 37,5%, mas investimentos em tecnologia mantiveram as exportações de equipamentos de IA.",
-    "Até novembro, as exportações de madeiras e móveis de madeira recuaram 40% e 45%, respectivamente, e as de produtos siderúrgicos ficaram 4,4% abaixo do nível pré‑Trump; ao mesmo tempo, pneus cresceram 51% e chapas de alumínio quase triplicaram (+199%).",
-    "O Brasil já exportou quase US$ 1 bilhão em equipamentos de geração, transmissão e distribuição de energia para os EUA neste ano, 66% mais que há dois anos, enquanto a participação dos EUA nas exportações brasileiras caiu de 12% em 2024 para 10% no acumulado de janeiro a novembro de 2026, e a parcela de produtos tarifados passou de 48% para 44% da pauta exportadora ao país."
+    "Nos quase dois anos do mandato de Donald Trump, as exportações brasileiras de produtos taxados para os EUA caíram 12%. No entanto, o aumento de 8% nos embarques para o resto do mundo ajudou a amortecer esse impacto, mantendo o total geral 5% acima do patamar anterior.",
+    "O levantamento abrange itens afetados pelas Seções 301 e 232 dos EUA, com sobretaxas aplicadas por práticas comerciais ou globalmente a produtos como aço e alumínio. O governo brasileiro considera esses produtos potencialmente afetados porque a cobrança depende de declarações de importadores e alfândega.",
+    "Setores como madeira, produtos químicos e rochas ornamentais compensaram quedas nos EUA ampliando vendas para México, Vietnã, Reino Unido e União Europeia. Dados da ApexBrasil apontam que 8 em cada 10 empresas apoiadas que vendiam aos EUA alcançaram pelo menos um novo mercado desde julho de 2025.",
+    "A Suprema Corte americana derrubou alíquotas de até 50% em fevereiro, abrindo janela até julho para embarques com taxas menores antes do retorno de tarifas de até 37,5%. O impacto foi desigual: setores de infraestrutura de inteligência artificial cresceram, enquanto a construção civil e o mercado imobiliário sofreram.",
+    "Até novembro, comparações com o período anterior a Trump apontam quedas de 40% em madeiras e 45% em móveis de madeira, com siderurgia 4,4% abaixo. Em contrapartida, pneus subiram 51%, chapas de alumínio dispararam 199% e equipamentos elétricos para energia somaram quase US$ 1 bilhão, alta de 66%.",
+    "A fatia dos EUA nas exportações brasileiras recuou de 12% em 2024 para 10% entre janeiro e novembro de 2026, com os itens tarifados caindo de 48% para 44% da pauta. No setor de calçados, a quantidade de pares vendidos subiu 13%, mas o faturamento despencou 21%, totalizando US$ 157,8 milhões no mesmo período."
    ],
    "fonte": "Mercado & Consumo",
    "link": "https://mercadoeconsumo.com.br/02/01/2027/economia/demanda-global-sustenta-alta-das-exportacoes-do-brasil-atingidas-pelo-tarifaco-de-trump/",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2027/01/35224f8a97ce.webp"
   },
   {
    "titulo": "Quem são os líderes iranianos mortos em ataque de Israel e EUA",
    "topicos": [
-    "Uma ofensiva militar conjunta realizada por Estados Unidos e Israel na sexta-feira (1º.jan.2027) resultou na morte de ao menos três líderes iranianos.",
-    "Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, foi atingido no bombardeio, com informações iniciais divergentes sobre a sobrevivência de sua esposa.",
-    "Ali Bagheri Kani, secretário-adjunto do Conselho Supremo de Segurança Nacional para Assuntos Internacionais e ex-ministro interino das Relações Exteriores em 2024, também foi morto.",
-    "O ex-ministro da Ciência e cientista nuclear Kamran Daneshjoo, que ocupou a pasta entre 2009 e 2013 e sofria sanções dos EUA, morreu junto com sua família.",
-    "O paradeiro do líder supremo do Irã, Mojtaba Khamenei, segue incerto após o bombardeio atingir um bunker onde ele estaria, segundo o presidente americano Donald Trump.",
-    "Donald Trump declarou haver uma probabilidade entre 50% e 70% de morte do líder supremo, cuja confirmação oficial deve ocorrer em um prazo de 24 a 48 horas."
+    "Uma ofensiva militar conjunta realizada por Estados Unidos e Israel na sexta-feira (1.jan.2027) resultou na morte de ao menos três líderes iranianos.",
+    "Saeed Jalili, conselheiro sênior do líder supremo e ex-negociador nuclear, foi morto no bombardeio, embora sua esposa tenha sobrevivido segundo o Ministério da Saúde.",
+    "Ali Bagheri Kani, secretário-adjunto do Conselho Supremo de Segurança Nacional para Assuntos Internacionais e ex-ministro interino, também faleceu.",
+    "Kamran Daneshjoo, ex-ministro da Ciência entre 2009 e 2013, cientista nuclear e alvo de sanções americanas, morreu junto com sua família.",
+    "O presidente dos EUA, Donald Trump, declarou que o líder supremo Mojtaba Khamenei estava em um bunker atingido e estimou entre 50% e 70% a chance de morte.",
+    "A confirmação sobre a situação de Mojtaba Khamenei deve ocorrer dentro de 24 a 48 horas, conforme afirmou Trump ao jornal The New York Times."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/quem-sao-os-lideres-iranianos-mortos-em-ataque-de-israel-e-eua/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/b2bd3811f61a.webp"
   },
   {
    "titulo": "Governo Lula fala em pente-fino desde 2023; iniciativas anteriores falharam",
    "topicos": [
-    "O governo do presidente Luiz Inácio Lula da Silva aposta desde o início do 3º mandato, em janeiro de 2023, em pentes-finos no Bolsa Família, previdência e BPC para equilibrar as contas, mas iniciativas anteriores falharam em atingir as metas previstas.",
-    "Em 7 de dezembro de 2026, a equipe econômica anunciou novas medidas de ajuste fiscal que preveem metas de revisão para o BPC e benefícios previdenciários caso a dívida pública suba em relação ao PIB, estimando uma economia de R$ 16 bilhões em 2027.",
-    "Entre 2023 e 2025, a União gastou cerca de R$ 86 bilhões a mais do que o previsto nos Orçamentos com benefícios. O RGPS superou o orçado em cerca de R$ 76 bilhões, o BPC e a RMV em cerca de R$ 21 bilhões, enquanto o Bolsa Família ficou R$ 10,5 bilhões abaixo.",
-    "Projeções anteriores frustraram: em novembro de 2024, a Previdência reduziu de R$ 10 bilhões para R$ 5,5 bilhões a estimativa anual de economia. Já as revisões do BPC em 2025 cortaram 528.273 benefícios e pouparam R$ 4,4 bilhões, 31,3% abaixo do projetado.",
-    "O número de beneficiários do Bolsa Família caiu de 21,1 milhões em 2023 para cerca de 18,9 milhões em abril de 2026. Economistas consultados consideram a nova meta de R$ 16 bilhões em 2027 exagerada e difícil de alcançar devido ao histórico de frustrações.",
-    "Analistas apontam que operações de combate a fraudes ocorrem há cerca de 10 anos no país. O endurecimento de critérios pode gerar um custo social elevado e aumentar a judicialização, impactando a popularidade do Executivo."
+    "O governo do presidente Luiz Inácio Lula da Silva aposta desde o início do 3º mandato, em janeiro de 2023, em pentes-finos em benefícios sociais e previdenciários para equilibrar as contas públicas, mas parte da economia projetada não se concretizou.",
+    "Em 7 de dezembro de 2026, a equipe econômica anunciou novas medidas de ajuste fiscal que preveem metas de revisão do BPC e da Previdência se a dívida pública crescer em relação ao PIB, estimando uma economia de R$ 16 bilhões em 2027.",
+    "Levantamento baseado em dados do TCU, Congresso, Tesouro e Planejamento aponta que a União gastou R$ 86 bilhões a mais do que o esperado nos Orçamentos de 2023 a 2025 com Previdência, BPC e Bolsa Família.",
+    "Projeções anteriores frustraram: em fevereiro de 2024, a Previdência previa economizar R$ 10 bilhões no ano, mas reduziu a estimativa para R$ 5,5 bilhões em novembro; já a revisão do BPC em 2025 gerou R$ 4,4 bilhões em economia com 528.273 cortes, 31,3% abaixo do projetado.",
+    "O Bolsa Família foi o único grupo cujos gastos de 2023 a 2025 ficaram R$ 10,5 bilhões abaixo do orçado, com queda no total de beneficiários de 21,1 milhões em 2023 para cerca de 18,9 milhões em abril de 2026.",
+    "Economistas ouvidos consideram a nova meta de R$ 16 bilhões em 2027 exagerada ou difícil de alcançar devido ao histórico de frustrações e à repetição de operações de pente-fino já realizadas em governos anteriores."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-governo/governo-lula-fala-em-pente-fino-desde-2023-iniciativas-anteriores-falharam/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/0496b33f12a9.webp"
   },
   {
    "titulo": "Irã nega alegação de Trump sobre desenvolvimento de armas químicas",
    "topicos": [
-    "A Guarda Revolucionária do Irã negou neste sábado (2.jan.2027) as acusações do presidente dos EUA, Donald Trump, sobre o suposto desenvolvimento de armas químicas e planos para assassinar autoridades norte-americanas.",
-    "Em comunicado divulgado pela agência Tasnim, a organização iraniana classificou as declarações de Trump como mentiras criadas para justificar uma guerra ilegal contra o país.",
-    "Na 6ª feira (1º.jan), Trump publicou na rede social Truth Social que o Irã estaria acelerando armamentos químicos e planejando ataques contra membros do governo dos Estados Unidos para justificar a ofensiva militar.",
-    "Neste sábado (2.jan), o diretor de Inteligência Nacional dos EUA, Jay Clayton, e o diretor da CIA, John Ratcliffe, reforçaram as alegações em nota conjunta que, segundo a Reuters, não apresentou provas.",
-    "A Guarda Revolucionária afirmou que as operações militares recentes de Estados Unidos e Israel contra o território iraniano terão resposta e que Trump ficará mais encurralado."
+    "A Guarda Revolucionária do Irã negou neste sábado (2.jan.2027) as acusações do presidente dos EUA, Donald Trump, sobre o desenvolvimento de armas químicas e planos para assassinar autoridades norte-americanas.",
+    "A organização iraniana classificou as declarações divulgadas pela agência Tasnim como “novas mentiras” criadas para justificar uma guerra ilegal contra o país após novos ataques de EUA e Israel.",
+    "Em publicação na rede social Truth Social na 6ª feira (1º.jan), Trump afirmou que o Irã acelerava o armamento químico e planejava ataques contra membros de seu governo para justificar a ofensiva.",
+    "O diretor de Inteligência Nacional dos EUA, Jay Clayton, e o diretor da CIA, John Ratcliffe, reiteraram as acusações em comunicado conjunto no sábado (2.jan) sem apresentar provas, conforme a Reuters.",
+    "A Guarda Revolucionária declarou que as ações militares sofrerão retaliação e que o presidente norte-americano ficará ainda mais encurralado e impotente.",
+    "O Irã já havia rejeitado acusações parecidas em dezembro de 2026 na Opaq, reforçando que armamentos químicos não integram sua doutrina de defesa e lembrando que o país assina a Convenção sobre Armas Químicas."
    ],
    "fonte": "Poder360",
    "link": "https://www.poder360.com.br/poder-internacional/ira-nega-alegacao-de-trump-sobre-desenvolvimento-de-armas-quimicas/",
-   "categoria": "Política"
+   "categoria": "Política",
+   "detalhada": true,
+   "imagem": "img/2027/01/bf44267c0ea8.webp"
   },
   {
    "titulo": "Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras",
    "topicos": [
-    "A Petrobras reduziu o preço do querosene de aviação em 20,9% para as distribuidoras, o que representa uma diminuição de R$ 1,41 por litro em comparação com o valor cobrado em dezembro.",
-    "O querosene é um dos principais custos das empresas aéreas, e a medida pode ajudar a aliviar parte das despesas operacionais do setor após uma sequência de aumentos.",
-    "O corte anunciado pela estatal não gera uma diminuição automática de 20,9% no custo do combustível para as companhias aéreas e tampouco garante passagens mais baratas.",
-    "O reajuste segue um modelo adotado pela empresa para trazer previsibilidade ao mercado e diminuir o impacto de variações de curto prazo.",
-    "A alta anterior nos preços foi impulsionada por tensões geopolíticas no Oriente Médio e pelo conflito entre a Rússia e a Ucrânia.",
-    "A Petrobras garantiu que os volumes solicitados pelas distribuidoras para janeiro estão confirmados, assegurando o abastecimento nas regiões atendidas."
+    "A Petrobras reduziu em 20,9% o preço do querosene de aviação comercializado para as distribuidoras, conforme comunicado divulgado pela estatal.",
+    "O corte equivale a uma diminuição de R$ 1,41 por litro na comparação com o valor que era praticado em dezembro.",
+    "A Petrobras adota um modelo de reajuste voltado a conferir previsibilidade e a mitigar oscilações de curto prazo no mercado do combustível.",
+    "O novo recuo nos preços acontece após uma série de altas impulsionadas por conflitos na Ucrânia e tensões geopolíticas no Oriente Médio.",
+    "A estatal confirmou que os volumes de querosene solicitados pelas distribuidoras para o mês de janeiro estão garantidos nos locais atendidos.",
+    "O corte no preço anunciado pela Petrobras não assegura uma queda automática de 20,9% para as companhias aéreas nem barateia as passagens."
    ],
    "fonte": "g1 Economia",
    "link": "https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml",
-   "categoria": "Economia"
+   "categoria": "Economia",
+   "detalhada": true,
+   "imagem": "img/2027/01/0985ea3dcbee.webp"
   }
  ]
 }
