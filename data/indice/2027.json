@@ -2,6 +2,186 @@
  "ano": 2027,
  "dias": [
   {
+   "data": "2027-01-02",
+   "n": [
+    {
+     "t": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
+     "c": "Economia",
+     "f": "g1 Economia",
+     "r": "O Ministério do Trabalho e Emprego divulgou o calendário do abono salarial PIS/Pasep de 2027, com depósitos programados entre 15 de fevereiro e 16 de agosto.",
+     "l": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml"
+    },
+    {
+     "t": "GWM Tank 300 vira flex sem perder a vocação de jipão; g1 testou na cidade e na trilha",
+     "c": "Varejo",
+     "f": "g1 Economia",
+     "r": "A GWM Brasil, a Bosch do Brasil e a matriz chinesa desenvolveram o Tank 300 PHEV Flex, apresentado no Salão de Pequim em abril de 2026 e avaliado em R$ 342 mil.",
+     "l": "https://g1.globo.com/carros/noticia/2027/01/02/gwm-tank-300-vira-flex-sem-perder-a-vocacao-de-jipao-g1-testou-na-cidade-e-na-trilha.ghtml"
+    },
+    {
+     "t": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor nominal é recorde",
+     "c": "Política",
+     "f": "g1 Política",
+     "r": "O governo federal pagou um recorde nominal de R$ 46,12 bilhões em emendas parlamentares em 2026, conforme dados do painel Siga Brasil do Senado.",
+     "l": "https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml"
+    },
+    {
+     "t": "Grupo Edson Queiroz tem novo presidente executivo; confira outras mudanças",
+     "c": "Varejo",
+     "f": "Mercado & Consumo",
+     "r": "O Grupo Edson Queiroz nomeou Andre Inserra como seu novo presidente executivo, sucedendo Carlos Rotella, que encerrou um mandato de seis anos. O executivo…",
+     "l": "https://mercadoeconsumo.com.br/02/01/2027/gestao/grupo-edson-queiroz-tem-novo-presidente-executivo-confira-outras-mudancas/"
+    },
+    {
+     "t": "Brasil amplia mercados para o agro na África e na América Central",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "O governo brasileiro concluiu negociações sanitárias para permitir a exportação de novos produtos agropecuários para Argélia, Namíbia, Gabão e Costa Rica.",
+     "l": "https://www.poder360.com.br/poder-economia/brasil-amplia-mercados-para-o-agro-na-africa-e-na-america-central/"
+    },
+    {
+     "t": "Posse de Lula: China e Rússia enviam representantes de nível mais alto que o dos designados pelos EUA",
+     "c": "Política",
+     "f": "g1 Política",
+     "r": "O governo da China enviará um vice-chefe de governo, cujo nome não foi divulgado, para a posse do presidente Luiz Inácio Lula da Silva, marcada para a próxima…",
+     "l": "https://g1.globo.com/politica/noticia/2027/01/02/china-e-russia-enviam-representantes-de-nivel-mais-alto-que-os-eua-para-a-posse-de-lula.ghtml"
+    },
+    {
+     "t": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "O presidente dos Estados Unidos, Donald Trump, confirmou uma ofensiva militar conjunta com Israel contra o Irã, realizada na noite desta sexta-feira…",
+     "l": "https://g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml"
+    },
+    {
+     "t": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "A Agência Nacional de Aviação Civil aprovou a prorrogação do cronograma de recuperação do pavimento do Aeroporto de Fernando de Noronha, localizado em…",
+     "l": "https://www.poder360.com.br/poder-infra/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha/"
+    },
+    {
+     "t": "FIIs ou renda fixa em 2027? Veja para que serve cada investimento na carteira",
+     "c": "Economia",
+     "f": "InfoMoney",
+     "r": "Em um cenário de juros ainda elevados, com previsão do Boletim Focus de Selic a 12,75% ao ano no fim de 2027, a renda fixa e os FIIs cumprem papéis…",
+     "l": "https://www.infomoney.com.br/onde-investir/fiis-ou-renda-fixa-em-2027-veja-para-que-serve-cada-investimento-na-carteira/"
+    },
+    {
+     "t": "IPVA 2027: quais veículos têm isenção do imposto?",
+     "c": "Economia",
+     "f": "InfoMoney",
+     "r": "Em 2027, veículos fabricados em 2007 entram na faixa de isenção do IPVA em todo o país, seguindo a regra nacional de 20 anos de fabricação conforme a…",
+     "l": "https://www.infomoney.com.br/minhas-financas/ipva-2027-quais-veiculos-tem-isencao-do-imposto/"
+    },
+    {
+     "t": "Casos de síndrome respiratória aguda grave por covid aumentam",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "O boletim InfoGrage da Fiocruz, divulgado em 31 de dezembro de 2026, apontou a manutenção do crescimento de casos de SRAG por covid-19 no agregado nacional…",
+     "l": "https://www.poder360.com.br/poder-saude/casos-de-sindrome-respiratoria-aguda-grave-por-covid-aumentam/"
+    },
+    {
+     "t": "Manifestante joga tinta vermelha no quadro 'A Noite Estrelada', de Van Gogh, em Nova York",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "Um manifestante foi preso após jogar tinta vermelha no quadro 'A Noite Estrelada', de Vincent van Gogh, no Museu de Arte Moderna (MoMA), em Nova York, Estados…",
+     "l": "https://g1.globo.com/mundo/noticia/2027/01/02/manifestante-joga-tinta-vermelha-no-quadro-a-noite-estrelada-de-van-gogh-em-nova-york.ghtml"
+    },
+    {
+     "t": "EUA dizem que Cuba depende da China para desenvolver drones",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "Um relatório da inteligência dos EUA divulgado na sexta-feira (1º.jan.2027) aponta que Cuba depende fortemente da China para desenvolver drones militares,…",
+     "l": "https://www.poder360.com.br/poder-internacional/eua-dizem-que-cuba-depende-da-china-para-desenvolver-drones/"
+    },
+    {
+     "t": "VÍDEO: repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "Uma repórter de televisão foi atingida por um bombardeio durante uma transmissão ao vivo em 2 de janeiro de 2027, na província de Karbala, no Iraque, conforme…",
+     "l": "https://g1.globo.com/mundo/noticia/2027/01/02/video-reporter-atingida-bombardeio-iraque.ghtml"
+    },
+    {
+     "t": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "Os Estados Unidos e Israel reiniciaram investidas bélicas de grande proporção contra o território iraniano na última sexta-feira (1), conforme divulgado pela…",
+     "l": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml"
+    },
+    {
+     "t": "Chanceler chinês traça prioridades da política externa para 2027",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "Na última 3ª feira (29.dez.2026), o chanceler chinês Wang Yi apresentou as diretrizes da política externa do país para o ano de 2027 durante simpósio sobre as…",
+     "l": "https://www.poder360.com.br/poder-china/chanceler-chines-traca-prioridades-da-politica-externa-para-2027/"
+    },
+    {
+     "t": "Ofensiva de Trump contra o Irã expõe fragilidade política do presidente diante da perda do Congresso, dizem especialistas",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "As recentes investidas militares dos Estados Unidos contra o Irã ocorrem em um momento de fragilidade política do presidente Donald Trump no cenário interno,…",
+     "l": "https://g1.globo.com/mundo/noticia/2027/01/02/ofensiva-de-trump-contra-o-ira-expoe-fragilidade-politica-do-presidente-diante-da-perda-de-controle-do-congresso-dizem-especialistas.ghtml"
+    },
+    {
+     "t": "Ministro iraniano diz que líder supremo do país está vivo; Mojtaba Khamenei foi alvo de ataque dos EUA",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "O ministro das Relações Exteriores do Irã, Abbas Araghchi, afirmou a líderes regionais que o líder supremo Mojtaba Khamenei está vivo após um ataque lançado…",
+     "l": "https://g1.globo.com/mundo/noticia/2027/01/02/ira-afirma-que-lider-supremo-esta-vivo.ghtml"
+    },
+    {
+     "t": "Assessor do líder supremo do Irã é morto em ataque de Israel e EUA",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, foi morto junto com familiares em Teerã, conforme informou a TV estatal…",
+     "l": "https://www.poder360.com.br/poder-internacional/assessor-do-lider-supremo-do-ira-e-morto-em-ataque-de-israel-e-eua/"
+    },
+    {
+     "t": "SP terá rede para conectar startups e centros de pesquisa",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "A Prefeitura de São Paulo e centros de pesquisa criam uma rede para conectar laboratórios, startups e gestores públicos, visando transformar a ciência em…",
+     "l": "https://www.poder360.com.br/poder-tech/sp-tera-rede-para-conectar-startups-e-centros-de-pesquisa/"
+    },
+    {
+     "t": "Mineradoras da China pedem mais proteção a projetos no exterior",
+     "c": "Política",
+     "f": "Poder360",
+     "r": "Executivos do setor de mineração da China solicitaram maior proteção para investimentos estrangeiros durante uma conferência realizada em 19 e 20 de novembro…",
+     "l": "https://www.poder360.com.br/poder-china/mineradoras-da-china-pedem-mais-protecao-a-projetos-no-exterior/"
+    },
+    {
+     "t": "Trump diz ter atingido 159 locais no Irã, que lança mísseis contra Israel e ataca embaixadas americanas",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "O presidente dos EUA, Donald Trump, publicou no sábado (2) um mapa indicando 159 locais atingidos no Irã em 1º de janeiro de 2026, espalhados por 27…",
+     "l": "https://g1.globo.com/mundo/noticia/2027/01/02/trump-diz-ter-atingido-159-locais-ira-mapa.ghtml"
+    },
+    {
+     "t": "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones, dizem agências",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "As embaixadas dos Estados Unidos em Bagdá, no Iraque, e em Riade, na Arábia Saudita, sofreram ataques com drones neste sábado (2), conforme agências estatal…",
+     "l": "https://g1.globo.com/mundo/noticia/2027/01/02/embaixadas-dos-eua-no-iraque-e-na-arabia-saudita-sao-alvos-de-ataques-com-drones-dizem-agencias.ghtml"
+    },
+    {
+     "t": "EUA acusam Irã de preparar ataques contra autoridades do governo Trump",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "O diretor de Inteligência Nacional dos EUA, Jay Clayton, e o diretor da CIA, John Ratcliffe, acusaram o Irã de preparar ataques letais contra autoridades…",
+     "l": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-acusam-ira-de-preparar-ataques-contra-autoridades-do-governo-trump.ghtml"
+    },
+    {
+     "t": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
+     "c": "Mundo",
+     "f": "g1 Mundo",
+     "r": "A AIEA, órgão nuclear da ONU, informou neste sábado (2) que busca esclarecimentos com o Irã sobre a segurança de suas instalações, sem ter obtido resposta até…",
+     "l": "https://g1.globo.com/mundo/noticia/2027/01/02/agencia-nuclear-da-onu-monitora-situacao-apos-ataque-a-instalacao-no-ira.ghtml"
+    }
+   ]
+  },
+  {
    "data": "2027-01-01",
    "n": [
     {
